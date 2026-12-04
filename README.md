@@ -69,6 +69,6 @@ Each row links a fixed Internet-Draft revision and its Zenodo citation. Internet
 | [MiMS Reproducible Draft Review (01)](https://www.ietf.org/archive/id/draft-jones-mims-reproducible-draft-review-01.html) | [10.5281/zenodo.24537159](https://doi.org/10.5281/zenodo.24537159) |
 | [Cryptographic Handshake Profile (01)](https://www.ietf.org/archive/id/draft-jones-outerprise-handshake-01.html) | [10.5281/zenodo.24536645](https://doi.org/10.5281/zenodo.24536645) |
 | [SCITT Pain-Point Resolutions (00)](https://www.ietf.org/archive/id/draft-jones-scitt-pain-point-resolutions-00.html) | [10.5281/zenodo.24537179](https://doi.org/10.5281/zenodo.24537179) |
-| [Paper API (01)](https://www.ietf.org/archive/id/draft-jones-outerprise-paper-api-01.html) | Zenodo deposit unpublished (reserved DOI 10.5281/zenodo.24688379, not public) — Datatracker link only until published |
+| [Paper API (01)](https://www.ietf.org/archive/id/draft-jones-outerprise-paper-api-01.html) | [10.5281/zenodo.24688379](https://doi.org/10.5281/zenodo.24688379) |
 
 For the worked fiscal sponsorship example, cite the OIGP version used for verification. [OIGP v1.3.4](https://doi.org/10.5281/zenodo.24197013) · [OIGP v1.3.1](https://doi.org/10.5281/zenodo.24177899)
