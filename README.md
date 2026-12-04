@@ -64,5 +64,11 @@ Each row links a fixed Internet-Draft revision and its Zenodo citation. Internet
 | [Detached Evidence Examination (00)](https://www.ietf.org/archive/id/draft-jones-detached-evidence-examination-00.html) | [10.5281/zenodo.24415162](https://doi.org/10.5281/zenodo.24415162) |
 | [Outerprise Visual Manual (00)](https://www.ietf.org/archive/id/draft-jones-outerprise-visual-manual-00.html) | [10.5281/zenodo.24415152](https://doi.org/10.5281/zenodo.24415152) |
 | [Outerprise Four-Gate Onboarding (00)](https://www.ietf.org/archive/id/draft-jones-outerprise-four-gate-onboarding-00.html) | [10.5281/zenodo.24415135](https://doi.org/10.5281/zenodo.24415135) |
+| [Post-Quantum Migration for Detached Evidence Handoffs (00)](https://datatracker.ietf.org/doc/draft-jones-scitt-pqc-migration/00/) | [10.5281/zenodo.24803444](https://doi.org/10.5281/zenodo.24803444) |
+| [Post-Quantum Migration for Detached Evidence Handoffs (01)](https://datatracker.ietf.org/doc/draft-jones-scitt-pqc-migration/01/) | [10.5281/zenodo.24822939](https://doi.org/10.5281/zenodo.24822939) |
+| [MiMS Reproducible Draft Review (01)](https://www.ietf.org/archive/id/draft-jones-mims-reproducible-draft-review-01.html) | [10.5281/zenodo.24537159](https://doi.org/10.5281/zenodo.24537159) |
+| [Cryptographic Handshake Profile (01)](https://www.ietf.org/archive/id/draft-jones-outerprise-handshake-01.html) | [10.5281/zenodo.24536645](https://doi.org/10.5281/zenodo.24536645) |
+| [SCITT Pain-Point Resolutions (00)](https://www.ietf.org/archive/id/draft-jones-scitt-pain-point-resolutions-00.html) | [10.5281/zenodo.24537179](https://doi.org/10.5281/zenodo.24537179) |
+| [Paper API (01)](https://www.ietf.org/archive/id/draft-jones-outerprise-paper-api-01.html) | [10.5281/zenodo.24688379](https://doi.org/10.5281/zenodo.24688379) |
 
 For the worked fiscal sponsorship example, cite the OIGP version used for verification. [OIGP v1.3.4](https://doi.org/10.5281/zenodo.24197013) · [OIGP v1.3.1](https://doi.org/10.5281/zenodo.24177899)
