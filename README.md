@@ -66,5 +66,6 @@ Each row links a fixed Internet-Draft revision and its Zenodo citation. Internet
 | [Outerprise Four-Gate Onboarding (00)](https://www.ietf.org/archive/id/draft-jones-outerprise-four-gate-onboarding-00.html) | [10.5281/zenodo.24415135](https://doi.org/10.5281/zenodo.24415135) |
 | [Crypto Rap: Detached Document Sealing with ML-DSA-87 (00)](https://www.ietf.org/archive/id/draft-jones-crypto-rap-00.html) | [10.5281/zenodo.24883077](https://doi.org/10.5281/zenodo.24883077) |
 | [Outerprise: Composing Detached Evidence Handoffs (00)](https://datatracker.ietf.org/doc/draft-jones-outerprise-composition/00/) | [10.5281/zenodo.25002973](https://doi.org/10.5281/zenodo.25002973) |
+| [Outerprise: Composing Detached Evidence Handoffs (01)](https://datatracker.ietf.org/doc/draft-jones-outerprise-composition/01/) | [10.5281/zenodo.25006894](https://doi.org/10.5281/zenodo.25006894) |
 
 For the worked fiscal sponsorship example, cite the OIGP version used for verification. [OIGP v1.3.4](https://doi.org/10.5281/zenodo.24197013) · [OIGP v1.3.1](https://doi.org/10.5281/zenodo.24177899)

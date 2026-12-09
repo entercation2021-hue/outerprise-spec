@@ -5,6 +5,7 @@ Public companion to the Publication & Identifier Manual. This report records che
 | Work | Datatracker | Zenodo version DOI | Observed evidence |
 |---|---|---|---|
 | Outerprise Composition 00 | [Revision 00](https://datatracker.ietf.org/doc/draft-jones-outerprise-composition/00/) | [25002973](https://doi.org/10.5281/zenodo.25002973) | IETF and Zenodo TXT and XML matched by SHA-256. GitHub main cites the revision and DOI. ORCID Works entry saved with Everyone visibility. |
+| Outerprise Composition 01 | [Revision 01](https://datatracker.ietf.org/doc/draft-jones-outerprise-composition/01/) | [25006894](https://doi.org/10.5281/zenodo.25006894) | Official TXT and XML matched the public Zenodo downloads byte for byte. V10 local result: digest MATCH, full binding MISMATCH. ORCID Works update pending. |
 | Live Publication Crosswalk 00 | [Revision 00](https://datatracker.ietf.org/doc/draft-jones-live-publication-crosswalk/00/) | [24912037](https://doi.org/10.5281/zenodo.24912037) | Archive contains TXT and XML. Konrad reported TXT equality. The separate signature reproduction request has no independently returned result in the evidence reviewed. |
 | Crypto Rap 00 | [Revision 00](https://datatracker.ietf.org/doc/draft-jones-crypto-rap/00/) | [24883077](https://doi.org/10.5281/zenodo.24883077) | Captured IETF and Zenodo TXT and XML matched in the Crosswalk fixture. |
 | Crypto Rap 02 | [Revision 02](https://datatracker.ietf.org/doc/draft-jones-crypto-rap/02/) | No version DOI established in this report | Section 4 documents the local signing bench. Section 6 documents the separately scoped reviewer evidence. |
@@ -22,3 +23,9 @@ Public companion to the Publication & Identifier Manual. This report records che
 The December 8 checks apply to the files and platform state observed on that date. The Composition checks concern exact archive bytes and metadata links. A matching digest or link establishes its scoped proposition. AI evaluation, operational signing authority, and 1 TB end-to-end capacity require separate evidence.
 
 Companion: [Publication & Identifier Manual public register](Publication-Identifier-Manual-Public-Register-2026-12-09.md).
+
+## Outerprise Composition 01 archive verification
+
+- TXT SHA-256: `06c4a4d01a6d7f70055e1fdbf59eae90b8a6361e886326d0da15e14c811b7d19`
+- XML SHA-256: `a2aa41f3c747ed94790a29f5fb3b01cc9ddad92d954724c61b034bd60d4a23c7`
+- V10 is an author-side synthetic test. The independent nine-vector reproduction covers revision 00.

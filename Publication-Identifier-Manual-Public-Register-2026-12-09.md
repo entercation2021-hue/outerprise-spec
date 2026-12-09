@@ -6,6 +6,7 @@ Start with the [Entercation NIST alignment page](https://entercation.lovable.app
 | Publication | Exact source revision | Version archive |
 |---|---|---|
 | Outerprise: Composing Detached Evidence Handoffs | [00](https://datatracker.ietf.org/doc/draft-jones-outerprise-composition/00/) | [10.5281/zenodo.25002973](https://doi.org/10.5281/zenodo.25002973) |
+| Outerprise: Composing Detached Evidence Handoffs | [01](https://datatracker.ietf.org/doc/draft-jones-outerprise-composition/01/) | [10.5281/zenodo.25006894](https://doi.org/10.5281/zenodo.25006894) |
 | A Live Publication Crosswalk with Post-Quantum Signed Checkpoints | [00](https://datatracker.ietf.org/doc/draft-jones-live-publication-crosswalk/00/) | [10.5281/zenodo.24912037](https://doi.org/10.5281/zenodo.24912037) |
 | Crypto Rap: Detached Document Sealing with ML-DSA-87 | [02](https://datatracker.ietf.org/doc/draft-jones-crypto-rap/02/) | [Historical revision 00 archive](https://doi.org/10.5281/zenodo.24883077) |
 | A Method for Reproducible Review of Internet-Draft Test Cases | [00](https://datatracker.ietf.org/doc/draft-jones-mims-reproducible-draft-review/00/) | [10.5281/zenodo.24450421](https://doi.org/10.5281/zenodo.24450421) |
