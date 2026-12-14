@@ -1,0 +1,3304 @@
+{
+  "generated": "2026-12-14",
+  "author": {
+    "name": "Vince Jones",
+    "orcid": "0009-0008-6712-8136",
+    "orcid_url": "https://orcid.org/0009-0008-6712-8136",
+    "datatracker_person": "https://datatracker.ietf.org/person/168183/",
+    "github": "https://github.com/entercation2021-hue/outerprise-spec"
+  },
+  "counts": {
+    "draft_families": 22,
+    "exact_revisions": 37,
+    "zenodo_concepts": 22,
+    "zenodo_version_dois": 35,
+    "zenodo_files": 99,
+    "revisions_without_zenodo": 11,
+    "orcid_work_groups": 23
+  },
+  "revisions_without_zenodo": [
+    "draft-jones-c509-prefix-reproduction-00",
+    "draft-jones-cmail-evidence-crosswalk-00",
+    "draft-jones-crypto-rap-01",
+    "draft-jones-crypto-rap-02",
+    "draft-jones-cryptric-00",
+    "draft-jones-cryptric-01",
+    "draft-jones-cryptric-ccuv-00",
+    "draft-jones-handoff-lifecycle-00",
+    "draft-jones-outerprise-public-pair-key-pqc-00",
+    "draft-jones-outerprise-public-pair-key-pqc-01",
+    "draft-jones-taylor-cose-merkle-reproduction-00"
+  ],
+  "revisions": [
+    {
+      "family": "draft-jones-c509-prefix-reproduction",
+      "revision": "draft-jones-c509-prefix-reproduction-00",
+      "rev": "00",
+      "title": "Offline Reproduction of a C509 Certificate Prefix",
+      "family_url": "https://datatracker.ietf.org/doc/draft-jones-c509-prefix-reproduction/",
+      "frozen_url": "https://datatracker.ietf.org/doc/draft-jones-c509-prefix-reproduction/00/",
+      "archive_txt_url": "https://www.ietf.org/archive/id/draft-jones-c509-prefix-reproduction-00.txt",
+      "archive_xml_url": "https://www.ietf.org/archive/id/draft-jones-c509-prefix-reproduction-00.xml",
+      "txt_bytes": 7175,
+      "txt_sha256": "8f403785ba76b2f512403941162cf690f9c7ce871f058eadbc46654320e86bce",
+      "xml_bytes": 5346,
+      "xml_sha256": "dcffe6ba36434823ac6ef14d3f656be1d9b6205fa84657323477602f9a422655",
+      "zenodo_dois": []
+    },
+    {
+      "family": "draft-jones-cmail-evidence-crosswalk",
+      "revision": "draft-jones-cmail-evidence-crosswalk-00",
+      "rev": "00",
+      "title": "C-mail: A Bidirectional Evidence Crosswalk for ML-DSA-87 over COSE and Email",
+      "family_url": "https://datatracker.ietf.org/doc/draft-jones-cmail-evidence-crosswalk/",
+      "frozen_url": "https://datatracker.ietf.org/doc/draft-jones-cmail-evidence-crosswalk/00/",
+      "archive_txt_url": "https://www.ietf.org/archive/id/draft-jones-cmail-evidence-crosswalk-00.txt",
+      "archive_xml_url": "https://www.ietf.org/archive/id/draft-jones-cmail-evidence-crosswalk-00.xml",
+      "txt_bytes": 22959,
+      "txt_sha256": "f0215f371f436183fbcd349cfdb8e750d8e317d631f1a1f4fe4a034179ac1d2b",
+      "xml_bytes": 26882,
+      "xml_sha256": "36fb5335711cb8db48c3268711a97e61841a5ddeaaa62e0516988d9d25882bae",
+      "zenodo_dois": []
+    },
+    {
+      "family": "draft-jones-crypto-rap",
+      "revision": "draft-jones-crypto-rap-00",
+      "rev": "00",
+      "title": "Crypto Rap: Detached Document Sealing with ML-DSA-87",
+      "family_url": "https://datatracker.ietf.org/doc/draft-jones-crypto-rap/",
+      "frozen_url": "https://datatracker.ietf.org/doc/draft-jones-crypto-rap/00/",
+      "archive_txt_url": "https://www.ietf.org/archive/id/draft-jones-crypto-rap-00.txt",
+      "archive_xml_url": "https://www.ietf.org/archive/id/draft-jones-crypto-rap-00.xml",
+      "txt_bytes": 10469,
+      "txt_sha256": "5b87d741e4d5b445d33c33b3f8613a29df2a39a95a1e4463e36c43ba61e5b17a",
+      "xml_bytes": 8386,
+      "xml_sha256": "8c05ecda32988e1a9186283ddaafbd92f883e7abcf36a3d1d1839d02d48db65c",
+      "zenodo_dois": [
+        "10.5281/zenodo.24883077"
+      ]
+    },
+    {
+      "family": "draft-jones-crypto-rap",
+      "revision": "draft-jones-crypto-rap-01",
+      "rev": "01",
+      "title": "Crypto Rap: Detached Document Sealing with ML-DSA-87",
+      "family_url": "https://datatracker.ietf.org/doc/draft-jones-crypto-rap/",
+      "frozen_url": "https://datatracker.ietf.org/doc/draft-jones-crypto-rap/01/",
+      "archive_txt_url": "https://www.ietf.org/archive/id/draft-jones-crypto-rap-01.txt",
+      "archive_xml_url": "https://www.ietf.org/archive/id/draft-jones-crypto-rap-01.xml",
+      "txt_bytes": 12182,
+      "txt_sha256": "3175dbdc7ab414c56c539a2428f0fbe9810ba241e34a071d65a6b36d4a19ecf8",
+      "xml_bytes": 9899,
+      "xml_sha256": "846c6178b2c29a2ae916d0dee973bb7e6805cae5fdb80a7f433d44f3b7a27263",
+      "zenodo_dois": []
+    },
+    {
+      "family": "draft-jones-crypto-rap",
+      "revision": "draft-jones-crypto-rap-02",
+      "rev": "02",
+      "title": "Crypto Rap: Detached Document Sealing with ML-DSA-87",
+      "family_url": "https://datatracker.ietf.org/doc/draft-jones-crypto-rap/",
+      "frozen_url": "https://datatracker.ietf.org/doc/draft-jones-crypto-rap/02/",
+      "archive_txt_url": "https://www.ietf.org/archive/id/draft-jones-crypto-rap-02.txt",
+      "archive_xml_url": "https://www.ietf.org/archive/id/draft-jones-crypto-rap-02.xml",
+      "txt_bytes": 12830,
+      "txt_sha256": "8095c54d4701832eee004499aba16ad87a5be662fc3bcff18388cbc286c145ad",
+      "xml_bytes": 10558,
+      "xml_sha256": "1c8a72a6d28f112af3e4280d740fc271d5df160bf23a4d295fc962d0c5423db3",
+      "zenodo_dois": []
+    },
+    {
+      "family": "draft-jones-cryptric",
+      "revision": "draft-jones-cryptric-00",
+      "rev": "00",
+      "title": "Cryptric: A Post-Quantum Cryptographic Metric for Detached Evidence Handoffs",
+      "family_url": "https://datatracker.ietf.org/doc/draft-jones-cryptric/",
+      "frozen_url": "https://datatracker.ietf.org/doc/draft-jones-cryptric/00/",
+      "archive_txt_url": "https://www.ietf.org/archive/id/draft-jones-cryptric-00.txt",
+      "archive_xml_url": "https://www.ietf.org/archive/id/draft-jones-cryptric-00.xml",
+      "txt_bytes": 12618,
+      "txt_sha256": "18896e5bf0dbb73f9e8a07d664d7d3540d9885847689e227ed4363ed9798e456",
+      "xml_bytes": 9940,
+      "xml_sha256": "34d2a7d2d0e609b40bd92d317ed40b7c2dbc854d9c3ccf48e16bdbd83fe03565",
+      "zenodo_dois": []
+    },
+    {
+      "family": "draft-jones-cryptric",
+      "revision": "draft-jones-cryptric-01",
+      "rev": "01",
+      "title": "Cryptric: A Post-Quantum Cryptographic Metric for Detached Evidence Handoffs",
+      "family_url": "https://datatracker.ietf.org/doc/draft-jones-cryptric/",
+      "frozen_url": "https://datatracker.ietf.org/doc/draft-jones-cryptric/01/",
+      "archive_txt_url": "https://www.ietf.org/archive/id/draft-jones-cryptric-01.txt",
+      "archive_xml_url": "https://www.ietf.org/archive/id/draft-jones-cryptric-01.xml",
+      "txt_bytes": 15536,
+      "txt_sha256": "f3dc9a6157d633d133fb7858b1b9a852400a563ca57422c279d8c2e84d3df9e5",
+      "xml_bytes": 13171,
+      "xml_sha256": "6cf25d9fb4b94155d9bb5325885e69c5602ac3a071ee7656c68c4d97d813b399",
+      "zenodo_dois": []
+    },
+    {
+      "family": "draft-jones-cryptric-ccuv",
+      "revision": "draft-jones-cryptric-ccuv-00",
+      "rev": "00",
+      "title": "Cryptric Compute Unit Velocity for Detached Evidence Handoffs",
+      "family_url": "https://datatracker.ietf.org/doc/draft-jones-cryptric-ccuv/",
+      "frozen_url": "https://datatracker.ietf.org/doc/draft-jones-cryptric-ccuv/00/",
+      "archive_txt_url": "https://www.ietf.org/archive/id/draft-jones-cryptric-ccuv-00.txt",
+      "archive_xml_url": "https://www.ietf.org/archive/id/draft-jones-cryptric-ccuv-00.xml",
+      "txt_bytes": 13246,
+      "txt_sha256": "5233cbd7cf27aea2b17435f5071ea5c9f5223f9c0f8b1e9d8701036f4e0d9ae4",
+      "xml_bytes": 11494,
+      "xml_sha256": "77035e59390e312fe8ee5681247ce173033c5098b0ef4e051acf5a53ccdb790e",
+      "zenodo_dois": []
+    },
+    {
+      "family": "draft-jones-detached-evidence-comparison",
+      "revision": "draft-jones-detached-evidence-comparison-00",
+      "rev": "00",
+      "title": "Reproducible Comparison Findings for Detached Evidence Handoffs",
+      "family_url": "https://datatracker.ietf.org/doc/draft-jones-detached-evidence-comparison/",
+      "frozen_url": "https://datatracker.ietf.org/doc/draft-jones-detached-evidence-comparison/00/",
+      "archive_txt_url": "https://www.ietf.org/archive/id/draft-jones-detached-evidence-comparison-00.txt",
+      "archive_xml_url": "https://www.ietf.org/archive/id/draft-jones-detached-evidence-comparison-00.xml",
+      "txt_bytes": 20035,
+      "txt_sha256": "b2ef9841527eee330ad5352bd60789b4ef11d6d1b2858d0dcefdfee79532c4f8",
+      "xml_bytes": 17703,
+      "xml_sha256": "d2256654ed0ea6f91667d1d606ca12837c9d7d641889bd5123ece58180127d8b",
+      "zenodo_dois": [
+        "10.5281/zenodo.24688401"
+      ]
+    },
+    {
+      "family": "draft-jones-detached-evidence-examination",
+      "revision": "draft-jones-detached-evidence-examination-00",
+      "rev": "00",
+      "title": "Outerprise Ecosystem and Infrastructure: An Examination Manual for Detached Evidence Delivery",
+      "family_url": "https://datatracker.ietf.org/doc/draft-jones-detached-evidence-examination/",
+      "frozen_url": "https://datatracker.ietf.org/doc/draft-jones-detached-evidence-examination/00/",
+      "archive_txt_url": "https://www.ietf.org/archive/id/draft-jones-detached-evidence-examination-00.txt",
+      "archive_xml_url": "https://www.ietf.org/archive/id/draft-jones-detached-evidence-examination-00.xml",
+      "txt_bytes": 28427,
+      "txt_sha256": "1ca7524c43fd52d819d46e6d87fe5d41f74574532b5290fbf2737f53456383ec",
+      "xml_bytes": 26217,
+      "xml_sha256": "d60fc10240ed6f779fa598f76156fb335a4b3d66fa6828191146af7d6a6d9805",
+      "zenodo_dois": [
+        "10.5281/zenodo.24415162",
+        "10.5281/zenodo.24840532"
+      ]
+    },
+    {
+      "family": "draft-jones-detached-evidence-handoffs",
+      "revision": "draft-jones-detached-evidence-handoffs-00",
+      "rev": "00",
+      "title": "Terminology and Architectural Patterns for Detached Evidence Delivery",
+      "family_url": "https://datatracker.ietf.org/doc/draft-jones-detached-evidence-handoffs/",
+      "frozen_url": "https://datatracker.ietf.org/doc/draft-jones-detached-evidence-handoffs/00/",
+      "archive_txt_url": "https://www.ietf.org/archive/id/draft-jones-detached-evidence-handoffs-00.txt",
+      "archive_xml_url": "https://www.ietf.org/archive/id/draft-jones-detached-evidence-handoffs-00.xml",
+      "txt_bytes": 21747,
+      "txt_sha256": "373633d44456310ab4f6ad5852e83d91c80fddf1e4a5a48d17559abdbfa4414b",
+      "xml_bytes": 19932,
+      "xml_sha256": "3690830f8aa9fc859e44a12c5697185472fdb2956c4f38f28379a37edfdf50c9",
+      "zenodo_dois": [
+        "10.5281/zenodo.24415156",
+        "10.5281/zenodo.24415158",
+        "10.5281/zenodo.24840638"
+      ]
+    },
+    {
+      "family": "draft-jones-detached-evidence-handoffs",
+      "revision": "draft-jones-detached-evidence-handoffs-01",
+      "rev": "01",
+      "title": "Terminology and Architectural Patterns for Detached Evidence Delivery",
+      "family_url": "https://datatracker.ietf.org/doc/draft-jones-detached-evidence-handoffs/",
+      "frozen_url": "https://datatracker.ietf.org/doc/draft-jones-detached-evidence-handoffs/01/",
+      "archive_txt_url": "https://www.ietf.org/archive/id/draft-jones-detached-evidence-handoffs-01.txt",
+      "archive_xml_url": "https://www.ietf.org/archive/id/draft-jones-detached-evidence-handoffs-01.xml",
+      "txt_bytes": 21096,
+      "txt_sha256": "ab104a3eca9f13ae79f27a4d1f0e3c33c7226d9436cc0ba615dff3ddd971d425",
+      "xml_bytes": 19397,
+      "xml_sha256": "d2a1ecc587ac24d81129faec332cd7c53f06d4966f076db9819652ba201c0e7a",
+      "zenodo_dois": [
+        "10.5281/zenodo.24415156",
+        "10.5281/zenodo.24415158",
+        "10.5281/zenodo.24840638"
+      ]
+    },
+    {
+      "family": "draft-jones-detached-evidence-handoffs",
+      "revision": "draft-jones-detached-evidence-handoffs-02",
+      "rev": "02",
+      "title": "Terminology and Architectural Patterns for Detached Evidence Delivery",
+      "family_url": "https://datatracker.ietf.org/doc/draft-jones-detached-evidence-handoffs/",
+      "frozen_url": "https://datatracker.ietf.org/doc/draft-jones-detached-evidence-handoffs/02/",
+      "archive_txt_url": "https://www.ietf.org/archive/id/draft-jones-detached-evidence-handoffs-02.txt",
+      "archive_xml_url": "https://www.ietf.org/archive/id/draft-jones-detached-evidence-handoffs-02.xml",
+      "txt_bytes": 33058,
+      "txt_sha256": "9d9e0efd9a306f450f1598ceffbf12b7f7b6bca724e599604af6949238a445a4",
+      "xml_bytes": 30863,
+      "xml_sha256": "ce23f02d3209a6ff93d0067308db41524b37ed43850b3917a3d489301306776e",
+      "zenodo_dois": [
+        "10.5281/zenodo.24415156",
+        "10.5281/zenodo.24415158",
+        "10.5281/zenodo.24840638"
+      ]
+    },
+    {
+      "family": "draft-jones-detached-evidence-handoffs",
+      "revision": "draft-jones-detached-evidence-handoffs-03",
+      "rev": "03",
+      "title": "Terminology and Architectural Patterns for Detached Evidence Delivery",
+      "family_url": "https://datatracker.ietf.org/doc/draft-jones-detached-evidence-handoffs/",
+      "frozen_url": "https://datatracker.ietf.org/doc/draft-jones-detached-evidence-handoffs/03/",
+      "archive_txt_url": "https://www.ietf.org/archive/id/draft-jones-detached-evidence-handoffs-03.txt",
+      "archive_xml_url": "https://www.ietf.org/archive/id/draft-jones-detached-evidence-handoffs-03.xml",
+      "txt_bytes": 43225,
+      "txt_sha256": "beb162f0eacd24308b195df48b394772fa5eb45060be0800bf2342bd3ee357e7",
+      "xml_bytes": 41586,
+      "xml_sha256": "4d5bfa59a289c3aa2e56e88eb3b2afc963d6c09b2ec3fbdbe0340a1246f277f4",
+      "zenodo_dois": [
+        "10.5281/zenodo.24415156",
+        "10.5281/zenodo.24415158",
+        "10.5281/zenodo.24840638"
+      ]
+    },
+    {
+      "family": "draft-jones-fiscal-sponsorship-evidence",
+      "revision": "draft-jones-fiscal-sponsorship-evidence-00",
+      "rev": "00",
+      "title": "Real-World Fiscal Sponsorship Evidence: An Offline Verification Implementation",
+      "family_url": "https://datatracker.ietf.org/doc/draft-jones-fiscal-sponsorship-evidence/",
+      "frozen_url": "https://datatracker.ietf.org/doc/draft-jones-fiscal-sponsorship-evidence/00/",
+      "archive_txt_url": "https://www.ietf.org/archive/id/draft-jones-fiscal-sponsorship-evidence-00.txt",
+      "archive_xml_url": "https://www.ietf.org/archive/id/draft-jones-fiscal-sponsorship-evidence-00.xml",
+      "txt_bytes": 8601,
+      "txt_sha256": "537594f83d62f788f3aec4a76e8b8fadf4c88cb091a3dc8208dcc3af3e99c651",
+      "xml_bytes": 6605,
+      "xml_sha256": "00bfcfd9d3cc87ca5268180f4cec7a50f99866dc5b864715b80769964accf4a3",
+      "zenodo_dois": [
+        "10.5281/zenodo.24807439",
+        "10.5281/zenodo.24840916"
+      ]
+    },
+    {
+      "family": "draft-jones-fiscal-sponsorship-evidence",
+      "revision": "draft-jones-fiscal-sponsorship-evidence-01",
+      "rev": "01",
+      "title": "Real-World Fiscal Sponsorship Evidence: An Offline Verification Implementation",
+      "family_url": "https://datatracker.ietf.org/doc/draft-jones-fiscal-sponsorship-evidence/",
+      "frozen_url": "https://datatracker.ietf.org/doc/draft-jones-fiscal-sponsorship-evidence/01/",
+      "archive_txt_url": "https://www.ietf.org/archive/id/draft-jones-fiscal-sponsorship-evidence-01.txt",
+      "archive_xml_url": "https://www.ietf.org/archive/id/draft-jones-fiscal-sponsorship-evidence-01.xml",
+      "txt_bytes": 9299,
+      "txt_sha256": "37d16404cecc96a56a7dbdec1c7c6a4035d317a0075b18a364d4b24151d824cd",
+      "xml_bytes": 7112,
+      "xml_sha256": "196a27716c876fa43af4443cc1a1278fc13113ed7c2a2c7440f48a084e3e27c2",
+      "zenodo_dois": [
+        "10.5281/zenodo.24807513",
+        "10.5281/zenodo.24840985"
+      ]
+    },
+    {
+      "family": "draft-jones-handoff-lifecycle",
+      "revision": "draft-jones-handoff-lifecycle-00",
+      "rev": "00",
+      "title": "Detached Evidence Across the Startup Survival Lifecycle",
+      "family_url": "https://datatracker.ietf.org/doc/draft-jones-handoff-lifecycle/",
+      "frozen_url": "https://datatracker.ietf.org/doc/draft-jones-handoff-lifecycle/00/",
+      "archive_txt_url": "https://www.ietf.org/archive/id/draft-jones-handoff-lifecycle-00.txt",
+      "archive_xml_url": "https://www.ietf.org/archive/id/draft-jones-handoff-lifecycle-00.xml",
+      "txt_bytes": 42357,
+      "txt_sha256": "d3ce4402841e7bb32899329e1634015c975702079beca4dad745a013a4335b5f",
+      "xml_bytes": 29884,
+      "xml_sha256": "1ed0331c1bfb50c4503c0e6066a5261242f8ac19dd1aa936f2219242c90341e2",
+      "zenodo_dois": []
+    },
+    {
+      "family": "draft-jones-live-publication-crosswalk",
+      "revision": "draft-jones-live-publication-crosswalk-00",
+      "rev": "00",
+      "title": "A Live Publication Crosswalk with Post-Quantum Signed Checkpoints",
+      "family_url": "https://datatracker.ietf.org/doc/draft-jones-live-publication-crosswalk/",
+      "frozen_url": "https://datatracker.ietf.org/doc/draft-jones-live-publication-crosswalk/00/",
+      "archive_txt_url": "https://www.ietf.org/archive/id/draft-jones-live-publication-crosswalk-00.txt",
+      "archive_xml_url": "https://www.ietf.org/archive/id/draft-jones-live-publication-crosswalk-00.xml",
+      "txt_bytes": 10532,
+      "txt_sha256": "b6ce387bc8c45d07056e149e48686b5e3083e93fbde39fe2e748f081626b8943",
+      "xml_bytes": 8756,
+      "xml_sha256": "6d309b59d8c1c5a03051b01b810449a08e817998c26535ef99b15ea61d9300c4",
+      "zenodo_dois": [
+        "10.5281/zenodo.24912037"
+      ]
+    },
+    {
+      "family": "draft-jones-mims-reproducible-draft-review",
+      "revision": "draft-jones-mims-reproducible-draft-review-00",
+      "rev": "00",
+      "title": "A Method for Reproducible Review of Internet-Draft Test Cases",
+      "family_url": "https://datatracker.ietf.org/doc/draft-jones-mims-reproducible-draft-review/",
+      "frozen_url": "https://datatracker.ietf.org/doc/draft-jones-mims-reproducible-draft-review/00/",
+      "archive_txt_url": "https://www.ietf.org/archive/id/draft-jones-mims-reproducible-draft-review-00.txt",
+      "archive_xml_url": "https://www.ietf.org/archive/id/draft-jones-mims-reproducible-draft-review-00.xml",
+      "txt_bytes": 21519,
+      "txt_sha256": "a8036cb5b4835344d3ac50bcaa224962977cef735475aeb25735d24beb5d54e1",
+      "xml_bytes": 22011,
+      "xml_sha256": "e7e9dfbbbbf295beb7ef583b2672e8599523ddc1ae0702a35fb2094532020818",
+      "zenodo_dois": [
+        "10.5281/zenodo.24450421"
+      ]
+    },
+    {
+      "family": "draft-jones-mims-reproducible-draft-review",
+      "revision": "draft-jones-mims-reproducible-draft-review-01",
+      "rev": "01",
+      "title": "A Method for Reproducible Review of Internet-Draft Test Cases",
+      "family_url": "https://datatracker.ietf.org/doc/draft-jones-mims-reproducible-draft-review/",
+      "frozen_url": "https://datatracker.ietf.org/doc/draft-jones-mims-reproducible-draft-review/01/",
+      "archive_txt_url": "https://www.ietf.org/archive/id/draft-jones-mims-reproducible-draft-review-01.txt",
+      "archive_xml_url": "https://www.ietf.org/archive/id/draft-jones-mims-reproducible-draft-review-01.xml",
+      "txt_bytes": 21648,
+      "txt_sha256": "963e3910d7d609cb47df93ec7eb1381b485e7ab0fd51a32cfe33cfbe60fc29fd",
+      "xml_bytes": 22135,
+      "xml_sha256": "dee0d8b2bbe7498bcb3170461861e9e356f55284b60f3488ad3c52ca282aa17d",
+      "zenodo_dois": [
+        "10.5281/zenodo.24537159"
+      ]
+    },
+    {
+      "family": "draft-jones-outerprise-composition",
+      "revision": "draft-jones-outerprise-composition-00",
+      "rev": "00",
+      "title": "Outerprise: Composing Detached Evidence Handoffs",
+      "family_url": "https://datatracker.ietf.org/doc/draft-jones-outerprise-composition/",
+      "frozen_url": "https://datatracker.ietf.org/doc/draft-jones-outerprise-composition/00/",
+      "archive_txt_url": "https://www.ietf.org/archive/id/draft-jones-outerprise-composition-00.txt",
+      "archive_xml_url": "https://www.ietf.org/archive/id/draft-jones-outerprise-composition-00.xml",
+      "txt_bytes": 13362,
+      "txt_sha256": "5993b3e9737c080345a494f37941e5b5f40201c955096dc74668570645c63492",
+      "xml_bytes": 11069,
+      "xml_sha256": "b642db4d833589e9ebf19fa5c9c6b50f6785e70a0c957304dd5bc870f081516e",
+      "zenodo_dois": [
+        "10.5281/zenodo.25002973"
+      ]
+    },
+    {
+      "family": "draft-jones-outerprise-composition",
+      "revision": "draft-jones-outerprise-composition-01",
+      "rev": "01",
+      "title": "Outerprise: Composing Detached Evidence Handoffs",
+      "family_url": "https://datatracker.ietf.org/doc/draft-jones-outerprise-composition/",
+      "frozen_url": "https://datatracker.ietf.org/doc/draft-jones-outerprise-composition/01/",
+      "archive_txt_url": "https://www.ietf.org/archive/id/draft-jones-outerprise-composition-01.txt",
+      "archive_xml_url": "https://www.ietf.org/archive/id/draft-jones-outerprise-composition-01.xml",
+      "txt_bytes": 14979,
+      "txt_sha256": "06c4a4d01a6d7f70055e1fdbf59eae90b8a6361e886326d0da15e14c811b7d19",
+      "xml_bytes": 12429,
+      "xml_sha256": "a2aa41f3c747ed94790a29f5fb3b01cc9ddad92d954724c61b034bd60d4a23c7",
+      "zenodo_dois": [
+        "10.5281/zenodo.25006894"
+      ]
+    },
+    {
+      "family": "draft-jones-outerprise-four-gate-onboarding",
+      "revision": "draft-jones-outerprise-four-gate-onboarding-00",
+      "rev": "00",
+      "title": "Outerprise Entry and the Four Gates for Startup Survival",
+      "family_url": "https://datatracker.ietf.org/doc/draft-jones-outerprise-four-gate-onboarding/",
+      "frozen_url": "https://datatracker.ietf.org/doc/draft-jones-outerprise-four-gate-onboarding/00/",
+      "archive_txt_url": "https://www.ietf.org/archive/id/draft-jones-outerprise-four-gate-onboarding-00.txt",
+      "archive_xml_url": "https://www.ietf.org/archive/id/draft-jones-outerprise-four-gate-onboarding-00.xml",
+      "txt_bytes": 15811,
+      "txt_sha256": "47f25c0d517d5bf4e2114f8b9853ba1c907c3263b129f7c8ee162e37bff1ae65",
+      "xml_bytes": 13661,
+      "xml_sha256": "9edb08c9dd0d09db9262d3d6b73e08f1bb542e8848da3f897131e964d75f2de1",
+      "zenodo_dois": [
+        "10.5281/zenodo.24415135",
+        "10.5281/zenodo.24840485"
+      ]
+    },
+    {
+      "family": "draft-jones-outerprise-handshake",
+      "revision": "draft-jones-outerprise-handshake-00",
+      "rev": "00",
+      "title": "Cryptographic Handshake Profile for Fiscal-Sponsorship Onboarding and Outer Pilot Execution",
+      "family_url": "https://datatracker.ietf.org/doc/draft-jones-outerprise-handshake/",
+      "frozen_url": "https://datatracker.ietf.org/doc/draft-jones-outerprise-handshake/00/",
+      "archive_txt_url": "https://www.ietf.org/archive/id/draft-jones-outerprise-handshake-00.txt",
+      "archive_xml_url": "https://www.ietf.org/archive/id/draft-jones-outerprise-handshake-00.xml",
+      "txt_bytes": 19892,
+      "txt_sha256": "b7599a97cece20da46faa3dabe79bebd1e58c777fde0072ec8401c7c9064c008",
+      "xml_bytes": 17426,
+      "xml_sha256": "2453065384353bfb2f55776e368efc55fd1a1ed174fab056ace010d004f8ec1d",
+      "zenodo_dois": [
+        "10.5281/zenodo.24536645"
+      ]
+    },
+    {
+      "family": "draft-jones-outerprise-handshake",
+      "revision": "draft-jones-outerprise-handshake-01",
+      "rev": "01",
+      "title": "Cryptographic Handshake Profile for Fiscal-Sponsorship Onboarding and Outer Pilot Execution",
+      "family_url": "https://datatracker.ietf.org/doc/draft-jones-outerprise-handshake/",
+      "frozen_url": "https://datatracker.ietf.org/doc/draft-jones-outerprise-handshake/01/",
+      "archive_txt_url": "https://www.ietf.org/archive/id/draft-jones-outerprise-handshake-01.txt",
+      "archive_xml_url": "https://www.ietf.org/archive/id/draft-jones-outerprise-handshake-01.xml",
+      "txt_bytes": 23583,
+      "txt_sha256": "468b70609f4ecd03e8dd463df2b1eb14ff8a43abef4a16af58e56903bcf701f8",
+      "xml_bytes": 20852,
+      "xml_sha256": "b5b3c7dfd0ff17ac1014f4d24db7e0c4c5f8f03b5e3d58eb92aeed9f19f8de35",
+      "zenodo_dois": [
+        "10.5281/zenodo.24536645"
+      ]
+    },
+    {
+      "family": "draft-jones-outerprise-paper-api",
+      "revision": "draft-jones-outerprise-paper-api-00",
+      "rev": "00",
+      "title": "Paper API: Detached Binding of Printed Evidence to a Digital Source",
+      "family_url": "https://datatracker.ietf.org/doc/draft-jones-outerprise-paper-api/",
+      "frozen_url": "https://datatracker.ietf.org/doc/draft-jones-outerprise-paper-api/00/",
+      "archive_txt_url": "https://www.ietf.org/archive/id/draft-jones-outerprise-paper-api-00.txt",
+      "archive_xml_url": "https://www.ietf.org/archive/id/draft-jones-outerprise-paper-api-00.xml",
+      "txt_bytes": 22678,
+      "txt_sha256": "26e29c2489f4b8e5f103230e15c1c3ff563d720af24c414b54eaecacb5675d99",
+      "xml_bytes": 20486,
+      "xml_sha256": "3ee7cb519bea70e2639e526cda93c2bb8bb9b581b231c118e420cf3f2d5e9497",
+      "zenodo_dois": [
+        "10.5281/zenodo.24688379"
+      ]
+    },
+    {
+      "family": "draft-jones-outerprise-paper-api",
+      "revision": "draft-jones-outerprise-paper-api-01",
+      "rev": "01",
+      "title": "Paper API: Detached Binding of Printed Evidence to a Digital Source",
+      "family_url": "https://datatracker.ietf.org/doc/draft-jones-outerprise-paper-api/",
+      "frozen_url": "https://datatracker.ietf.org/doc/draft-jones-outerprise-paper-api/01/",
+      "archive_txt_url": "https://www.ietf.org/archive/id/draft-jones-outerprise-paper-api-01.txt",
+      "archive_xml_url": "https://www.ietf.org/archive/id/draft-jones-outerprise-paper-api-01.xml",
+      "txt_bytes": 25637,
+      "txt_sha256": "2d96f1ed3b055c0a68b9a0eeb1b0e332d9d100358fee41199a24c414722ba376",
+      "xml_bytes": 23208,
+      "xml_sha256": "1506b887376d0d7d486e9d48184b1266f0ff1252e12c96651c2ffaf2593dd3c6",
+      "zenodo_dois": [
+        "10.5281/zenodo.24688379"
+      ]
+    },
+    {
+      "family": "draft-jones-outerprise-public-pair-key-pqc",
+      "revision": "draft-jones-outerprise-public-pair-key-pqc-00",
+      "rev": "00",
+      "title": "Outerprise Public Pair Keys: QR Merkle Lineage and Migration to ML-DSA-87",
+      "family_url": "https://datatracker.ietf.org/doc/draft-jones-outerprise-public-pair-key-pqc/",
+      "frozen_url": "https://datatracker.ietf.org/doc/draft-jones-outerprise-public-pair-key-pqc/00/",
+      "archive_txt_url": "https://www.ietf.org/archive/id/draft-jones-outerprise-public-pair-key-pqc-00.txt",
+      "archive_xml_url": "https://www.ietf.org/archive/id/draft-jones-outerprise-public-pair-key-pqc-00.xml",
+      "txt_bytes": 16423,
+      "txt_sha256": "e108ea9e3510f99c1d9eec003113f5a5aaa48fdda05f3f964cb86c3edab16752",
+      "xml_bytes": 15268,
+      "xml_sha256": "91b28d79d7e7f00c67fa3f558966ac76816fd0ac0382b7e4c7177d9d4b7f41e0",
+      "zenodo_dois": []
+    },
+    {
+      "family": "draft-jones-outerprise-public-pair-key-pqc",
+      "revision": "draft-jones-outerprise-public-pair-key-pqc-01",
+      "rev": "01",
+      "title": "Outerprise Public Pair Keys: QR Merkle Lineage and Migration to ML-DSA-87",
+      "family_url": "https://datatracker.ietf.org/doc/draft-jones-outerprise-public-pair-key-pqc/",
+      "frozen_url": "https://datatracker.ietf.org/doc/draft-jones-outerprise-public-pair-key-pqc/01/",
+      "archive_txt_url": "https://www.ietf.org/archive/id/draft-jones-outerprise-public-pair-key-pqc-01.txt",
+      "archive_xml_url": "https://www.ietf.org/archive/id/draft-jones-outerprise-public-pair-key-pqc-01.xml",
+      "txt_bytes": 19521,
+      "txt_sha256": "930b1f859994fb7e0cdd3ee0e5824495f708ee0f6c6a04088cc1a1e8f25c649c",
+      "xml_bytes": 18110,
+      "xml_sha256": "1df6fb173e15a00c86f4e63b5c5253fa16a06da3feedb36f052a975aab3b6f45",
+      "zenodo_dois": []
+    },
+    {
+      "family": "draft-jones-outerprise-visual-manual",
+      "revision": "draft-jones-outerprise-visual-manual-00",
+      "rev": "00",
+      "title": "Outerprise Ecosystem and Infrastructure: Visual Manual and Machine-Readable Companion",
+      "family_url": "https://datatracker.ietf.org/doc/draft-jones-outerprise-visual-manual/",
+      "frozen_url": "https://datatracker.ietf.org/doc/draft-jones-outerprise-visual-manual/00/",
+      "archive_txt_url": "https://www.ietf.org/archive/id/draft-jones-outerprise-visual-manual-00.txt",
+      "archive_xml_url": "https://www.ietf.org/archive/id/draft-jones-outerprise-visual-manual-00.xml",
+      "txt_bytes": 53825,
+      "txt_sha256": "82de0282c81d81ca8a56902a7d2e7bc008c4fb1a0e144754870642f4669f0413",
+      "xml_bytes": 61520,
+      "xml_sha256": "be149e46cc0c7625d9a33aa43d7ab425a67403aa5961ec2c7e0ddea880835af2",
+      "zenodo_dois": [
+        "10.5281/zenodo.24415152",
+        "10.5281/zenodo.24840686"
+      ]
+    },
+    {
+      "family": "draft-jones-scitt-dual-receipt",
+      "revision": "draft-jones-scitt-dual-receipt-00",
+      "rev": "00",
+      "title": "A Dual-Receipt Profile for Binding a Decision Statement to an Independent Policy Evaluation Statement",
+      "family_url": "https://datatracker.ietf.org/doc/draft-jones-scitt-dual-receipt/",
+      "frozen_url": "https://datatracker.ietf.org/doc/draft-jones-scitt-dual-receipt/00/",
+      "archive_txt_url": "https://www.ietf.org/archive/id/draft-jones-scitt-dual-receipt-00.txt",
+      "archive_xml_url": "https://www.ietf.org/archive/id/draft-jones-scitt-dual-receipt-00.xml",
+      "txt_bytes": 60872,
+      "txt_sha256": "87f922b7785f1c9792c9f789e0df8ee1b20a4a73f179fa3b2b092ed7563ff125",
+      "xml_bytes": 65121,
+      "xml_sha256": "6d046e638a351b77d2f1739f91f1e6dc957f691a05106602f1a0bdf119bc7708",
+      "zenodo_dois": [
+        "10.5281/zenodo.24415155",
+        "10.5281/zenodo.24840581"
+      ]
+    },
+    {
+      "family": "draft-jones-scitt-dual-receipt",
+      "revision": "draft-jones-scitt-dual-receipt-01",
+      "rev": "01",
+      "title": "A Dual-Receipt Profile for Binding a Decision Statement to an Independent Policy Evaluation Statement",
+      "family_url": "https://datatracker.ietf.org/doc/draft-jones-scitt-dual-receipt/",
+      "frozen_url": "https://datatracker.ietf.org/doc/draft-jones-scitt-dual-receipt/01/",
+      "archive_txt_url": "https://www.ietf.org/archive/id/draft-jones-scitt-dual-receipt-01.txt",
+      "archive_xml_url": "https://www.ietf.org/archive/id/draft-jones-scitt-dual-receipt-01.xml",
+      "txt_bytes": 66631,
+      "txt_sha256": "3c0ba84e7886a5c01321257be4f9979319fbd47448e5a4cde8b02b8f54272308",
+      "xml_bytes": 71391,
+      "xml_sha256": "6df6118235f40c54726bcf2be558cccac2148abe0a43c7c6546560341cd441fd",
+      "zenodo_dois": [
+        "10.5281/zenodo.24415155",
+        "10.5281/zenodo.24840581"
+      ]
+    },
+    {
+      "family": "draft-jones-scitt-dual-receipt",
+      "revision": "draft-jones-scitt-dual-receipt-02",
+      "rev": "02",
+      "title": "A Dual-Receipt Profile for Binding a Decision Statement to an Independent Policy Evaluation Statement",
+      "family_url": "https://datatracker.ietf.org/doc/draft-jones-scitt-dual-receipt/",
+      "frozen_url": "https://datatracker.ietf.org/doc/draft-jones-scitt-dual-receipt/02/",
+      "archive_txt_url": "https://www.ietf.org/archive/id/draft-jones-scitt-dual-receipt-02.txt",
+      "archive_xml_url": "https://www.ietf.org/archive/id/draft-jones-scitt-dual-receipt-02.xml",
+      "txt_bytes": 71117,
+      "txt_sha256": "67a0704e524f29217adc189d08a81298e8961e046eeeed4f126901587e9be167",
+      "xml_bytes": 76069,
+      "xml_sha256": "c158b0d39f61df3398d19cd30a4b64ae7a3827b9ae28ebe81f094638b9b32627",
+      "zenodo_dois": [
+        "10.5281/zenodo.24415155",
+        "10.5281/zenodo.24840581"
+      ]
+    },
+    {
+      "family": "draft-jones-scitt-pain-point-resolutions",
+      "revision": "draft-jones-scitt-pain-point-resolutions-00",
+      "rev": "00",
+      "title": "Resolution of SCITT and W3C Verification Ambiguities via Detached Evidence Profiles",
+      "family_url": "https://datatracker.ietf.org/doc/draft-jones-scitt-pain-point-resolutions/",
+      "frozen_url": "https://datatracker.ietf.org/doc/draft-jones-scitt-pain-point-resolutions/00/",
+      "archive_txt_url": "https://www.ietf.org/archive/id/draft-jones-scitt-pain-point-resolutions-00.txt",
+      "archive_xml_url": "https://www.ietf.org/archive/id/draft-jones-scitt-pain-point-resolutions-00.xml",
+      "txt_bytes": 45487,
+      "txt_sha256": "d473aea8f84997b846751a17e8bf49c5171eb12398193be20fc0b0e6b2256181",
+      "xml_bytes": 46785,
+      "xml_sha256": "7004fe32673668603cd0db6dc9df1a4f7ab0fb891ec642940fd9b1d10e4a83e2",
+      "zenodo_dois": [
+        "10.5281/zenodo.24537179"
+      ]
+    },
+    {
+      "family": "draft-jones-scitt-pqc-migration",
+      "revision": "draft-jones-scitt-pqc-migration-00",
+      "rev": "00",
+      "title": "Post-Quantum Migration for Detached Evidence Handoffs",
+      "family_url": "https://datatracker.ietf.org/doc/draft-jones-scitt-pqc-migration/",
+      "frozen_url": "https://datatracker.ietf.org/doc/draft-jones-scitt-pqc-migration/00/",
+      "archive_txt_url": "https://www.ietf.org/archive/id/draft-jones-scitt-pqc-migration-00.txt",
+      "archive_xml_url": "https://www.ietf.org/archive/id/draft-jones-scitt-pqc-migration-00.xml",
+      "txt_bytes": 12585,
+      "txt_sha256": "f2572efcc1e7381831fce85012915faf80a9e44cbf56eea46dd4cc9371e3cf59",
+      "xml_bytes": 12479,
+      "xml_sha256": "8458dfc3a82e4ec6eebeb024d2fced79c6b4663c1aeb733ad01a21bab4889888",
+      "zenodo_dois": [
+        "10.5281/zenodo.24803444"
+      ]
+    },
+    {
+      "family": "draft-jones-scitt-pqc-migration",
+      "revision": "draft-jones-scitt-pqc-migration-01",
+      "rev": "01",
+      "title": "Post-Quantum Migration for Detached Evidence Handoffs",
+      "family_url": "https://datatracker.ietf.org/doc/draft-jones-scitt-pqc-migration/",
+      "frozen_url": "https://datatracker.ietf.org/doc/draft-jones-scitt-pqc-migration/01/",
+      "archive_txt_url": "https://www.ietf.org/archive/id/draft-jones-scitt-pqc-migration-01.txt",
+      "archive_xml_url": "https://www.ietf.org/archive/id/draft-jones-scitt-pqc-migration-01.xml",
+      "txt_bytes": 15317,
+      "txt_sha256": "d9410c82419281ae98a9d0ea3ec56e5835e2bfd9a507fd02b20c8d124b898643",
+      "xml_bytes": 15053,
+      "xml_sha256": "9eede18cd705d32027448d0ebcdb37c71523fb98e1af364f8152ee2b9b12c5ab",
+      "zenodo_dois": [
+        "10.5281/zenodo.24822939"
+      ]
+    },
+    {
+      "family": "draft-jones-taylor-cose-merkle-reproduction",
+      "revision": "draft-jones-taylor-cose-merkle-reproduction-00",
+      "rev": "00",
+      "title": "Reproduction of SHA-384 and SHA-512 Merkle Tree Vectors for COSE Receipts",
+      "family_url": "https://datatracker.ietf.org/doc/draft-jones-taylor-cose-merkle-reproduction/",
+      "frozen_url": "https://datatracker.ietf.org/doc/draft-jones-taylor-cose-merkle-reproduction/00/",
+      "archive_txt_url": "https://www.ietf.org/archive/id/draft-jones-taylor-cose-merkle-reproduction-00.txt",
+      "archive_xml_url": "https://www.ietf.org/archive/id/draft-jones-taylor-cose-merkle-reproduction-00.xml",
+      "txt_bytes": 7220,
+      "txt_sha256": "8d67be515a9597387f1c27d1d285a80961fcc5988c3c9d1cd9f9d5fc391dbaa5",
+      "xml_bytes": 5326,
+      "xml_sha256": "6759b883791deb7edbbe3a935e0a6c1ae1b0940dfd1642593afef205039e1bc4",
+      "zenodo_dois": []
+    }
+  ],
+  "zenodo_records": [
+    {
+      "id": 23873355,
+      "doi": "10.5281/zenodo.23873355",
+      "conceptdoi": "10.5281/zenodo.23873354",
+      "conceptrecid": "23873354",
+      "title": "Outerprise specification surface",
+      "publication_date": "2026-11-01",
+      "version": "v0.1.1",
+      "resource_type": {
+        "title": "Software",
+        "type": "software"
+      },
+      "creators": [
+        {
+          "name": "Entercation Info Inc.",
+          "affiliation": null
+        }
+      ],
+      "files": [
+        {
+          "key": "entercation2021-hue/outerprise-spec-v0.1.1.zip",
+          "size": 8361106,
+          "checksum": "md5:b17181f4cce33e6540db5860f06a2307"
+        }
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://github.com/entercation2021-hue/outerprise-spec/tree/v0.1.1",
+          "relation": "isSupplementTo",
+          "resource_type": "software",
+          "scheme": "url"
+        },
+        {
+          "identifier": "https://outerprise-knowledge-library.lovable.app/publications",
+          "relation": "references",
+          "resource_type": "other",
+          "scheme": "url"
+        }
+      ]
+    },
+    {
+      "id": 23873552,
+      "doi": "10.5281/zenodo.23873552",
+      "conceptdoi": "10.5281/zenodo.23873354",
+      "conceptrecid": "23873354",
+      "title": "Outerprise specification surface",
+      "publication_date": "2026-11-01",
+      "version": "v0.1.2",
+      "resource_type": {
+        "title": "Software",
+        "type": "software"
+      },
+      "creators": [
+        {
+          "name": "Entercation Info Inc.",
+          "affiliation": null
+        }
+      ],
+      "files": [
+        {
+          "key": "entercation2021-hue/outerprise-spec-v0.1.2.zip",
+          "size": 8361579,
+          "checksum": "md5:399474152e8307b9e85989c4a8706501"
+        }
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://github.com/entercation2021-hue/outerprise-spec/tree/v0.1.2",
+          "relation": "isSupplementTo",
+          "resource_type": "software",
+          "scheme": "url"
+        },
+        {
+          "identifier": "https://outerprise-knowledge-library.lovable.app/publications",
+          "relation": "references",
+          "resource_type": "other",
+          "scheme": "url"
+        }
+      ]
+    },
+    {
+      "id": 23993510,
+      "doi": "10.5281/zenodo.23993510",
+      "conceptdoi": "10.5281/zenodo.23993509",
+      "conceptrecid": "23993509",
+      "title": "Outerprise Data Center Transparency: Synthetic Demonstration and Evidence Boundaries",
+      "publication_date": "2026-11-06",
+      "version": "0.1.0",
+      "resource_type": {
+        "title": "Report",
+        "type": "publication",
+        "subtype": "report"
+      },
+      "creators": [
+        {
+          "name": "Jones, Vince",
+          "affiliation": "Entercation Info Inc.",
+          "orcid": "0009-0008-6712-8136"
+        }
+      ],
+      "files": [
+        {
+          "key": "Outerprise_Data_Center_Zenodo_Deposit.zip",
+          "size": 4330,
+          "checksum": "md5:4603d21cde56266d309f0ba310748e7e"
+        }
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "10.5281/zenodo.23873552",
+          "relation": "references",
+          "resource_type": "software",
+          "scheme": "doi"
+        }
+      ]
+    },
+    {
+      "id": 24177899,
+      "doi": "10.5281/zenodo.24177899",
+      "conceptdoi": "10.5281/zenodo.24177898",
+      "conceptrecid": "24177898",
+      "title": "Outerprise Institutional Genesis Protocol (OIGP) v1.3.1: Cryptographic Fiscal Sponsorship State Machine",
+      "publication_date": "2026-11-12",
+      "version": "1.3.1-hardened",
+      "resource_type": {
+        "title": "Software",
+        "type": "software"
+      },
+      "creators": [
+        {
+          "name": "Jones, Vince",
+          "affiliation": "Entercation Info Inc.",
+          "orcid": "0009-0008-6712-8136"
+        }
+      ],
+      "files": [
+        {
+          "key": "OIGP_v1.3.1_Hardened.zip",
+          "size": 94462,
+          "checksum": "md5:ecc33fbe2deacfbb4cbbb7ce3804d186"
+        }
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "10.5281/zenodo.23873552",
+          "relation": "references",
+          "resource_type": "publication-technicalnote",
+          "scheme": "doi"
+        }
+      ]
+    },
+    {
+      "id": 24182132,
+      "doi": "10.5281/zenodo.24182132",
+      "conceptdoi": "10.5281/zenodo.24182131",
+      "conceptrecid": "24182131",
+      "title": "Outerprise Waste Metric: Branded Forensic Report and Publication Guide",
+      "publication_date": "2026-11-13",
+      "version": "v1",
+      "resource_type": {
+        "title": "Report",
+        "type": "publication",
+        "subtype": "report"
+      },
+      "creators": [
+        {
+          "name": "Jones, Vince",
+          "affiliation": "Entercation Info Inc.",
+          "orcid": "0009-0008-6712-8136"
+        }
+      ],
+      "files": [
+        {
+          "key": "OWM_Forensic_Report_MiMS_Branded.pdf",
+          "size": 293185,
+          "checksum": "md5:e0396e136823da7abb32d111239b91f9"
+        },
+        {
+          "key": "Outerprise_Branded_Publication_Guide.pdf",
+          "size": 286429,
+          "checksum": "md5:ec6a6be7a834d6bf93861bed532ddef2"
+        }
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "10.5281/zenodo.24177899",
+          "relation": "references",
+          "resource_type": "software",
+          "scheme": "doi"
+        },
+        {
+          "identifier": "10.5281/zenodo.23993510",
+          "relation": "references",
+          "resource_type": "publication-report",
+          "scheme": "doi"
+        },
+        {
+          "identifier": "10.5281/zenodo.23873552",
+          "relation": "references",
+          "resource_type": "software",
+          "scheme": "doi"
+        }
+      ]
+    },
+    {
+      "id": 24197013,
+      "doi": "10.5281/zenodo.24197013",
+      "conceptdoi": "10.5281/zenodo.24177898",
+      "conceptrecid": "24177898",
+      "title": "Outerprise Institutional Genesis Protocol (OIGP) v1.3.4: Public Documentation and Synthetic Case Study",
+      "publication_date": "2026-11-13",
+      "version": "1.3.4-hardened-documentation",
+      "resource_type": {
+        "title": "Software documentation",
+        "type": "publication",
+        "subtype": "softwaredocumentation"
+      },
+      "creators": [
+        {
+          "name": "Jones, Vince",
+          "affiliation": "Entercation Info Inc.",
+          "orcid": "0009-0008-6712-8136"
+        }
+      ],
+      "files": [
+        {
+          "key": "OIGP_v1.3.4_Documentation.zip",
+          "size": 13843,
+          "checksum": "md5:bbc5bfc0c6ca035e178eb10bacc24a10"
+        }
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "10.5281/zenodo.23873552",
+          "relation": "references",
+          "resource_type": "publication-technicalnote",
+          "scheme": "doi"
+        }
+      ]
+    },
+    {
+      "id": 24305668,
+      "doi": "10.5281/zenodo.24305668",
+      "conceptdoi": "10.5281/zenodo.24305667",
+      "conceptrecid": "24305667",
+      "title": "Outerprise Lexicon: Enterprise Integration and Detached Evidence Delivery",
+      "publication_date": "2026-11-17",
+      "version": "1.0",
+      "resource_type": {
+        "title": "Report",
+        "type": "publication",
+        "subtype": "report"
+      },
+      "creators": [
+        {
+          "name": "Jones, Vince",
+          "affiliation": "Entercation Info Inc.",
+          "orcid": "0009-0008-6712-8136"
+        }
+      ],
+      "files": [
+        {
+          "key": "outerprise-lexicon-v1.0.zip",
+          "size": 4051,
+          "checksum": "md5:ef4d15e5cbd1806658339695cb352af5"
+        },
+        {
+          "key": "LICENSE",
+          "size": 1078,
+          "checksum": "md5:352102d82f4ed60e0f92721ae8009f3e"
+        },
+        {
+          "key": "outerprise-lexicon-v1.0 (1).md",
+          "size": 6900,
+          "checksum": "md5:f8b0d476e3a6ac0291cebe9d6578c88d"
+        },
+        {
+          "key": "outerprise-lexicon-v1.0.md",
+          "size": 6900,
+          "checksum": "md5:f8b0d476e3a6ac0291cebe9d6578c88d"
+        }
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "10.5281/zenodo.23873552",
+          "relation": "references",
+          "resource_type": "software",
+          "scheme": "doi"
+        },
+        {
+          "identifier": "10.5281/zenodo.24182132",
+          "relation": "references",
+          "resource_type": "publication-report",
+          "scheme": "doi"
+        }
+      ]
+    },
+    {
+      "id": 24415135,
+      "doi": "10.5281/zenodo.24415135",
+      "conceptdoi": "10.5281/zenodo.24415134",
+      "conceptrecid": "24415134",
+      "title": "Outerprise Entry and the Four Gates for Startup Survival",
+      "publication_date": "2026-11-19",
+      "version": "draft-jones-outerprise-four-gate-onboarding-00",
+      "resource_type": {
+        "title": "Preprint",
+        "type": "publication",
+        "subtype": "preprint"
+      },
+      "creators": [
+        {
+          "name": "Jones, Vince",
+          "affiliation": "Entercation Info Inc.",
+          "orcid": "0009-0008-6712-8136"
+        }
+      ],
+      "files": [
+        {
+          "key": "draft-jones-outerprise-four-gate-onboarding-00.txt",
+          "size": 15811,
+          "checksum": "md5:85c649f239f57d59b2bca415dd067bda"
+        }
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://datatracker.ietf.org/doc/draft-jones-outerprise-four-gate-onboarding/00/",
+          "relation": "isDerivedFrom",
+          "resource_type": "other",
+          "scheme": "url"
+        }
+      ]
+    },
+    {
+      "id": 24415152,
+      "doi": "10.5281/zenodo.24415152",
+      "conceptdoi": "10.5281/zenodo.24415151",
+      "conceptrecid": "24415151",
+      "title": "Outerprise Ecosystem and Infrastructure: Visual Manual and Machine-Readable Companion",
+      "publication_date": "2026-11-17",
+      "version": "draft-jones-outerprise-visual-manual-00",
+      "resource_type": {
+        "title": "Preprint",
+        "type": "publication",
+        "subtype": "preprint"
+      },
+      "creators": [
+        {
+          "name": "Jones, Vince",
+          "affiliation": "Entercation Info Inc.",
+          "orcid": "0009-0008-6712-8136"
+        }
+      ],
+      "files": [
+        {
+          "key": "draft-jones-outerprise-visual-manual-00.txt",
+          "size": 53825,
+          "checksum": "md5:e10fbee23d736c606fe9e8b9efdd15d6"
+        },
+        {
+          "key": "Outerprise-Visual-Manual-Reading-Copy-Part-1.pdf",
+          "size": 1910545,
+          "checksum": "md5:6cca6009ee72b2be8b2b08e8a6c8a6d2"
+        },
+        {
+          "key": "Outerprise-Visual-Manual-Reading-Copy-Part-2.pdf",
+          "size": 3811423,
+          "checksum": "md5:dc8b75d476a5007077eecd8e24dc9538"
+        },
+        {
+          "key": "Outerprise-Visual-Manual-Pages-115-126.pdf",
+          "size": 1036112,
+          "checksum": "md5:acf4f3a85f0a88241c4874d5096888a8"
+        },
+        {
+          "key": "Outerprise-Visual-Manual-Pages-103-114.pdf",
+          "size": 1384760,
+          "checksum": "md5:22ed463e1ca8ba5129dbd4779c37248d"
+        },
+        {
+          "key": "Outerprise-Visual-Manual-Pages-175-182.pdf",
+          "size": 512370,
+          "checksum": "md5:a92fd9a1c8f5523d834249f7152e64a7"
+        },
+        {
+          "key": "Outerprise-Visual-Manual-Pages-091-102.pdf",
+          "size": 1298127,
+          "checksum": "md5:743d5e29b863a6d9f842579114202dfd"
+        },
+        {
+          "key": "Outerprise-Visual-Manual-Pages-127-138.pdf",
+          "size": 1428901,
+          "checksum": "md5:da6d62808c719390aed9f0af5cb242fe"
+        },
+        {
+          "key": "Outerprise-Visual-Manual-Pages-151-162.pdf",
+          "size": 1501346,
+          "checksum": "md5:1dc57abc4da914f29f53c5936b56d4ef"
+        },
+        {
+          "key": "Outerprise-Visual-Manual-Pages-139-150.pdf",
+          "size": 1360880,
+          "checksum": "md5:f8ec2c9ae374c906e9040336f0c42ad3"
+        },
+        {
+          "key": "Outerprise-Visual-Manual-Pages-163-174.pdf",
+          "size": 1198067,
+          "checksum": "md5:21589bc99fd85313396227ed044b6482"
+        }
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://datatracker.ietf.org/doc/draft-jones-outerprise-visual-manual/00/",
+          "relation": "isDerivedFrom",
+          "resource_type": "other",
+          "scheme": "url"
+        }
+      ]
+    },
+    {
+      "id": 24415155,
+      "doi": "10.5281/zenodo.24415155",
+      "conceptdoi": "10.5281/zenodo.24415153",
+      "conceptrecid": "24415153",
+      "title": "A Dual-Receipt Profile for Binding a Decision Statement to an Independent Policy Evaluation Statement",
+      "publication_date": "2026-11-20",
+      "version": "draft-jones-scitt-dual-receipt-02",
+      "resource_type": {
+        "title": "Preprint",
+        "type": "publication",
+        "subtype": "preprint"
+      },
+      "creators": [
+        {
+          "name": "Jones, Vince",
+          "affiliation": "Entercation Info Inc.",
+          "orcid": "0009-0008-6712-8136"
+        }
+      ],
+      "files": [
+        {
+          "key": "draft-jones-scitt-dual-receipt-00.txt",
+          "size": 60872,
+          "checksum": "md5:e9f3e4537718587a6cd46bd95af60a99"
+        },
+        {
+          "key": "draft-jones-scitt-dual-receipt-01.txt",
+          "size": 66631,
+          "checksum": "md5:739890810a76b56efa6365ab93f7bfbd"
+        },
+        {
+          "key": "draft-jones-scitt-dual-receipt-02.txt",
+          "size": 71117,
+          "checksum": "md5:3f02e0710908d4e414fde69cfaaba20f"
+        }
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://datatracker.ietf.org/doc/draft-jones-scitt-dual-receipt/02/",
+          "relation": "isDerivedFrom",
+          "resource_type": "other",
+          "scheme": "url"
+        }
+      ]
+    },
+    {
+      "id": 24415156,
+      "doi": "10.5281/zenodo.24415156",
+      "conceptdoi": "10.5281/zenodo.24415154",
+      "conceptrecid": "24415154",
+      "title": "Terminology and Architectural Patterns for Detached Evidence Delivery",
+      "publication_date": "2026-11-18",
+      "version": "draft-jones-detached-evidence-handoffs-03",
+      "resource_type": {
+        "title": "Preprint",
+        "type": "publication",
+        "subtype": "preprint"
+      },
+      "creators": [
+        {
+          "name": "Jones, Vince",
+          "affiliation": "Entercation Info Inc.",
+          "orcid": "0009-0008-6712-8136"
+        }
+      ],
+      "files": [
+        {
+          "key": "draft-jones-detached-evidence-handoffs-00.txt",
+          "size": 21747,
+          "checksum": "md5:bde1623431711b213165bc8a124a6d3c"
+        },
+        {
+          "key": "draft-jones-detached-evidence-handoffs-01.txt",
+          "size": 21096,
+          "checksum": "md5:e36a6381be52e4e5b998342f1d7117a8"
+        },
+        {
+          "key": "draft-jones-detached-evidence-handoffs-02.txt",
+          "size": 33058,
+          "checksum": "md5:2e7c9020dd5cc368a0aeced73ffb465c"
+        },
+        {
+          "key": "draft-jones-detached-evidence-handoffs-03.txt",
+          "size": 43225,
+          "checksum": "md5:a06c1d7456eb0851ca9edfb4821a343d"
+        }
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://datatracker.ietf.org/doc/draft-jones-detached-evidence-handoffs/03/",
+          "relation": "isDerivedFrom",
+          "resource_type": "other",
+          "scheme": "url"
+        }
+      ]
+    },
+    {
+      "id": 24415158,
+      "doi": "10.5281/zenodo.24415158",
+      "conceptdoi": "10.5281/zenodo.24415157",
+      "conceptrecid": "24415157",
+      "title": "Terminology and Architectural Patterns for Detached Evidence Delivery",
+      "publication_date": "2026-11-18",
+      "version": "draft-jones-detached-evidence-handoffs-03",
+      "resource_type": {
+        "title": "Preprint",
+        "type": "publication",
+        "subtype": "preprint"
+      },
+      "creators": [
+        {
+          "name": "Jones, Vince",
+          "affiliation": "Entercation Info Inc.",
+          "orcid": "0009-0008-6712-8136"
+        }
+      ],
+      "files": [
+        {
+          "key": "draft-jones-detached-evidence-handoffs-00.txt",
+          "size": 21747,
+          "checksum": "md5:bde1623431711b213165bc8a124a6d3c"
+        },
+        {
+          "key": "draft-jones-detached-evidence-handoffs-01.txt",
+          "size": 21096,
+          "checksum": "md5:e36a6381be52e4e5b998342f1d7117a8"
+        },
+        {
+          "key": "draft-jones-detached-evidence-handoffs-02.txt",
+          "size": 33058,
+          "checksum": "md5:2e7c9020dd5cc368a0aeced73ffb465c"
+        },
+        {
+          "key": "draft-jones-detached-evidence-handoffs-03.txt",
+          "size": 43225,
+          "checksum": "md5:a06c1d7456eb0851ca9edfb4821a343d"
+        }
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://datatracker.ietf.org/doc/draft-jones-detached-evidence-handoffs/03/",
+          "relation": "isDerivedFrom",
+          "resource_type": "other",
+          "scheme": "url"
+        }
+      ]
+    },
+    {
+      "id": 24415162,
+      "doi": "10.5281/zenodo.24415162",
+      "conceptdoi": "10.5281/zenodo.24415161",
+      "conceptrecid": "24415161",
+      "title": "Outerprise Ecosystem and Infrastructure: An Examination Manual for Detached Evidence Delivery",
+      "publication_date": "2026-11-17",
+      "version": "draft-jones-detached-evidence-examination-00",
+      "resource_type": {
+        "title": "Preprint",
+        "type": "publication",
+        "subtype": "preprint"
+      },
+      "creators": [
+        {
+          "name": "Jones, Vince",
+          "affiliation": "Entercation Info Inc.",
+          "orcid": "0009-0008-6712-8136"
+        }
+      ],
+      "files": [
+        {
+          "key": "draft-jones-detached-evidence-examination-00.txt",
+          "size": 28427,
+          "checksum": "md5:a4b1150cd1b34d89b2e89b71c1acbad6"
+        }
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://datatracker.ietf.org/doc/draft-jones-detached-evidence-examination/00/",
+          "relation": "isDerivedFrom",
+          "resource_type": "other",
+          "scheme": "url"
+        }
+      ]
+    },
+    {
+      "id": 24450421,
+      "doi": "10.5281/zenodo.24450421",
+      "conceptdoi": "10.5281/zenodo.24450420",
+      "conceptrecid": "24450420",
+      "title": "A Method for Reproducible Review of Internet-Draft Test Cases",
+      "publication_date": "2026-11-22",
+      "version": "00",
+      "resource_type": {
+        "title": "Preprint",
+        "type": "publication",
+        "subtype": "preprint"
+      },
+      "creators": [
+        {
+          "name": "Jones, Vince",
+          "affiliation": "Entercation Info Inc.",
+          "orcid": "0009-0008-6712-8136"
+        }
+      ],
+      "files": [
+        {
+          "key": "draft-jones-mims-reproducible-draft-review-00.pdf",
+          "size": 17714,
+          "checksum": "md5:95f8f56259f101bffa727e77ae5bc702"
+        },
+        {
+          "key": "draft-jones-mims-reproducible-draft-review-00.xml",
+          "size": 22011,
+          "checksum": "md5:82266849168308709e059602f8c1d106"
+        }
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://datatracker.ietf.org/doc/draft-jones-mims-reproducible-draft-review/00/",
+          "relation": "isDerivedFrom",
+          "resource_type": "other",
+          "scheme": "url"
+        }
+      ]
+    },
+    {
+      "id": 24536645,
+      "doi": "10.5281/zenodo.24536645",
+      "conceptdoi": "10.5281/zenodo.24536644",
+      "conceptrecid": "24536644",
+      "title": "Cryptographic Handshake Profile for Fiscal-Sponsorship Onboarding and Outer Pilot Execution",
+      "publication_date": "2026-11-25",
+      "version": "draft-jones-outerprise-handshake-01",
+      "resource_type": {
+        "title": "Preprint",
+        "type": "publication",
+        "subtype": "preprint"
+      },
+      "creators": [
+        {
+          "name": "Jones, Vince",
+          "affiliation": "Entercation Info Inc.",
+          "orcid": "0009-0008-6712-8136"
+        }
+      ],
+      "files": [
+        {
+          "key": "draft-jones-outerprise-handshake-00.xml",
+          "size": 17426,
+          "checksum": "md5:e5103801b544856e00d125256642bc9f"
+        },
+        {
+          "key": "draft-jones-outerprise-handshake-00.txt",
+          "size": 19892,
+          "checksum": "md5:348053508bd8b767e6867b8fb3fc3dde"
+        },
+        {
+          "key": "draft-jones-outerprise-handshake-01.txt",
+          "size": 23583,
+          "checksum": "md5:348007d46057e6c586ca1a5d70b12a00"
+        },
+        {
+          "key": "draft-jones-outerprise-handshake-01.xml",
+          "size": 20852,
+          "checksum": "md5:a340a95cd071d9c65b6a884c15d2a6b6"
+        }
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://datatracker.ietf.org/doc/draft-jones-outerprise-handshake/01/",
+          "relation": "isDerivedFrom",
+          "resource_type": "other",
+          "scheme": "url"
+        }
+      ]
+    },
+    {
+      "id": 24537159,
+      "doi": "10.5281/zenodo.24537159",
+      "conceptdoi": "10.5281/zenodo.24450420",
+      "conceptrecid": "24450420",
+      "title": "A Method for Reproducible Review of Internet-Draft Test Cases",
+      "publication_date": "2026-11-23",
+      "version": "01",
+      "resource_type": {
+        "title": "Preprint",
+        "type": "publication",
+        "subtype": "preprint"
+      },
+      "creators": [
+        {
+          "name": "Jones, Vince",
+          "affiliation": "Entercation Info Inc.",
+          "orcid": "0009-0008-6712-8136"
+        }
+      ],
+      "files": [
+        {
+          "key": "draft-jones-mims-reproducible-draft-review-01.txt",
+          "size": 21648,
+          "checksum": "md5:fdefa79d928c2ef300add1b5a6e7d753"
+        },
+        {
+          "key": "draft-jones-mims-reproducible-draft-review-01.xml",
+          "size": 22135,
+          "checksum": "md5:d3a547165b15c64122756bac69ad62b2"
+        }
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://datatracker.ietf.org/doc/draft-jones-mims-reproducible-draft-review/01/",
+          "relation": "isDerivedFrom",
+          "resource_type": "other",
+          "scheme": "url"
+        }
+      ]
+    },
+    {
+      "id": 24537179,
+      "doi": "10.5281/zenodo.24537179",
+      "conceptdoi": "10.5281/zenodo.24537178",
+      "conceptrecid": "24537178",
+      "title": "Resolution of SCITT and W3C Verification Ambiguities via Detached Evidence Profiles",
+      "publication_date": "2026-11-25",
+      "version": "00",
+      "resource_type": {
+        "title": "Preprint",
+        "type": "publication",
+        "subtype": "preprint"
+      },
+      "creators": [
+        {
+          "name": "Jones, Vince",
+          "affiliation": "Entercation Info Inc.",
+          "orcid": "0009-0008-6712-8136"
+        }
+      ],
+      "files": [
+        {
+          "key": "draft-jones-scitt-pain-point-resolutions-00.xml",
+          "size": 46785,
+          "checksum": "md5:629c440a13ea96f12e185c41aa260ea5"
+        },
+        {
+          "key": "draft-jones-scitt-pain-point-resolutions-00.txt",
+          "size": 45487,
+          "checksum": "md5:57a76407cc5f704fc6bb715860a9a615"
+        }
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://datatracker.ietf.org/doc/draft-jones-scitt-pain-point-resolutions/00/",
+          "relation": "isDerivedFrom",
+          "resource_type": "other",
+          "scheme": "url"
+        }
+      ]
+    },
+    {
+      "id": 24688379,
+      "doi": "10.5281/zenodo.24688379",
+      "conceptdoi": "10.5281/zenodo.24688377",
+      "conceptrecid": "24688377",
+      "title": "Paper API: Detached Binding of Printed Evidence to a Digital Source",
+      "publication_date": "2026-11-28",
+      "version": "01 (includes 00)",
+      "resource_type": {
+        "title": "Preprint",
+        "type": "publication",
+        "subtype": "preprint"
+      },
+      "creators": [
+        {
+          "name": "Jones, Vince",
+          "affiliation": "Entercation Info Inc.",
+          "orcid": "0009-0008-6712-8136"
+        }
+      ],
+      "files": [
+        {
+          "key": "draft-jones-outerprise-paper-api-00.xml",
+          "size": 20486,
+          "checksum": "md5:8b2bd2dd0ba8c7bbcaa1ad52b7e1f228"
+        },
+        {
+          "key": "draft-jones-outerprise-paper-api-00.txt",
+          "size": 22678,
+          "checksum": "md5:001c0f654686b9ca981eba0cd2e93426"
+        },
+        {
+          "key": "draft-jones-outerprise-paper-api-01.xml",
+          "size": 23208,
+          "checksum": "md5:714554465d987806afe5dd9fd358ba6b"
+        },
+        {
+          "key": "draft-jones-outerprise-paper-api-01.txt",
+          "size": 25637,
+          "checksum": "md5:18dc17448163565db5136d4e45cd9074"
+        }
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://datatracker.ietf.org/doc/draft-jones-outerprise-paper-api/00/",
+          "relation": "isDerivedFrom",
+          "resource_type": "other",
+          "scheme": "url"
+        },
+        {
+          "identifier": "https://datatracker.ietf.org/doc/draft-jones-outerprise-paper-api/01/",
+          "relation": "isDerivedFrom",
+          "resource_type": "other",
+          "scheme": "url"
+        }
+      ]
+    },
+    {
+      "id": 24688401,
+      "doi": "10.5281/zenodo.24688401",
+      "conceptdoi": "10.5281/zenodo.24688400",
+      "conceptrecid": "24688400",
+      "title": "Reproducible Comparison Findings for Detached Evidence Handoffs",
+      "publication_date": "2026-11-28",
+      "version": "00",
+      "resource_type": {
+        "title": "Preprint",
+        "type": "publication",
+        "subtype": "preprint"
+      },
+      "creators": [
+        {
+          "name": "Jones, Vince",
+          "affiliation": "Entercation Info Inc.",
+          "orcid": "0009-0008-6712-8136"
+        }
+      ],
+      "files": [
+        {
+          "key": "draft-jones-detached-evidence-comparison-00.txt",
+          "size": 20035,
+          "checksum": "md5:70487195daea2586b0206c058f2250e5"
+        },
+        {
+          "key": "draft-jones-detached-evidence-comparison-00.xml",
+          "size": 17703,
+          "checksum": "md5:80e9150c0fe995a6fd4c3262bbd6ea1b"
+        }
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://datatracker.ietf.org/doc/draft-jones-detached-evidence-comparison/00/",
+          "relation": "isDerivedFrom",
+          "resource_type": "other",
+          "scheme": "url"
+        }
+      ]
+    },
+    {
+      "id": 24803444,
+      "doi": "10.5281/zenodo.24803444",
+      "conceptdoi": "10.5281/zenodo.24803443",
+      "conceptrecid": "24803443",
+      "title": "Post-Quantum Migration for Detached Evidence Handoffs",
+      "publication_date": "2026-12-03",
+      "version": "-00",
+      "resource_type": {
+        "title": "Preprint",
+        "type": "publication",
+        "subtype": "preprint"
+      },
+      "creators": [
+        {
+          "name": "Jones, Vince",
+          "affiliation": "Entercation Info Inc.",
+          "orcid": "0009-0008-6712-8136"
+        }
+      ],
+      "files": [
+        {
+          "key": "draft-jones-scitt-pqc-migration-00.xml",
+          "size": 12479,
+          "checksum": "md5:a1c1cb1a233c147ceb0e52f04f3740da"
+        },
+        {
+          "key": "draft-jones-scitt-pqc-migration-00.txt",
+          "size": 12585,
+          "checksum": "md5:71761f1f7b1566ae50651fb2f0cf67f2"
+        }
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://datatracker.ietf.org/doc/draft-jones-scitt-pqc-migration/00/",
+          "relation": "isDerivedFrom",
+          "resource_type": "other",
+          "scheme": "url"
+        }
+      ]
+    },
+    {
+      "id": 24804762,
+      "doi": "10.5281/zenodo.24804762",
+      "conceptdoi": "10.5281/zenodo.24305667",
+      "conceptrecid": "24305667",
+      "title": "Outerprise Lexicon: Enterprise Integration and Detached Evidence Delivery",
+      "publication_date": "2026-12-04",
+      "version": "1.1",
+      "resource_type": {
+        "title": "Report",
+        "type": "publication",
+        "subtype": "report"
+      },
+      "creators": [
+        {
+          "name": "Jones, Vince",
+          "affiliation": "Entercation Info Inc.",
+          "orcid": "0009-0008-6712-8136"
+        }
+      ],
+      "files": [
+        {
+          "key": "outerprise-lexicon-v1.0.zip",
+          "size": 4051,
+          "checksum": "md5:ef4d15e5cbd1806658339695cb352af5"
+        },
+        {
+          "key": "LICENSE",
+          "size": 1078,
+          "checksum": "md5:352102d82f4ed60e0f92721ae8009f3e"
+        },
+        {
+          "key": "outerprise-lexicon-v1.0.md",
+          "size": 6900,
+          "checksum": "md5:f8b0d476e3a6ac0291cebe9d6578c88d"
+        }
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "10.5281/zenodo.23873552",
+          "relation": "references",
+          "resource_type": "software",
+          "scheme": "doi"
+        },
+        {
+          "identifier": "10.5281/zenodo.24182132",
+          "relation": "references",
+          "resource_type": "publication-report",
+          "scheme": "doi"
+        }
+      ]
+    },
+    {
+      "id": 24807439,
+      "doi": "10.5281/zenodo.24807439",
+      "conceptdoi": "10.5281/zenodo.24807438",
+      "conceptrecid": "24807438",
+      "title": "Real-World Fiscal Sponsorship Evidence: An Offline Verification Implementation",
+      "publication_date": "2026-12-02",
+      "version": "-00",
+      "resource_type": {
+        "title": "Preprint",
+        "type": "publication",
+        "subtype": "preprint"
+      },
+      "creators": [
+        {
+          "name": "Jones, Vince",
+          "affiliation": "Entercation Info Inc.",
+          "orcid": "0009-0008-6712-8136"
+        }
+      ],
+      "files": [
+        {
+          "key": "draft-jones-fiscal-sponsorship-evidence-00.txt",
+          "size": 8601,
+          "checksum": "md5:d7cf768bd49a70b106ba26ae8523dbac"
+        },
+        {
+          "key": "draft-jones-fiscal-sponsorship-evidence-00.xml",
+          "size": 6605,
+          "checksum": "md5:a51778cdd9c4795d5e2323ff1c77f185"
+        }
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://datatracker.ietf.org/doc/draft-jones-fiscal-sponsorship-evidence/00/",
+          "relation": "isDerivedFrom",
+          "resource_type": "other",
+          "scheme": "url"
+        }
+      ]
+    },
+    {
+      "id": 24807513,
+      "doi": "10.5281/zenodo.24807513",
+      "conceptdoi": "10.5281/zenodo.24807512",
+      "conceptrecid": "24807512",
+      "title": "Real-World Fiscal Sponsorship Evidence: An Offline Verification Implementation",
+      "publication_date": "2026-12-02",
+      "version": "-01",
+      "resource_type": {
+        "title": "Preprint",
+        "type": "publication",
+        "subtype": "preprint"
+      },
+      "creators": [
+        {
+          "name": "Jones, Vince",
+          "affiliation": "Entercation Info Inc.",
+          "orcid": "0009-0008-6712-8136"
+        }
+      ],
+      "files": [
+        {
+          "key": "draft-jones-fiscal-sponsorship-evidence-01.txt",
+          "size": 9299,
+          "checksum": "md5:1c706500a848acaa8427da88016e6d7b"
+        },
+        {
+          "key": "draft-jones-fiscal-sponsorship-evidence-01.xml",
+          "size": 7112,
+          "checksum": "md5:39b500ed5055e00f1d3f2fac2af78f4b"
+        }
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://datatracker.ietf.org/doc/draft-jones-fiscal-sponsorship-evidence/01/",
+          "relation": "isDerivedFrom",
+          "resource_type": "other",
+          "scheme": "url"
+        }
+      ]
+    },
+    {
+      "id": 24822939,
+      "doi": "10.5281/zenodo.24822939",
+      "conceptdoi": "10.5281/zenodo.24803443",
+      "conceptrecid": "24803443",
+      "title": "Post-Quantum Migration for Detached Evidence Handoffs",
+      "publication_date": "2026-12-04",
+      "version": "-01",
+      "resource_type": {
+        "title": "Preprint",
+        "type": "publication",
+        "subtype": "preprint"
+      },
+      "creators": [
+        {
+          "name": "Jones, Vince",
+          "affiliation": "Entercation Info Inc.",
+          "orcid": "0009-0008-6712-8136"
+        }
+      ],
+      "files": [
+        {
+          "key": "draft-jones-scitt-pqc-migration-01.xml",
+          "size": 15053,
+          "checksum": "md5:7de19c1c879855a2114f5869a0cb2344"
+        },
+        {
+          "key": "draft-jones-scitt-pqc-migration-01.txt",
+          "size": 15317,
+          "checksum": "md5:4f0a890bc65224eadb4b3ff727033744"
+        }
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://www.ietf.org/archive/id/draft-jones-scitt-pqc-migration-01.txt",
+          "relation": "isDerivedFrom",
+          "resource_type": "other",
+          "scheme": "url"
+        }
+      ]
+    },
+    {
+      "id": 24840485,
+      "doi": "10.5281/zenodo.24840485",
+      "conceptdoi": "10.5281/zenodo.24415134",
+      "conceptrecid": "24415134",
+      "title": "Outerprise Entry and the Four Gates for Startup Survival",
+      "publication_date": "2026-12-04",
+      "version": null,
+      "resource_type": {
+        "title": "Preprint",
+        "type": "publication",
+        "subtype": "preprint"
+      },
+      "creators": [
+        {
+          "name": "Jones, Vince",
+          "affiliation": "Entercation Info Inc.",
+          "orcid": "0009-0008-6712-8136"
+        }
+      ],
+      "files": [
+        {
+          "key": "draft-jones-outerprise-four-gate-onboarding-00.txt",
+          "size": 15811,
+          "checksum": "md5:85c649f239f57d59b2bca415dd067bda"
+        },
+        {
+          "key": "draft-jones-outerprise-four-gate-onboarding-00.xml",
+          "size": 13661,
+          "checksum": "md5:21d1e9b055759c3eee0da36ed5018c19"
+        }
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://datatracker.ietf.org/doc/draft-jones-outerprise-four-gate-onboarding/00/",
+          "relation": "isDerivedFrom",
+          "resource_type": "other",
+          "scheme": "url"
+        }
+      ]
+    },
+    {
+      "id": 24840532,
+      "doi": "10.5281/zenodo.24840532",
+      "conceptdoi": "10.5281/zenodo.24415161",
+      "conceptrecid": "24415161",
+      "title": "Outerprise Ecosystem and Infrastructure: An Examination Manual for Detached Evidence Delivery",
+      "publication_date": "2026-12-04",
+      "version": null,
+      "resource_type": {
+        "title": "Preprint",
+        "type": "publication",
+        "subtype": "preprint"
+      },
+      "creators": [
+        {
+          "name": "Jones, Vince",
+          "affiliation": "Entercation Info Inc.",
+          "orcid": "0009-0008-6712-8136"
+        }
+      ],
+      "files": [
+        {
+          "key": "draft-jones-detached-evidence-examination-00.txt",
+          "size": 28427,
+          "checksum": "md5:a4b1150cd1b34d89b2e89b71c1acbad6"
+        },
+        {
+          "key": "draft-jones-detached-evidence-examination-00.xml",
+          "size": 26217,
+          "checksum": "md5:eed06a3c92bba0ba1b066018149c8654"
+        }
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://datatracker.ietf.org/doc/draft-jones-detached-evidence-examination/00/",
+          "relation": "isDerivedFrom",
+          "resource_type": "other",
+          "scheme": "url"
+        }
+      ]
+    },
+    {
+      "id": 24840581,
+      "doi": "10.5281/zenodo.24840581",
+      "conceptdoi": "10.5281/zenodo.24415153",
+      "conceptrecid": "24415153",
+      "title": "A Dual-Receipt Profile for Binding a Decision Statement to an Independent Policy Evaluation Statement",
+      "publication_date": "2026-12-04",
+      "version": null,
+      "resource_type": {
+        "title": "Preprint",
+        "type": "publication",
+        "subtype": "preprint"
+      },
+      "creators": [
+        {
+          "name": "Jones, Vince",
+          "affiliation": "Entercation Info Inc.",
+          "orcid": "0009-0008-6712-8136"
+        }
+      ],
+      "files": [
+        {
+          "key": "draft-jones-scitt-dual-receipt-00.txt",
+          "size": 60872,
+          "checksum": "md5:e9f3e4537718587a6cd46bd95af60a99"
+        },
+        {
+          "key": "draft-jones-scitt-dual-receipt-01.txt",
+          "size": 66631,
+          "checksum": "md5:739890810a76b56efa6365ab93f7bfbd"
+        },
+        {
+          "key": "draft-jones-scitt-dual-receipt-02.txt",
+          "size": 71117,
+          "checksum": "md5:3f02e0710908d4e414fde69cfaaba20f"
+        },
+        {
+          "key": "draft-jones-scitt-dual-receipt-02.xml",
+          "size": 76069,
+          "checksum": "md5:d08a225bf38b58493941eb0f8186770e"
+        }
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://datatracker.ietf.org/doc/draft-jones-scitt-dual-receipt/02/",
+          "relation": "isDerivedFrom",
+          "resource_type": "other",
+          "scheme": "url"
+        }
+      ]
+    },
+    {
+      "id": 24840638,
+      "doi": "10.5281/zenodo.24840638",
+      "conceptdoi": "10.5281/zenodo.24415157",
+      "conceptrecid": "24415157",
+      "title": "Terminology and Architectural Patterns for Detached Evidence Delivery",
+      "publication_date": "2026-12-04",
+      "version": null,
+      "resource_type": {
+        "title": "Preprint",
+        "type": "publication",
+        "subtype": "preprint"
+      },
+      "creators": [
+        {
+          "name": "Jones, Vince",
+          "affiliation": "Entercation Info Inc.",
+          "orcid": "0009-0008-6712-8136"
+        }
+      ],
+      "files": [
+        {
+          "key": "draft-jones-detached-evidence-handoffs-03.xml",
+          "size": 41586,
+          "checksum": "md5:6b1746d3237a781097c1fc5b388b83b3"
+        },
+        {
+          "key": "draft-jones-detached-evidence-handoffs-00.txt",
+          "size": 21747,
+          "checksum": "md5:bde1623431711b213165bc8a124a6d3c"
+        },
+        {
+          "key": "draft-jones-detached-evidence-handoffs-02.txt",
+          "size": 33058,
+          "checksum": "md5:2e7c9020dd5cc368a0aeced73ffb465c"
+        },
+        {
+          "key": "draft-jones-detached-evidence-handoffs-01.txt",
+          "size": 21096,
+          "checksum": "md5:e36a6381be52e4e5b998342f1d7117a8"
+        },
+        {
+          "key": "draft-jones-detached-evidence-handoffs-03.txt",
+          "size": 43225,
+          "checksum": "md5:a06c1d7456eb0851ca9edfb4821a343d"
+        }
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://datatracker.ietf.org/doc/draft-jones-detached-evidence-handoffs/03/",
+          "relation": "isDerivedFrom",
+          "resource_type": "other",
+          "scheme": "url"
+        }
+      ]
+    },
+    {
+      "id": 24840686,
+      "doi": "10.5281/zenodo.24840686",
+      "conceptdoi": "10.5281/zenodo.24415151",
+      "conceptrecid": "24415151",
+      "title": "Outerprise Ecosystem and Infrastructure: Visual Manual and Machine-Readable Companion",
+      "publication_date": "2026-12-04",
+      "version": null,
+      "resource_type": {
+        "title": "Preprint",
+        "type": "publication",
+        "subtype": "preprint"
+      },
+      "creators": [
+        {
+          "name": "Jones, Vince",
+          "affiliation": "Entercation Info Inc.",
+          "orcid": "0009-0008-6712-8136"
+        }
+      ],
+      "files": [
+        {
+          "key": "draft-jones-outerprise-visual-manual-00.txt",
+          "size": 53825,
+          "checksum": "md5:e10fbee23d736c606fe9e8b9efdd15d6"
+        },
+        {
+          "key": "Outerprise-Visual-Manual-Reading-Copy-Part-1.pdf",
+          "size": 1910545,
+          "checksum": "md5:6cca6009ee72b2be8b2b08e8a6c8a6d2"
+        },
+        {
+          "key": "Outerprise-Visual-Manual-Reading-Copy-Part-2.pdf",
+          "size": 3811423,
+          "checksum": "md5:dc8b75d476a5007077eecd8e24dc9538"
+        },
+        {
+          "key": "Outerprise-Visual-Manual-Pages-115-126.pdf",
+          "size": 1036112,
+          "checksum": "md5:acf4f3a85f0a88241c4874d5096888a8"
+        },
+        {
+          "key": "Outerprise-Visual-Manual-Pages-103-114.pdf",
+          "size": 1384760,
+          "checksum": "md5:22ed463e1ca8ba5129dbd4779c37248d"
+        },
+        {
+          "key": "Outerprise-Visual-Manual-Pages-175-182.pdf",
+          "size": 512370,
+          "checksum": "md5:a92fd9a1c8f5523d834249f7152e64a7"
+        },
+        {
+          "key": "Outerprise-Visual-Manual-Pages-091-102.pdf",
+          "size": 1298127,
+          "checksum": "md5:743d5e29b863a6d9f842579114202dfd"
+        },
+        {
+          "key": "Outerprise-Visual-Manual-Pages-127-138.pdf",
+          "size": 1428901,
+          "checksum": "md5:da6d62808c719390aed9f0af5cb242fe"
+        },
+        {
+          "key": "Outerprise-Visual-Manual-Pages-151-162.pdf",
+          "size": 1501346,
+          "checksum": "md5:1dc57abc4da914f29f53c5936b56d4ef"
+        },
+        {
+          "key": "Outerprise-Visual-Manual-Pages-139-150.pdf",
+          "size": 1360880,
+          "checksum": "md5:f8ec2c9ae374c906e9040336f0c42ad3"
+        },
+        {
+          "key": "Outerprise-Visual-Manual-Pages-163-174.pdf",
+          "size": 1198067,
+          "checksum": "md5:21589bc99fd85313396227ed044b6482"
+        },
+        {
+          "key": "draft-jones-outerprise-visual-manual-00.xml",
+          "size": 61520,
+          "checksum": "md5:38ece6d5b34efab7b4b430419b7ce4d9"
+        }
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://datatracker.ietf.org/doc/draft-jones-outerprise-visual-manual/00/",
+          "relation": "isDerivedFrom",
+          "resource_type": "other",
+          "scheme": "url"
+        }
+      ]
+    },
+    {
+      "id": 24840916,
+      "doi": "10.5281/zenodo.24840916",
+      "conceptdoi": "10.5281/zenodo.24807438",
+      "conceptrecid": "24807438",
+      "title": "Real-World Fiscal Sponsorship Evidence: An Offline Verification Implementation",
+      "publication_date": "2026-12-04",
+      "version": null,
+      "resource_type": {
+        "title": "Preprint",
+        "type": "publication",
+        "subtype": "preprint"
+      },
+      "creators": [
+        {
+          "name": "Jones, Vince",
+          "affiliation": "Entercation Info Inc.",
+          "orcid": "0009-0008-6712-8136"
+        }
+      ],
+      "files": [
+        {
+          "key": "draft-jones-fiscal-sponsorship-evidence-00.txt",
+          "size": 8601,
+          "checksum": "md5:d7cf768bd49a70b106ba26ae8523dbac"
+        },
+        {
+          "key": "draft-jones-fiscal-sponsorship-evidence-00.xml",
+          "size": 6605,
+          "checksum": "md5:a51778cdd9c4795d5e2323ff1c77f185"
+        }
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://datatracker.ietf.org/doc/draft-jones-fiscal-sponsorship-evidence/00/",
+          "relation": "isDerivedFrom",
+          "resource_type": "other",
+          "scheme": "url"
+        }
+      ]
+    },
+    {
+      "id": 24840985,
+      "doi": "10.5281/zenodo.24840985",
+      "conceptdoi": "10.5281/zenodo.24807512",
+      "conceptrecid": "24807512",
+      "title": "Real-World Fiscal Sponsorship Evidence: An Offline Verification Implementation",
+      "publication_date": "2026-12-04",
+      "version": null,
+      "resource_type": {
+        "title": "Preprint",
+        "type": "publication",
+        "subtype": "preprint"
+      },
+      "creators": [
+        {
+          "name": "Jones, Vince",
+          "affiliation": "Entercation Info Inc.",
+          "orcid": "0009-0008-6712-8136"
+        }
+      ],
+      "files": [
+        {
+          "key": "draft-jones-fiscal-sponsorship-evidence-01.txt",
+          "size": 9299,
+          "checksum": "md5:1c706500a848acaa8427da88016e6d7b"
+        },
+        {
+          "key": "draft-jones-fiscal-sponsorship-evidence-01.xml",
+          "size": 7112,
+          "checksum": "md5:39b500ed5055e00f1d3f2fac2af78f4b"
+        }
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://datatracker.ietf.org/doc/draft-jones-fiscal-sponsorship-evidence/01/",
+          "relation": "isDerivedFrom",
+          "resource_type": "other",
+          "scheme": "url"
+        }
+      ]
+    },
+    {
+      "id": 24883077,
+      "doi": "10.5281/zenodo.24883077",
+      "conceptdoi": "10.5281/zenodo.24883076",
+      "conceptrecid": "24883076",
+      "title": "Crypto Rap: Detached Document Sealing with ML-DSA-87",
+      "publication_date": "2026-12-05",
+      "version": "00",
+      "resource_type": {
+        "title": "Preprint",
+        "type": "publication",
+        "subtype": "preprint"
+      },
+      "creators": [
+        {
+          "name": "Jones, Vince",
+          "affiliation": "Entercation Info Inc.",
+          "orcid": "0009-0008-6712-8136"
+        }
+      ],
+      "files": [
+        {
+          "key": "draft-jones-crypto-rap-00.xml",
+          "size": 8386,
+          "checksum": "md5:b783ec5ca1e9576ac66fc404ac565342"
+        },
+        {
+          "key": "draft-jones-crypto-rap-00.txt",
+          "size": 10469,
+          "checksum": "md5:5a580ebcec47ab80c5b12b7e678b99e1"
+        }
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://datatracker.ietf.org/doc/draft-jones-crypto-rap/00/",
+          "relation": "isDerivedFrom",
+          "resource_type": "publication-preprint",
+          "scheme": "url"
+        }
+      ]
+    },
+    {
+      "id": 24912037,
+      "doi": "10.5281/zenodo.24912037",
+      "conceptdoi": "10.5281/zenodo.24912036",
+      "conceptrecid": "24912036",
+      "title": "A Live Publication Crosswalk with Post-Quantum Signed Checkpoints",
+      "publication_date": "2026-12-06",
+      "version": "00",
+      "resource_type": {
+        "title": "Preprint",
+        "type": "publication",
+        "subtype": "preprint"
+      },
+      "creators": [
+        {
+          "name": "Jones, Vince",
+          "affiliation": null,
+          "orcid": "0009-0008-6712-8136"
+        }
+      ],
+      "files": [
+        {
+          "key": "draft-jones-live-publication-crosswalk-00.txt",
+          "size": 10532,
+          "checksum": "md5:002ca8e510207bdf7fee94aecf8ea090"
+        },
+        {
+          "key": "draft-jones-live-publication-crosswalk-00.xml",
+          "size": 8756,
+          "checksum": "md5:baa661259d4d2cc355c1d872dfbe69dd"
+        }
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://datatracker.ietf.org/doc/draft-jones-live-publication-crosswalk/00/",
+          "relation": "isIdenticalTo",
+          "scheme": "url"
+        }
+      ]
+    },
+    {
+      "id": 25002973,
+      "doi": "10.5281/zenodo.25002973",
+      "conceptdoi": "10.5281/zenodo.25002972",
+      "conceptrecid": "25002972",
+      "title": "Outerprise: Composing Detached Evidence Handoffs",
+      "publication_date": "2026-12-08",
+      "version": "00",
+      "resource_type": {
+        "title": "Preprint",
+        "type": "publication",
+        "subtype": "preprint"
+      },
+      "creators": [
+        {
+          "name": "Jones, Vince",
+          "affiliation": null,
+          "orcid": "0009-0008-6712-8136"
+        }
+      ],
+      "files": [
+        {
+          "key": "draft-jones-outerprise-composition-00.txt",
+          "size": 13362,
+          "checksum": "md5:b6e84c0f764d5a8579848a42755c7b30"
+        },
+        {
+          "key": "draft-jones-outerprise-composition-00.xml",
+          "size": 11069,
+          "checksum": "md5:bb158971cb8347e5b3d0b8370b2566a5"
+        }
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://datatracker.ietf.org/doc/draft-jones-outerprise-composition/00/",
+          "relation": "isIdenticalTo",
+          "scheme": "url"
+        }
+      ]
+    },
+    {
+      "id": 25006894,
+      "doi": "10.5281/zenodo.25006894",
+      "conceptdoi": "10.5281/zenodo.25002972",
+      "conceptrecid": "25002972",
+      "title": "Outerprise: Composing Detached Evidence Handoffs",
+      "publication_date": "2026-12-09",
+      "version": "01",
+      "resource_type": {
+        "title": "Preprint",
+        "type": "publication",
+        "subtype": "preprint"
+      },
+      "creators": [
+        {
+          "name": "Jones, Vince",
+          "affiliation": null,
+          "orcid": "0009-0008-6712-8136"
+        }
+      ],
+      "files": [
+        {
+          "key": "draft-jones-outerprise-composition-01.xml",
+          "size": 12429,
+          "checksum": "md5:eb576ebb9a94cb3031f4fc745ef1432f"
+        },
+        {
+          "key": "draft-jones-outerprise-composition-01.txt",
+          "size": 14979,
+          "checksum": "md5:a762c9647d97e6fc9e4729e021cde358"
+        }
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://datatracker.ietf.org/doc/draft-jones-outerprise-composition/01/",
+          "relation": "isIdenticalTo",
+          "scheme": "url"
+        }
+      ]
+    }
+  ],
+  "byte_verification": {
+    "instances": 64,
+    "match": 64,
+    "method": "SHA-256 of exact bytes + byte-for-byte cmp; no normalization",
+    "rows": [
+      {
+        "record": 24415135,
+        "doi": "10.5281/zenodo.24415135",
+        "conceptdoi": "10.5281/zenodo.24415134",
+        "key": "draft-jones-outerprise-four-gate-onboarding-00.txt",
+        "revision": "draft-jones-outerprise-four-gate-onboarding-00",
+        "ext": "txt",
+        "url": "https://zenodo.org/api/records/24415135/files/draft-jones-outerprise-four-gate-onboarding-00.txt/content",
+        "status": 200,
+        "bytes": 15811,
+        "zenodo_sha256": "47f25c0d517d5bf4e2114f8b9853ba1c907c3263b129f7c8ee162e37bff1ae65",
+        "ietf_sha256": "47f25c0d517d5bf4e2114f8b9853ba1c907c3263b129f7c8ee162e37bff1ae65",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:85c649f239f57d59b2bca415dd067bda"
+      },
+      {
+        "record": 24415152,
+        "doi": "10.5281/zenodo.24415152",
+        "conceptdoi": "10.5281/zenodo.24415151",
+        "key": "draft-jones-outerprise-visual-manual-00.txt",
+        "revision": "draft-jones-outerprise-visual-manual-00",
+        "ext": "txt",
+        "url": "https://zenodo.org/api/records/24415152/files/draft-jones-outerprise-visual-manual-00.txt/content",
+        "status": 200,
+        "bytes": 53825,
+        "zenodo_sha256": "82de0282c81d81ca8a56902a7d2e7bc008c4fb1a0e144754870642f4669f0413",
+        "ietf_sha256": "82de0282c81d81ca8a56902a7d2e7bc008c4fb1a0e144754870642f4669f0413",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:e10fbee23d736c606fe9e8b9efdd15d6"
+      },
+      {
+        "record": 24415155,
+        "doi": "10.5281/zenodo.24415155",
+        "conceptdoi": "10.5281/zenodo.24415153",
+        "key": "draft-jones-scitt-dual-receipt-00.txt",
+        "revision": "draft-jones-scitt-dual-receipt-00",
+        "ext": "txt",
+        "url": "https://zenodo.org/api/records/24415155/files/draft-jones-scitt-dual-receipt-00.txt/content",
+        "status": 200,
+        "bytes": 60872,
+        "zenodo_sha256": "87f922b7785f1c9792c9f789e0df8ee1b20a4a73f179fa3b2b092ed7563ff125",
+        "ietf_sha256": "87f922b7785f1c9792c9f789e0df8ee1b20a4a73f179fa3b2b092ed7563ff125",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:e9f3e4537718587a6cd46bd95af60a99"
+      },
+      {
+        "record": 24415155,
+        "doi": "10.5281/zenodo.24415155",
+        "conceptdoi": "10.5281/zenodo.24415153",
+        "key": "draft-jones-scitt-dual-receipt-01.txt",
+        "revision": "draft-jones-scitt-dual-receipt-01",
+        "ext": "txt",
+        "url": "https://zenodo.org/api/records/24415155/files/draft-jones-scitt-dual-receipt-01.txt/content",
+        "status": 200,
+        "bytes": 66631,
+        "zenodo_sha256": "3c0ba84e7886a5c01321257be4f9979319fbd47448e5a4cde8b02b8f54272308",
+        "ietf_sha256": "3c0ba84e7886a5c01321257be4f9979319fbd47448e5a4cde8b02b8f54272308",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:739890810a76b56efa6365ab93f7bfbd"
+      },
+      {
+        "record": 24415155,
+        "doi": "10.5281/zenodo.24415155",
+        "conceptdoi": "10.5281/zenodo.24415153",
+        "key": "draft-jones-scitt-dual-receipt-02.txt",
+        "revision": "draft-jones-scitt-dual-receipt-02",
+        "ext": "txt",
+        "url": "https://zenodo.org/api/records/24415155/files/draft-jones-scitt-dual-receipt-02.txt/content",
+        "status": 200,
+        "bytes": 71117,
+        "zenodo_sha256": "67a0704e524f29217adc189d08a81298e8961e046eeeed4f126901587e9be167",
+        "ietf_sha256": "67a0704e524f29217adc189d08a81298e8961e046eeeed4f126901587e9be167",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:3f02e0710908d4e414fde69cfaaba20f"
+      },
+      {
+        "record": 24415156,
+        "doi": "10.5281/zenodo.24415156",
+        "conceptdoi": "10.5281/zenodo.24415154",
+        "key": "draft-jones-detached-evidence-handoffs-00.txt",
+        "revision": "draft-jones-detached-evidence-handoffs-00",
+        "ext": "txt",
+        "url": "https://zenodo.org/api/records/24415156/files/draft-jones-detached-evidence-handoffs-00.txt/content",
+        "status": 200,
+        "bytes": 21747,
+        "zenodo_sha256": "373633d44456310ab4f6ad5852e83d91c80fddf1e4a5a48d17559abdbfa4414b",
+        "ietf_sha256": "373633d44456310ab4f6ad5852e83d91c80fddf1e4a5a48d17559abdbfa4414b",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:bde1623431711b213165bc8a124a6d3c"
+      },
+      {
+        "record": 24415156,
+        "doi": "10.5281/zenodo.24415156",
+        "conceptdoi": "10.5281/zenodo.24415154",
+        "key": "draft-jones-detached-evidence-handoffs-01.txt",
+        "revision": "draft-jones-detached-evidence-handoffs-01",
+        "ext": "txt",
+        "url": "https://zenodo.org/api/records/24415156/files/draft-jones-detached-evidence-handoffs-01.txt/content",
+        "status": 200,
+        "bytes": 21096,
+        "zenodo_sha256": "ab104a3eca9f13ae79f27a4d1f0e3c33c7226d9436cc0ba615dff3ddd971d425",
+        "ietf_sha256": "ab104a3eca9f13ae79f27a4d1f0e3c33c7226d9436cc0ba615dff3ddd971d425",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:e36a6381be52e4e5b998342f1d7117a8"
+      },
+      {
+        "record": 24415156,
+        "doi": "10.5281/zenodo.24415156",
+        "conceptdoi": "10.5281/zenodo.24415154",
+        "key": "draft-jones-detached-evidence-handoffs-02.txt",
+        "revision": "draft-jones-detached-evidence-handoffs-02",
+        "ext": "txt",
+        "url": "https://zenodo.org/api/records/24415156/files/draft-jones-detached-evidence-handoffs-02.txt/content",
+        "status": 200,
+        "bytes": 33058,
+        "zenodo_sha256": "9d9e0efd9a306f450f1598ceffbf12b7f7b6bca724e599604af6949238a445a4",
+        "ietf_sha256": "9d9e0efd9a306f450f1598ceffbf12b7f7b6bca724e599604af6949238a445a4",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:2e7c9020dd5cc368a0aeced73ffb465c"
+      },
+      {
+        "record": 24415156,
+        "doi": "10.5281/zenodo.24415156",
+        "conceptdoi": "10.5281/zenodo.24415154",
+        "key": "draft-jones-detached-evidence-handoffs-03.txt",
+        "revision": "draft-jones-detached-evidence-handoffs-03",
+        "ext": "txt",
+        "url": "https://zenodo.org/api/records/24415156/files/draft-jones-detached-evidence-handoffs-03.txt/content",
+        "status": 200,
+        "bytes": 43225,
+        "zenodo_sha256": "beb162f0eacd24308b195df48b394772fa5eb45060be0800bf2342bd3ee357e7",
+        "ietf_sha256": "beb162f0eacd24308b195df48b394772fa5eb45060be0800bf2342bd3ee357e7",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:a06c1d7456eb0851ca9edfb4821a343d"
+      },
+      {
+        "record": 24415158,
+        "doi": "10.5281/zenodo.24415158",
+        "conceptdoi": "10.5281/zenodo.24415157",
+        "key": "draft-jones-detached-evidence-handoffs-00.txt",
+        "revision": "draft-jones-detached-evidence-handoffs-00",
+        "ext": "txt",
+        "url": "https://zenodo.org/api/records/24415158/files/draft-jones-detached-evidence-handoffs-00.txt/content",
+        "status": 200,
+        "bytes": 21747,
+        "zenodo_sha256": "373633d44456310ab4f6ad5852e83d91c80fddf1e4a5a48d17559abdbfa4414b",
+        "ietf_sha256": "373633d44456310ab4f6ad5852e83d91c80fddf1e4a5a48d17559abdbfa4414b",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:bde1623431711b213165bc8a124a6d3c"
+      },
+      {
+        "record": 24415158,
+        "doi": "10.5281/zenodo.24415158",
+        "conceptdoi": "10.5281/zenodo.24415157",
+        "key": "draft-jones-detached-evidence-handoffs-01.txt",
+        "revision": "draft-jones-detached-evidence-handoffs-01",
+        "ext": "txt",
+        "url": "https://zenodo.org/api/records/24415158/files/draft-jones-detached-evidence-handoffs-01.txt/content",
+        "status": 200,
+        "bytes": 21096,
+        "zenodo_sha256": "ab104a3eca9f13ae79f27a4d1f0e3c33c7226d9436cc0ba615dff3ddd971d425",
+        "ietf_sha256": "ab104a3eca9f13ae79f27a4d1f0e3c33c7226d9436cc0ba615dff3ddd971d425",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:e36a6381be52e4e5b998342f1d7117a8"
+      },
+      {
+        "record": 24415158,
+        "doi": "10.5281/zenodo.24415158",
+        "conceptdoi": "10.5281/zenodo.24415157",
+        "key": "draft-jones-detached-evidence-handoffs-02.txt",
+        "revision": "draft-jones-detached-evidence-handoffs-02",
+        "ext": "txt",
+        "url": "https://zenodo.org/api/records/24415158/files/draft-jones-detached-evidence-handoffs-02.txt/content",
+        "status": 200,
+        "bytes": 33058,
+        "zenodo_sha256": "9d9e0efd9a306f450f1598ceffbf12b7f7b6bca724e599604af6949238a445a4",
+        "ietf_sha256": "9d9e0efd9a306f450f1598ceffbf12b7f7b6bca724e599604af6949238a445a4",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:2e7c9020dd5cc368a0aeced73ffb465c"
+      },
+      {
+        "record": 24415158,
+        "doi": "10.5281/zenodo.24415158",
+        "conceptdoi": "10.5281/zenodo.24415157",
+        "key": "draft-jones-detached-evidence-handoffs-03.txt",
+        "revision": "draft-jones-detached-evidence-handoffs-03",
+        "ext": "txt",
+        "url": "https://zenodo.org/api/records/24415158/files/draft-jones-detached-evidence-handoffs-03.txt/content",
+        "status": 200,
+        "bytes": 43225,
+        "zenodo_sha256": "beb162f0eacd24308b195df48b394772fa5eb45060be0800bf2342bd3ee357e7",
+        "ietf_sha256": "beb162f0eacd24308b195df48b394772fa5eb45060be0800bf2342bd3ee357e7",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:a06c1d7456eb0851ca9edfb4821a343d"
+      },
+      {
+        "record": 24415162,
+        "doi": "10.5281/zenodo.24415162",
+        "conceptdoi": "10.5281/zenodo.24415161",
+        "key": "draft-jones-detached-evidence-examination-00.txt",
+        "revision": "draft-jones-detached-evidence-examination-00",
+        "ext": "txt",
+        "url": "https://zenodo.org/api/records/24415162/files/draft-jones-detached-evidence-examination-00.txt/content",
+        "status": 200,
+        "bytes": 28427,
+        "zenodo_sha256": "1ca7524c43fd52d819d46e6d87fe5d41f74574532b5290fbf2737f53456383ec",
+        "ietf_sha256": "1ca7524c43fd52d819d46e6d87fe5d41f74574532b5290fbf2737f53456383ec",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:a4b1150cd1b34d89b2e89b71c1acbad6"
+      },
+      {
+        "record": 24450421,
+        "doi": "10.5281/zenodo.24450421",
+        "conceptdoi": "10.5281/zenodo.24450420",
+        "key": "draft-jones-mims-reproducible-draft-review-00.xml",
+        "revision": "draft-jones-mims-reproducible-draft-review-00",
+        "ext": "xml",
+        "url": "https://zenodo.org/api/records/24450421/files/draft-jones-mims-reproducible-draft-review-00.xml/content",
+        "status": 200,
+        "bytes": 22011,
+        "zenodo_sha256": "e7e9dfbbbbf295beb7ef583b2672e8599523ddc1ae0702a35fb2094532020818",
+        "ietf_sha256": "e7e9dfbbbbf295beb7ef583b2672e8599523ddc1ae0702a35fb2094532020818",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:82266849168308709e059602f8c1d106"
+      },
+      {
+        "record": 24536645,
+        "doi": "10.5281/zenodo.24536645",
+        "conceptdoi": "10.5281/zenodo.24536644",
+        "key": "draft-jones-outerprise-handshake-00.xml",
+        "revision": "draft-jones-outerprise-handshake-00",
+        "ext": "xml",
+        "url": "https://zenodo.org/api/records/24536645/files/draft-jones-outerprise-handshake-00.xml/content",
+        "status": 200,
+        "bytes": 17426,
+        "zenodo_sha256": "2453065384353bfb2f55776e368efc55fd1a1ed174fab056ace010d004f8ec1d",
+        "ietf_sha256": "2453065384353bfb2f55776e368efc55fd1a1ed174fab056ace010d004f8ec1d",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:e5103801b544856e00d125256642bc9f"
+      },
+      {
+        "record": 24536645,
+        "doi": "10.5281/zenodo.24536645",
+        "conceptdoi": "10.5281/zenodo.24536644",
+        "key": "draft-jones-outerprise-handshake-00.txt",
+        "revision": "draft-jones-outerprise-handshake-00",
+        "ext": "txt",
+        "url": "https://zenodo.org/api/records/24536645/files/draft-jones-outerprise-handshake-00.txt/content",
+        "status": 200,
+        "bytes": 19892,
+        "zenodo_sha256": "b7599a97cece20da46faa3dabe79bebd1e58c777fde0072ec8401c7c9064c008",
+        "ietf_sha256": "b7599a97cece20da46faa3dabe79bebd1e58c777fde0072ec8401c7c9064c008",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:348053508bd8b767e6867b8fb3fc3dde"
+      },
+      {
+        "record": 24536645,
+        "doi": "10.5281/zenodo.24536645",
+        "conceptdoi": "10.5281/zenodo.24536644",
+        "key": "draft-jones-outerprise-handshake-01.txt",
+        "revision": "draft-jones-outerprise-handshake-01",
+        "ext": "txt",
+        "url": "https://zenodo.org/api/records/24536645/files/draft-jones-outerprise-handshake-01.txt/content",
+        "status": 200,
+        "bytes": 23583,
+        "zenodo_sha256": "468b70609f4ecd03e8dd463df2b1eb14ff8a43abef4a16af58e56903bcf701f8",
+        "ietf_sha256": "468b70609f4ecd03e8dd463df2b1eb14ff8a43abef4a16af58e56903bcf701f8",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:348007d46057e6c586ca1a5d70b12a00"
+      },
+      {
+        "record": 24536645,
+        "doi": "10.5281/zenodo.24536645",
+        "conceptdoi": "10.5281/zenodo.24536644",
+        "key": "draft-jones-outerprise-handshake-01.xml",
+        "revision": "draft-jones-outerprise-handshake-01",
+        "ext": "xml",
+        "url": "https://zenodo.org/api/records/24536645/files/draft-jones-outerprise-handshake-01.xml/content",
+        "status": 200,
+        "bytes": 20852,
+        "zenodo_sha256": "b5b3c7dfd0ff17ac1014f4d24db7e0c4c5f8f03b5e3d58eb92aeed9f19f8de35",
+        "ietf_sha256": "b5b3c7dfd0ff17ac1014f4d24db7e0c4c5f8f03b5e3d58eb92aeed9f19f8de35",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:a340a95cd071d9c65b6a884c15d2a6b6"
+      },
+      {
+        "record": 24537159,
+        "doi": "10.5281/zenodo.24537159",
+        "conceptdoi": "10.5281/zenodo.24450420",
+        "key": "draft-jones-mims-reproducible-draft-review-01.txt",
+        "revision": "draft-jones-mims-reproducible-draft-review-01",
+        "ext": "txt",
+        "url": "https://zenodo.org/api/records/24537159/files/draft-jones-mims-reproducible-draft-review-01.txt/content",
+        "status": 200,
+        "bytes": 21648,
+        "zenodo_sha256": "963e3910d7d609cb47df93ec7eb1381b485e7ab0fd51a32cfe33cfbe60fc29fd",
+        "ietf_sha256": "963e3910d7d609cb47df93ec7eb1381b485e7ab0fd51a32cfe33cfbe60fc29fd",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:fdefa79d928c2ef300add1b5a6e7d753"
+      },
+      {
+        "record": 24537159,
+        "doi": "10.5281/zenodo.24537159",
+        "conceptdoi": "10.5281/zenodo.24450420",
+        "key": "draft-jones-mims-reproducible-draft-review-01.xml",
+        "revision": "draft-jones-mims-reproducible-draft-review-01",
+        "ext": "xml",
+        "url": "https://zenodo.org/api/records/24537159/files/draft-jones-mims-reproducible-draft-review-01.xml/content",
+        "status": 200,
+        "bytes": 22135,
+        "zenodo_sha256": "dee0d8b2bbe7498bcb3170461861e9e356f55284b60f3488ad3c52ca282aa17d",
+        "ietf_sha256": "dee0d8b2bbe7498bcb3170461861e9e356f55284b60f3488ad3c52ca282aa17d",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:d3a547165b15c64122756bac69ad62b2"
+      },
+      {
+        "record": 24537179,
+        "doi": "10.5281/zenodo.24537179",
+        "conceptdoi": "10.5281/zenodo.24537178",
+        "key": "draft-jones-scitt-pain-point-resolutions-00.xml",
+        "revision": "draft-jones-scitt-pain-point-resolutions-00",
+        "ext": "xml",
+        "url": "https://zenodo.org/api/records/24537179/files/draft-jones-scitt-pain-point-resolutions-00.xml/content",
+        "status": 200,
+        "bytes": 46785,
+        "zenodo_sha256": "7004fe32673668603cd0db6dc9df1a4f7ab0fb891ec642940fd9b1d10e4a83e2",
+        "ietf_sha256": "7004fe32673668603cd0db6dc9df1a4f7ab0fb891ec642940fd9b1d10e4a83e2",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:629c440a13ea96f12e185c41aa260ea5"
+      },
+      {
+        "record": 24537179,
+        "doi": "10.5281/zenodo.24537179",
+        "conceptdoi": "10.5281/zenodo.24537178",
+        "key": "draft-jones-scitt-pain-point-resolutions-00.txt",
+        "revision": "draft-jones-scitt-pain-point-resolutions-00",
+        "ext": "txt",
+        "url": "https://zenodo.org/api/records/24537179/files/draft-jones-scitt-pain-point-resolutions-00.txt/content",
+        "status": 200,
+        "bytes": 45487,
+        "zenodo_sha256": "d473aea8f84997b846751a17e8bf49c5171eb12398193be20fc0b0e6b2256181",
+        "ietf_sha256": "d473aea8f84997b846751a17e8bf49c5171eb12398193be20fc0b0e6b2256181",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:57a76407cc5f704fc6bb715860a9a615"
+      },
+      {
+        "record": 24688379,
+        "doi": "10.5281/zenodo.24688379",
+        "conceptdoi": "10.5281/zenodo.24688377",
+        "key": "draft-jones-outerprise-paper-api-00.xml",
+        "revision": "draft-jones-outerprise-paper-api-00",
+        "ext": "xml",
+        "url": "https://zenodo.org/api/records/24688379/files/draft-jones-outerprise-paper-api-00.xml/content",
+        "status": 200,
+        "bytes": 20486,
+        "zenodo_sha256": "3ee7cb519bea70e2639e526cda93c2bb8bb9b581b231c118e420cf3f2d5e9497",
+        "ietf_sha256": "3ee7cb519bea70e2639e526cda93c2bb8bb9b581b231c118e420cf3f2d5e9497",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:8b2bd2dd0ba8c7bbcaa1ad52b7e1f228"
+      },
+      {
+        "record": 24688379,
+        "doi": "10.5281/zenodo.24688379",
+        "conceptdoi": "10.5281/zenodo.24688377",
+        "key": "draft-jones-outerprise-paper-api-00.txt",
+        "revision": "draft-jones-outerprise-paper-api-00",
+        "ext": "txt",
+        "url": "https://zenodo.org/api/records/24688379/files/draft-jones-outerprise-paper-api-00.txt/content",
+        "status": 200,
+        "bytes": 22678,
+        "zenodo_sha256": "26e29c2489f4b8e5f103230e15c1c3ff563d720af24c414b54eaecacb5675d99",
+        "ietf_sha256": "26e29c2489f4b8e5f103230e15c1c3ff563d720af24c414b54eaecacb5675d99",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:001c0f654686b9ca981eba0cd2e93426"
+      },
+      {
+        "record": 24688379,
+        "doi": "10.5281/zenodo.24688379",
+        "conceptdoi": "10.5281/zenodo.24688377",
+        "key": "draft-jones-outerprise-paper-api-01.xml",
+        "revision": "draft-jones-outerprise-paper-api-01",
+        "ext": "xml",
+        "url": "https://zenodo.org/api/records/24688379/files/draft-jones-outerprise-paper-api-01.xml/content",
+        "status": 200,
+        "bytes": 23208,
+        "zenodo_sha256": "1506b887376d0d7d486e9d48184b1266f0ff1252e12c96651c2ffaf2593dd3c6",
+        "ietf_sha256": "1506b887376d0d7d486e9d48184b1266f0ff1252e12c96651c2ffaf2593dd3c6",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:714554465d987806afe5dd9fd358ba6b"
+      },
+      {
+        "record": 24688379,
+        "doi": "10.5281/zenodo.24688379",
+        "conceptdoi": "10.5281/zenodo.24688377",
+        "key": "draft-jones-outerprise-paper-api-01.txt",
+        "revision": "draft-jones-outerprise-paper-api-01",
+        "ext": "txt",
+        "url": "https://zenodo.org/api/records/24688379/files/draft-jones-outerprise-paper-api-01.txt/content",
+        "status": 200,
+        "bytes": 25637,
+        "zenodo_sha256": "2d96f1ed3b055c0a68b9a0eeb1b0e332d9d100358fee41199a24c414722ba376",
+        "ietf_sha256": "2d96f1ed3b055c0a68b9a0eeb1b0e332d9d100358fee41199a24c414722ba376",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:18dc17448163565db5136d4e45cd9074"
+      },
+      {
+        "record": 24688401,
+        "doi": "10.5281/zenodo.24688401",
+        "conceptdoi": "10.5281/zenodo.24688400",
+        "key": "draft-jones-detached-evidence-comparison-00.txt",
+        "revision": "draft-jones-detached-evidence-comparison-00",
+        "ext": "txt",
+        "url": "https://zenodo.org/api/records/24688401/files/draft-jones-detached-evidence-comparison-00.txt/content",
+        "status": 200,
+        "bytes": 20035,
+        "zenodo_sha256": "b2ef9841527eee330ad5352bd60789b4ef11d6d1b2858d0dcefdfee79532c4f8",
+        "ietf_sha256": "b2ef9841527eee330ad5352bd60789b4ef11d6d1b2858d0dcefdfee79532c4f8",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:70487195daea2586b0206c058f2250e5"
+      },
+      {
+        "record": 24688401,
+        "doi": "10.5281/zenodo.24688401",
+        "conceptdoi": "10.5281/zenodo.24688400",
+        "key": "draft-jones-detached-evidence-comparison-00.xml",
+        "revision": "draft-jones-detached-evidence-comparison-00",
+        "ext": "xml",
+        "url": "https://zenodo.org/api/records/24688401/files/draft-jones-detached-evidence-comparison-00.xml/content",
+        "status": 200,
+        "bytes": 17703,
+        "zenodo_sha256": "d2256654ed0ea6f91667d1d606ca12837c9d7d641889bd5123ece58180127d8b",
+        "ietf_sha256": "d2256654ed0ea6f91667d1d606ca12837c9d7d641889bd5123ece58180127d8b",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:80e9150c0fe995a6fd4c3262bbd6ea1b"
+      },
+      {
+        "record": 24803444,
+        "doi": "10.5281/zenodo.24803444",
+        "conceptdoi": "10.5281/zenodo.24803443",
+        "key": "draft-jones-scitt-pqc-migration-00.xml",
+        "revision": "draft-jones-scitt-pqc-migration-00",
+        "ext": "xml",
+        "url": "https://zenodo.org/api/records/24803444/files/draft-jones-scitt-pqc-migration-00.xml/content",
+        "status": 200,
+        "bytes": 12479,
+        "zenodo_sha256": "8458dfc3a82e4ec6eebeb024d2fced79c6b4663c1aeb733ad01a21bab4889888",
+        "ietf_sha256": "8458dfc3a82e4ec6eebeb024d2fced79c6b4663c1aeb733ad01a21bab4889888",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:a1c1cb1a233c147ceb0e52f04f3740da"
+      },
+      {
+        "record": 24803444,
+        "doi": "10.5281/zenodo.24803444",
+        "conceptdoi": "10.5281/zenodo.24803443",
+        "key": "draft-jones-scitt-pqc-migration-00.txt",
+        "revision": "draft-jones-scitt-pqc-migration-00",
+        "ext": "txt",
+        "url": "https://zenodo.org/api/records/24803444/files/draft-jones-scitt-pqc-migration-00.txt/content",
+        "status": 200,
+        "bytes": 12585,
+        "zenodo_sha256": "f2572efcc1e7381831fce85012915faf80a9e44cbf56eea46dd4cc9371e3cf59",
+        "ietf_sha256": "f2572efcc1e7381831fce85012915faf80a9e44cbf56eea46dd4cc9371e3cf59",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:71761f1f7b1566ae50651fb2f0cf67f2"
+      },
+      {
+        "record": 24807439,
+        "doi": "10.5281/zenodo.24807439",
+        "conceptdoi": "10.5281/zenodo.24807438",
+        "key": "draft-jones-fiscal-sponsorship-evidence-00.txt",
+        "revision": "draft-jones-fiscal-sponsorship-evidence-00",
+        "ext": "txt",
+        "url": "https://zenodo.org/api/records/24807439/files/draft-jones-fiscal-sponsorship-evidence-00.txt/content",
+        "status": 200,
+        "bytes": 8601,
+        "zenodo_sha256": "537594f83d62f788f3aec4a76e8b8fadf4c88cb091a3dc8208dcc3af3e99c651",
+        "ietf_sha256": "537594f83d62f788f3aec4a76e8b8fadf4c88cb091a3dc8208dcc3af3e99c651",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:d7cf768bd49a70b106ba26ae8523dbac"
+      },
+      {
+        "record": 24807439,
+        "doi": "10.5281/zenodo.24807439",
+        "conceptdoi": "10.5281/zenodo.24807438",
+        "key": "draft-jones-fiscal-sponsorship-evidence-00.xml",
+        "revision": "draft-jones-fiscal-sponsorship-evidence-00",
+        "ext": "xml",
+        "url": "https://zenodo.org/api/records/24807439/files/draft-jones-fiscal-sponsorship-evidence-00.xml/content",
+        "status": 200,
+        "bytes": 6605,
+        "zenodo_sha256": "00bfcfd9d3cc87ca5268180f4cec7a50f99866dc5b864715b80769964accf4a3",
+        "ietf_sha256": "00bfcfd9d3cc87ca5268180f4cec7a50f99866dc5b864715b80769964accf4a3",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:a51778cdd9c4795d5e2323ff1c77f185"
+      },
+      {
+        "record": 24807513,
+        "doi": "10.5281/zenodo.24807513",
+        "conceptdoi": "10.5281/zenodo.24807512",
+        "key": "draft-jones-fiscal-sponsorship-evidence-01.txt",
+        "revision": "draft-jones-fiscal-sponsorship-evidence-01",
+        "ext": "txt",
+        "url": "https://zenodo.org/api/records/24807513/files/draft-jones-fiscal-sponsorship-evidence-01.txt/content",
+        "status": 200,
+        "bytes": 9299,
+        "zenodo_sha256": "37d16404cecc96a56a7dbdec1c7c6a4035d317a0075b18a364d4b24151d824cd",
+        "ietf_sha256": "37d16404cecc96a56a7dbdec1c7c6a4035d317a0075b18a364d4b24151d824cd",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:1c706500a848acaa8427da88016e6d7b"
+      },
+      {
+        "record": 24807513,
+        "doi": "10.5281/zenodo.24807513",
+        "conceptdoi": "10.5281/zenodo.24807512",
+        "key": "draft-jones-fiscal-sponsorship-evidence-01.xml",
+        "revision": "draft-jones-fiscal-sponsorship-evidence-01",
+        "ext": "xml",
+        "url": "https://zenodo.org/api/records/24807513/files/draft-jones-fiscal-sponsorship-evidence-01.xml/content",
+        "status": 200,
+        "bytes": 7112,
+        "zenodo_sha256": "196a27716c876fa43af4443cc1a1278fc13113ed7c2a2c7440f48a084e3e27c2",
+        "ietf_sha256": "196a27716c876fa43af4443cc1a1278fc13113ed7c2a2c7440f48a084e3e27c2",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:39b500ed5055e00f1d3f2fac2af78f4b"
+      },
+      {
+        "record": 24822939,
+        "doi": "10.5281/zenodo.24822939",
+        "conceptdoi": "10.5281/zenodo.24803443",
+        "key": "draft-jones-scitt-pqc-migration-01.xml",
+        "revision": "draft-jones-scitt-pqc-migration-01",
+        "ext": "xml",
+        "url": "https://zenodo.org/api/records/24822939/files/draft-jones-scitt-pqc-migration-01.xml/content",
+        "status": 200,
+        "bytes": 15053,
+        "zenodo_sha256": "9eede18cd705d32027448d0ebcdb37c71523fb98e1af364f8152ee2b9b12c5ab",
+        "ietf_sha256": "9eede18cd705d32027448d0ebcdb37c71523fb98e1af364f8152ee2b9b12c5ab",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:7de19c1c879855a2114f5869a0cb2344"
+      },
+      {
+        "record": 24822939,
+        "doi": "10.5281/zenodo.24822939",
+        "conceptdoi": "10.5281/zenodo.24803443",
+        "key": "draft-jones-scitt-pqc-migration-01.txt",
+        "revision": "draft-jones-scitt-pqc-migration-01",
+        "ext": "txt",
+        "url": "https://zenodo.org/api/records/24822939/files/draft-jones-scitt-pqc-migration-01.txt/content",
+        "status": 200,
+        "bytes": 15317,
+        "zenodo_sha256": "d9410c82419281ae98a9d0ea3ec56e5835e2bfd9a507fd02b20c8d124b898643",
+        "ietf_sha256": "d9410c82419281ae98a9d0ea3ec56e5835e2bfd9a507fd02b20c8d124b898643",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:4f0a890bc65224eadb4b3ff727033744"
+      },
+      {
+        "record": 24840485,
+        "doi": "10.5281/zenodo.24840485",
+        "conceptdoi": "10.5281/zenodo.24415134",
+        "key": "draft-jones-outerprise-four-gate-onboarding-00.txt",
+        "revision": "draft-jones-outerprise-four-gate-onboarding-00",
+        "ext": "txt",
+        "url": "https://zenodo.org/api/records/24840485/files/draft-jones-outerprise-four-gate-onboarding-00.txt/content",
+        "status": 200,
+        "bytes": 15811,
+        "zenodo_sha256": "47f25c0d517d5bf4e2114f8b9853ba1c907c3263b129f7c8ee162e37bff1ae65",
+        "ietf_sha256": "47f25c0d517d5bf4e2114f8b9853ba1c907c3263b129f7c8ee162e37bff1ae65",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:85c649f239f57d59b2bca415dd067bda"
+      },
+      {
+        "record": 24840485,
+        "doi": "10.5281/zenodo.24840485",
+        "conceptdoi": "10.5281/zenodo.24415134",
+        "key": "draft-jones-outerprise-four-gate-onboarding-00.xml",
+        "revision": "draft-jones-outerprise-four-gate-onboarding-00",
+        "ext": "xml",
+        "url": "https://zenodo.org/api/records/24840485/files/draft-jones-outerprise-four-gate-onboarding-00.xml/content",
+        "status": 200,
+        "bytes": 13661,
+        "zenodo_sha256": "9edb08c9dd0d09db9262d3d6b73e08f1bb542e8848da3f897131e964d75f2de1",
+        "ietf_sha256": "9edb08c9dd0d09db9262d3d6b73e08f1bb542e8848da3f897131e964d75f2de1",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:21d1e9b055759c3eee0da36ed5018c19"
+      },
+      {
+        "record": 24840532,
+        "doi": "10.5281/zenodo.24840532",
+        "conceptdoi": "10.5281/zenodo.24415161",
+        "key": "draft-jones-detached-evidence-examination-00.txt",
+        "revision": "draft-jones-detached-evidence-examination-00",
+        "ext": "txt",
+        "url": "https://zenodo.org/api/records/24840532/files/draft-jones-detached-evidence-examination-00.txt/content",
+        "status": 200,
+        "bytes": 28427,
+        "zenodo_sha256": "1ca7524c43fd52d819d46e6d87fe5d41f74574532b5290fbf2737f53456383ec",
+        "ietf_sha256": "1ca7524c43fd52d819d46e6d87fe5d41f74574532b5290fbf2737f53456383ec",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:a4b1150cd1b34d89b2e89b71c1acbad6"
+      },
+      {
+        "record": 24840532,
+        "doi": "10.5281/zenodo.24840532",
+        "conceptdoi": "10.5281/zenodo.24415161",
+        "key": "draft-jones-detached-evidence-examination-00.xml",
+        "revision": "draft-jones-detached-evidence-examination-00",
+        "ext": "xml",
+        "url": "https://zenodo.org/api/records/24840532/files/draft-jones-detached-evidence-examination-00.xml/content",
+        "status": 200,
+        "bytes": 26217,
+        "zenodo_sha256": "d60fc10240ed6f779fa598f76156fb335a4b3d66fa6828191146af7d6a6d9805",
+        "ietf_sha256": "d60fc10240ed6f779fa598f76156fb335a4b3d66fa6828191146af7d6a6d9805",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:eed06a3c92bba0ba1b066018149c8654"
+      },
+      {
+        "record": 24840581,
+        "doi": "10.5281/zenodo.24840581",
+        "conceptdoi": "10.5281/zenodo.24415153",
+        "key": "draft-jones-scitt-dual-receipt-00.txt",
+        "revision": "draft-jones-scitt-dual-receipt-00",
+        "ext": "txt",
+        "url": "https://zenodo.org/api/records/24840581/files/draft-jones-scitt-dual-receipt-00.txt/content",
+        "status": 200,
+        "bytes": 60872,
+        "zenodo_sha256": "87f922b7785f1c9792c9f789e0df8ee1b20a4a73f179fa3b2b092ed7563ff125",
+        "ietf_sha256": "87f922b7785f1c9792c9f789e0df8ee1b20a4a73f179fa3b2b092ed7563ff125",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:e9f3e4537718587a6cd46bd95af60a99"
+      },
+      {
+        "record": 24840581,
+        "doi": "10.5281/zenodo.24840581",
+        "conceptdoi": "10.5281/zenodo.24415153",
+        "key": "draft-jones-scitt-dual-receipt-01.txt",
+        "revision": "draft-jones-scitt-dual-receipt-01",
+        "ext": "txt",
+        "url": "https://zenodo.org/api/records/24840581/files/draft-jones-scitt-dual-receipt-01.txt/content",
+        "status": 200,
+        "bytes": 66631,
+        "zenodo_sha256": "3c0ba84e7886a5c01321257be4f9979319fbd47448e5a4cde8b02b8f54272308",
+        "ietf_sha256": "3c0ba84e7886a5c01321257be4f9979319fbd47448e5a4cde8b02b8f54272308",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:739890810a76b56efa6365ab93f7bfbd"
+      },
+      {
+        "record": 24840581,
+        "doi": "10.5281/zenodo.24840581",
+        "conceptdoi": "10.5281/zenodo.24415153",
+        "key": "draft-jones-scitt-dual-receipt-02.txt",
+        "revision": "draft-jones-scitt-dual-receipt-02",
+        "ext": "txt",
+        "url": "https://zenodo.org/api/records/24840581/files/draft-jones-scitt-dual-receipt-02.txt/content",
+        "status": 200,
+        "bytes": 71117,
+        "zenodo_sha256": "67a0704e524f29217adc189d08a81298e8961e046eeeed4f126901587e9be167",
+        "ietf_sha256": "67a0704e524f29217adc189d08a81298e8961e046eeeed4f126901587e9be167",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:3f02e0710908d4e414fde69cfaaba20f"
+      },
+      {
+        "record": 24840581,
+        "doi": "10.5281/zenodo.24840581",
+        "conceptdoi": "10.5281/zenodo.24415153",
+        "key": "draft-jones-scitt-dual-receipt-02.xml",
+        "revision": "draft-jones-scitt-dual-receipt-02",
+        "ext": "xml",
+        "url": "https://zenodo.org/api/records/24840581/files/draft-jones-scitt-dual-receipt-02.xml/content",
+        "status": 200,
+        "bytes": 76069,
+        "zenodo_sha256": "c158b0d39f61df3398d19cd30a4b64ae7a3827b9ae28ebe81f094638b9b32627",
+        "ietf_sha256": "c158b0d39f61df3398d19cd30a4b64ae7a3827b9ae28ebe81f094638b9b32627",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:d08a225bf38b58493941eb0f8186770e"
+      },
+      {
+        "record": 24840638,
+        "doi": "10.5281/zenodo.24840638",
+        "conceptdoi": "10.5281/zenodo.24415157",
+        "key": "draft-jones-detached-evidence-handoffs-03.xml",
+        "revision": "draft-jones-detached-evidence-handoffs-03",
+        "ext": "xml",
+        "url": "https://zenodo.org/api/records/24840638/files/draft-jones-detached-evidence-handoffs-03.xml/content",
+        "status": 200,
+        "bytes": 41586,
+        "zenodo_sha256": "4d5bfa59a289c3aa2e56e88eb3b2afc963d6c09b2ec3fbdbe0340a1246f277f4",
+        "ietf_sha256": "4d5bfa59a289c3aa2e56e88eb3b2afc963d6c09b2ec3fbdbe0340a1246f277f4",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:6b1746d3237a781097c1fc5b388b83b3"
+      },
+      {
+        "record": 24840638,
+        "doi": "10.5281/zenodo.24840638",
+        "conceptdoi": "10.5281/zenodo.24415157",
+        "key": "draft-jones-detached-evidence-handoffs-00.txt",
+        "revision": "draft-jones-detached-evidence-handoffs-00",
+        "ext": "txt",
+        "url": "https://zenodo.org/api/records/24840638/files/draft-jones-detached-evidence-handoffs-00.txt/content",
+        "status": 200,
+        "bytes": 21747,
+        "zenodo_sha256": "373633d44456310ab4f6ad5852e83d91c80fddf1e4a5a48d17559abdbfa4414b",
+        "ietf_sha256": "373633d44456310ab4f6ad5852e83d91c80fddf1e4a5a48d17559abdbfa4414b",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:bde1623431711b213165bc8a124a6d3c"
+      },
+      {
+        "record": 24840638,
+        "doi": "10.5281/zenodo.24840638",
+        "conceptdoi": "10.5281/zenodo.24415157",
+        "key": "draft-jones-detached-evidence-handoffs-02.txt",
+        "revision": "draft-jones-detached-evidence-handoffs-02",
+        "ext": "txt",
+        "url": "https://zenodo.org/api/records/24840638/files/draft-jones-detached-evidence-handoffs-02.txt/content",
+        "status": 200,
+        "bytes": 33058,
+        "zenodo_sha256": "9d9e0efd9a306f450f1598ceffbf12b7f7b6bca724e599604af6949238a445a4",
+        "ietf_sha256": "9d9e0efd9a306f450f1598ceffbf12b7f7b6bca724e599604af6949238a445a4",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:2e7c9020dd5cc368a0aeced73ffb465c"
+      },
+      {
+        "record": 24840638,
+        "doi": "10.5281/zenodo.24840638",
+        "conceptdoi": "10.5281/zenodo.24415157",
+        "key": "draft-jones-detached-evidence-handoffs-01.txt",
+        "revision": "draft-jones-detached-evidence-handoffs-01",
+        "ext": "txt",
+        "url": "https://zenodo.org/api/records/24840638/files/draft-jones-detached-evidence-handoffs-01.txt/content",
+        "status": 200,
+        "bytes": 21096,
+        "zenodo_sha256": "ab104a3eca9f13ae79f27a4d1f0e3c33c7226d9436cc0ba615dff3ddd971d425",
+        "ietf_sha256": "ab104a3eca9f13ae79f27a4d1f0e3c33c7226d9436cc0ba615dff3ddd971d425",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:e36a6381be52e4e5b998342f1d7117a8"
+      },
+      {
+        "record": 24840638,
+        "doi": "10.5281/zenodo.24840638",
+        "conceptdoi": "10.5281/zenodo.24415157",
+        "key": "draft-jones-detached-evidence-handoffs-03.txt",
+        "revision": "draft-jones-detached-evidence-handoffs-03",
+        "ext": "txt",
+        "url": "https://zenodo.org/api/records/24840638/files/draft-jones-detached-evidence-handoffs-03.txt/content",
+        "status": 200,
+        "bytes": 43225,
+        "zenodo_sha256": "beb162f0eacd24308b195df48b394772fa5eb45060be0800bf2342bd3ee357e7",
+        "ietf_sha256": "beb162f0eacd24308b195df48b394772fa5eb45060be0800bf2342bd3ee357e7",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:a06c1d7456eb0851ca9edfb4821a343d"
+      },
+      {
+        "record": 24840686,
+        "doi": "10.5281/zenodo.24840686",
+        "conceptdoi": "10.5281/zenodo.24415151",
+        "key": "draft-jones-outerprise-visual-manual-00.txt",
+        "revision": "draft-jones-outerprise-visual-manual-00",
+        "ext": "txt",
+        "url": "https://zenodo.org/api/records/24840686/files/draft-jones-outerprise-visual-manual-00.txt/content",
+        "status": 200,
+        "bytes": 53825,
+        "zenodo_sha256": "82de0282c81d81ca8a56902a7d2e7bc008c4fb1a0e144754870642f4669f0413",
+        "ietf_sha256": "82de0282c81d81ca8a56902a7d2e7bc008c4fb1a0e144754870642f4669f0413",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:e10fbee23d736c606fe9e8b9efdd15d6"
+      },
+      {
+        "record": 24840686,
+        "doi": "10.5281/zenodo.24840686",
+        "conceptdoi": "10.5281/zenodo.24415151",
+        "key": "draft-jones-outerprise-visual-manual-00.xml",
+        "revision": "draft-jones-outerprise-visual-manual-00",
+        "ext": "xml",
+        "url": "https://zenodo.org/api/records/24840686/files/draft-jones-outerprise-visual-manual-00.xml/content",
+        "status": 200,
+        "bytes": 61520,
+        "zenodo_sha256": "be149e46cc0c7625d9a33aa43d7ab425a67403aa5961ec2c7e0ddea880835af2",
+        "ietf_sha256": "be149e46cc0c7625d9a33aa43d7ab425a67403aa5961ec2c7e0ddea880835af2",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:38ece6d5b34efab7b4b430419b7ce4d9"
+      },
+      {
+        "record": 24840916,
+        "doi": "10.5281/zenodo.24840916",
+        "conceptdoi": "10.5281/zenodo.24807438",
+        "key": "draft-jones-fiscal-sponsorship-evidence-00.txt",
+        "revision": "draft-jones-fiscal-sponsorship-evidence-00",
+        "ext": "txt",
+        "url": "https://zenodo.org/api/records/24840916/files/draft-jones-fiscal-sponsorship-evidence-00.txt/content",
+        "status": 200,
+        "bytes": 8601,
+        "zenodo_sha256": "537594f83d62f788f3aec4a76e8b8fadf4c88cb091a3dc8208dcc3af3e99c651",
+        "ietf_sha256": "537594f83d62f788f3aec4a76e8b8fadf4c88cb091a3dc8208dcc3af3e99c651",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:d7cf768bd49a70b106ba26ae8523dbac"
+      },
+      {
+        "record": 24840916,
+        "doi": "10.5281/zenodo.24840916",
+        "conceptdoi": "10.5281/zenodo.24807438",
+        "key": "draft-jones-fiscal-sponsorship-evidence-00.xml",
+        "revision": "draft-jones-fiscal-sponsorship-evidence-00",
+        "ext": "xml",
+        "url": "https://zenodo.org/api/records/24840916/files/draft-jones-fiscal-sponsorship-evidence-00.xml/content",
+        "status": 200,
+        "bytes": 6605,
+        "zenodo_sha256": "00bfcfd9d3cc87ca5268180f4cec7a50f99866dc5b864715b80769964accf4a3",
+        "ietf_sha256": "00bfcfd9d3cc87ca5268180f4cec7a50f99866dc5b864715b80769964accf4a3",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:a51778cdd9c4795d5e2323ff1c77f185"
+      },
+      {
+        "record": 24840985,
+        "doi": "10.5281/zenodo.24840985",
+        "conceptdoi": "10.5281/zenodo.24807512",
+        "key": "draft-jones-fiscal-sponsorship-evidence-01.txt",
+        "revision": "draft-jones-fiscal-sponsorship-evidence-01",
+        "ext": "txt",
+        "url": "https://zenodo.org/api/records/24840985/files/draft-jones-fiscal-sponsorship-evidence-01.txt/content",
+        "status": 200,
+        "bytes": 9299,
+        "zenodo_sha256": "37d16404cecc96a56a7dbdec1c7c6a4035d317a0075b18a364d4b24151d824cd",
+        "ietf_sha256": "37d16404cecc96a56a7dbdec1c7c6a4035d317a0075b18a364d4b24151d824cd",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:1c706500a848acaa8427da88016e6d7b"
+      },
+      {
+        "record": 24840985,
+        "doi": "10.5281/zenodo.24840985",
+        "conceptdoi": "10.5281/zenodo.24807512",
+        "key": "draft-jones-fiscal-sponsorship-evidence-01.xml",
+        "revision": "draft-jones-fiscal-sponsorship-evidence-01",
+        "ext": "xml",
+        "url": "https://zenodo.org/api/records/24840985/files/draft-jones-fiscal-sponsorship-evidence-01.xml/content",
+        "status": 200,
+        "bytes": 7112,
+        "zenodo_sha256": "196a27716c876fa43af4443cc1a1278fc13113ed7c2a2c7440f48a084e3e27c2",
+        "ietf_sha256": "196a27716c876fa43af4443cc1a1278fc13113ed7c2a2c7440f48a084e3e27c2",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:39b500ed5055e00f1d3f2fac2af78f4b"
+      },
+      {
+        "record": 24883077,
+        "doi": "10.5281/zenodo.24883077",
+        "conceptdoi": "10.5281/zenodo.24883076",
+        "key": "draft-jones-crypto-rap-00.xml",
+        "revision": "draft-jones-crypto-rap-00",
+        "ext": "xml",
+        "url": "https://zenodo.org/api/records/24883077/files/draft-jones-crypto-rap-00.xml/content",
+        "status": 200,
+        "bytes": 8386,
+        "zenodo_sha256": "8c05ecda32988e1a9186283ddaafbd92f883e7abcf36a3d1d1839d02d48db65c",
+        "ietf_sha256": "8c05ecda32988e1a9186283ddaafbd92f883e7abcf36a3d1d1839d02d48db65c",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:b783ec5ca1e9576ac66fc404ac565342"
+      },
+      {
+        "record": 24883077,
+        "doi": "10.5281/zenodo.24883077",
+        "conceptdoi": "10.5281/zenodo.24883076",
+        "key": "draft-jones-crypto-rap-00.txt",
+        "revision": "draft-jones-crypto-rap-00",
+        "ext": "txt",
+        "url": "https://zenodo.org/api/records/24883077/files/draft-jones-crypto-rap-00.txt/content",
+        "status": 200,
+        "bytes": 10469,
+        "zenodo_sha256": "5b87d741e4d5b445d33c33b3f8613a29df2a39a95a1e4463e36c43ba61e5b17a",
+        "ietf_sha256": "5b87d741e4d5b445d33c33b3f8613a29df2a39a95a1e4463e36c43ba61e5b17a",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:5a580ebcec47ab80c5b12b7e678b99e1"
+      },
+      {
+        "record": 24912037,
+        "doi": "10.5281/zenodo.24912037",
+        "conceptdoi": "10.5281/zenodo.24912036",
+        "key": "draft-jones-live-publication-crosswalk-00.txt",
+        "revision": "draft-jones-live-publication-crosswalk-00",
+        "ext": "txt",
+        "url": "https://zenodo.org/api/records/24912037/files/draft-jones-live-publication-crosswalk-00.txt/content",
+        "status": 200,
+        "bytes": 10532,
+        "zenodo_sha256": "b6ce387bc8c45d07056e149e48686b5e3083e93fbde39fe2e748f081626b8943",
+        "ietf_sha256": "b6ce387bc8c45d07056e149e48686b5e3083e93fbde39fe2e748f081626b8943",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:002ca8e510207bdf7fee94aecf8ea090"
+      },
+      {
+        "record": 24912037,
+        "doi": "10.5281/zenodo.24912037",
+        "conceptdoi": "10.5281/zenodo.24912036",
+        "key": "draft-jones-live-publication-crosswalk-00.xml",
+        "revision": "draft-jones-live-publication-crosswalk-00",
+        "ext": "xml",
+        "url": "https://zenodo.org/api/records/24912037/files/draft-jones-live-publication-crosswalk-00.xml/content",
+        "status": 200,
+        "bytes": 8756,
+        "zenodo_sha256": "6d309b59d8c1c5a03051b01b810449a08e817998c26535ef99b15ea61d9300c4",
+        "ietf_sha256": "6d309b59d8c1c5a03051b01b810449a08e817998c26535ef99b15ea61d9300c4",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:baa661259d4d2cc355c1d872dfbe69dd"
+      },
+      {
+        "record": 25002973,
+        "doi": "10.5281/zenodo.25002973",
+        "conceptdoi": "10.5281/zenodo.25002972",
+        "key": "draft-jones-outerprise-composition-00.txt",
+        "revision": "draft-jones-outerprise-composition-00",
+        "ext": "txt",
+        "url": "https://zenodo.org/api/records/25002973/files/draft-jones-outerprise-composition-00.txt/content",
+        "status": 200,
+        "bytes": 13362,
+        "zenodo_sha256": "5993b3e9737c080345a494f37941e5b5f40201c955096dc74668570645c63492",
+        "ietf_sha256": "5993b3e9737c080345a494f37941e5b5f40201c955096dc74668570645c63492",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:b6e84c0f764d5a8579848a42755c7b30"
+      },
+      {
+        "record": 25002973,
+        "doi": "10.5281/zenodo.25002973",
+        "conceptdoi": "10.5281/zenodo.25002972",
+        "key": "draft-jones-outerprise-composition-00.xml",
+        "revision": "draft-jones-outerprise-composition-00",
+        "ext": "xml",
+        "url": "https://zenodo.org/api/records/25002973/files/draft-jones-outerprise-composition-00.xml/content",
+        "status": 200,
+        "bytes": 11069,
+        "zenodo_sha256": "b642db4d833589e9ebf19fa5c9c6b50f6785e70a0c957304dd5bc870f081516e",
+        "ietf_sha256": "b642db4d833589e9ebf19fa5c9c6b50f6785e70a0c957304dd5bc870f081516e",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:bb158971cb8347e5b3d0b8370b2566a5"
+      },
+      {
+        "record": 25006894,
+        "doi": "10.5281/zenodo.25006894",
+        "conceptdoi": "10.5281/zenodo.25002972",
+        "key": "draft-jones-outerprise-composition-01.xml",
+        "revision": "draft-jones-outerprise-composition-01",
+        "ext": "xml",
+        "url": "https://zenodo.org/api/records/25006894/files/draft-jones-outerprise-composition-01.xml/content",
+        "status": 200,
+        "bytes": 12429,
+        "zenodo_sha256": "a2aa41f3c747ed94790a29f5fb3b01cc9ddad92d954724c61b034bd60d4a23c7",
+        "ietf_sha256": "a2aa41f3c747ed94790a29f5fb3b01cc9ddad92d954724c61b034bd60d4a23c7",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:eb576ebb9a94cb3031f4fc745ef1432f"
+      },
+      {
+        "record": 25006894,
+        "doi": "10.5281/zenodo.25006894",
+        "conceptdoi": "10.5281/zenodo.25002972",
+        "key": "draft-jones-outerprise-composition-01.txt",
+        "revision": "draft-jones-outerprise-composition-01",
+        "ext": "txt",
+        "url": "https://zenodo.org/api/records/25006894/files/draft-jones-outerprise-composition-01.txt/content",
+        "status": 200,
+        "bytes": 14979,
+        "zenodo_sha256": "06c4a4d01a6d7f70055e1fdbf59eae90b8a6361e886326d0da15e14c811b7d19",
+        "ietf_sha256": "06c4a4d01a6d7f70055e1fdbf59eae90b8a6361e886326d0da15e14c811b7d19",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:a762c9647d97e6fc9e4729e021cde358"
+      }
+    ]
+  }
+}

@@ -6,6 +6,10 @@ date-released: 2026-11-01
 repository-code: "https://github.com/entercation2021-hue/outerprise-spec"
 license: MIT
 authors:
+  - family-names: "Jones"
+    given-names: "Vince"
+    orcid: "https://orcid.org/0009-0008-6712-8136"
+    affiliation: "Entercation Info Inc."
   - name: "Entercation Info Inc."
     affiliation: "Entercation Info Inc."
 abstract: "External Evidence Delivery: Separating Content Integrity, Claimed Time, and Institutional Receipt. An Entercation implementation note."
