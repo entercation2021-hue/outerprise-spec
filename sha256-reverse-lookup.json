@@ -1,4 +1,4 @@
-{ "b641fee64ed5aac9fc01baa3146cc237de308ced9faa0ad0221687e9e615433e": {"artifact": "draft-jones-cmail-evidence-crosswalk-02.txt", "bytes": 17126, "doi": ["10.5281/zenodo.25234762"], "family": "draft-jones-cmail-evidence-crosswalk", "repository": "IETF archive / Datatracker", "revision": "draft-jones-cmail-evidence-crosswalk-02", "url": "https://www.ietf.org/archive/id/draft-jones-cmail-evidence-crosswalk-02.txt", "zenodo_instances": [{"doi": "10.5281/zenodo.25234762", "key": "draft-jones-cmail-evidence-crosswalk-02.txt", "record": 25234762, "verdict": "MATCH"}]}, "70eb051d7c66e83cfc15a419a7322593becebfdf8ef569d553f92ba2623f9d49": {"artifact": "draft-jones-cmail-evidence-crosswalk-02-archive.xml", "bytes": 15510, "doi": ["10.5281/zenodo.25234762"], "family": "draft-jones-cmail-evidence-crosswalk", "repository": "IETF archive / Datatracker", "revision": "draft-jones-cmail-evidence-crosswalk-02", "url": "https://www.ietf.org/archive/id/draft-jones-cmail-evidence-crosswalk-02.xml", "zenodo_instances": [{"doi": "10.5281/zenodo.25234762", "key": "draft-jones-cmail-evidence-crosswalk-02-archive.xml", "record": 25234762, "verdict": "MATCH"}]}, "00bfcfd9d3cc87ca5268180f4cec7a50f99866dc5b864715b80769964accf4a3": {
+{ "f0215f371f436183fbcd349cfdb8e750d8e317d631f1a1f4fe4a034179ac1d2b": {"artifact": "draft-jones-cmail-evidence-crosswalk-00.txt", "bytes": 22959, "doi": ["10.5281/zenodo.25203654"], "family": "draft-jones-cmail-evidence-crosswalk", "repository": "IETF archive / Datatracker", "revision": "draft-jones-cmail-evidence-crosswalk-00", "url": "https://www.ietf.org/archive/id/draft-jones-cmail-evidence-crosswalk-00.txt"}, "36fb5335711cb8db48c3268711a97e61841a5ddeaaa62e0516988d9d25882bae": {"artifact": "draft-jones-cmail-evidence-crosswalk-00.xml", "bytes": 26882, "doi": ["10.5281/zenodo.25203654"], "family": "draft-jones-cmail-evidence-crosswalk", "repository": "IETF archive / Datatracker", "revision": "draft-jones-cmail-evidence-crosswalk-00", "url": "https://www.ietf.org/archive/id/draft-jones-cmail-evidence-crosswalk-00.xml"}, "9be60b85b960050e05af7cc11411175fcdbea26aa85a88b8c792a809bf6c1166": {"artifact": "draft-jones-cmail-evidence-crosswalk-01.txt", "bytes": 30611, "doi": ["10.5281/zenodo.25206140"], "family": "draft-jones-cmail-evidence-crosswalk", "repository": "IETF archive / Datatracker", "revision": "draft-jones-cmail-evidence-crosswalk-01", "url": "https://www.ietf.org/archive/id/draft-jones-cmail-evidence-crosswalk-01.txt"}, "e89619123c859d000f607b0e082f1d201072f9c114d62c14c16e10752723f462": {"artifact": "draft-jones-cmail-evidence-crosswalk-01.xml", "bytes": 34247, "doi": ["10.5281/zenodo.25206140"], "family": "draft-jones-cmail-evidence-crosswalk", "repository": "IETF archive / Datatracker", "revision": "draft-jones-cmail-evidence-crosswalk-01", "url": "https://www.ietf.org/archive/id/draft-jones-cmail-evidence-crosswalk-01.xml"}, "b641fee64ed5aac9fc01baa3146cc237de308ced9faa0ad0221687e9e615433e": {"artifact": "draft-jones-cmail-evidence-crosswalk-02.txt", "bytes": 17126, "doi": ["10.5281/zenodo.25234762"], "family": "draft-jones-cmail-evidence-crosswalk", "repository": "IETF archive / Datatracker", "revision": "draft-jones-cmail-evidence-crosswalk-02", "url": "https://www.ietf.org/archive/id/draft-jones-cmail-evidence-crosswalk-02.txt", "zenodo_instances": [{"doi": "10.5281/zenodo.25234762", "key": "draft-jones-cmail-evidence-crosswalk-02.txt", "record": 25234762, "verdict": "MATCH"}]}, "70eb051d7c66e83cfc15a419a7322593becebfdf8ef569d553f92ba2623f9d49": {"artifact": "draft-jones-cmail-evidence-crosswalk-02-archive.xml", "bytes": 15510, "doi": ["10.5281/zenodo.25234762"], "family": "draft-jones-cmail-evidence-crosswalk", "repository": "IETF archive / Datatracker", "revision": "draft-jones-cmail-evidence-crosswalk-02", "url": "https://www.ietf.org/archive/id/draft-jones-cmail-evidence-crosswalk-02.xml", "zenodo_instances": [{"doi": "10.5281/zenodo.25234762", "key": "draft-jones-cmail-evidence-crosswalk-02-archive.xml", "record": 25234762, "verdict": "MATCH"}]}, "00bfcfd9d3cc87ca5268180f4cec7a50f99866dc5b864715b80769964accf4a3": {
     "artifact": "draft-jones-fiscal-sponsorship-evidence-00.xml",
     "bytes": 6605,
     "doi": [
@@ -65,7 +65,7 @@
   "18896e5bf0dbb73f9e8a07d664d7d3540d9885847689e227ed4363ed9798e456": {
     "artifact": "draft-jones-cryptric-00.txt",
     "bytes": 12618,
-    "doi": null,
+    "doi": ["10.5281/zenodo.25203807"],
     "family": "draft-jones-cryptric",
     "repository": "IETF archive / Datatracker",
     "revision": "draft-jones-cryptric-00",
@@ -100,7 +100,7 @@
   "1c8a72a6d28f112af3e4280d740fc271d5df160bf23a4d295fc962d0c5423db3": {
     "artifact": "draft-jones-crypto-rap-02.xml",
     "bytes": 10558,
-    "doi": null,
+    "doi": ["10.5281/zenodo.25203733"],
     "family": "draft-jones-crypto-rap",
     "repository": "IETF archive / Datatracker",
     "revision": "draft-jones-crypto-rap-02",
@@ -135,7 +135,7 @@
   "1df6fb173e15a00c86f4e63b5c5253fa16a06da3feedb36f052a975aab3b6f45": {
     "artifact": "draft-jones-outerprise-public-pair-key-pqc-01.xml",
     "bytes": 18110,
-    "doi": null,
+    "doi": ["10.5281/zenodo.25205064"],
     "family": "draft-jones-outerprise-public-pair-key-pqc",
     "repository": "IETF archive / Datatracker",
     "revision": "draft-jones-outerprise-public-pair-key-pqc-01",
@@ -144,7 +144,7 @@
   "1ed0331c1bfb50c4503c0e6066a5261242f8ac19dd1aa936f2219242c90341e2": {
     "artifact": "draft-jones-handoff-lifecycle-00.xml",
     "bytes": 29884,
-    "doi": null,
+    "doi": ["10.5281/zenodo.25204847"],
     "family": "draft-jones-handoff-lifecycle",
     "repository": "IETF archive / Datatracker",
     "revision": "draft-jones-handoff-lifecycle-00",
@@ -210,7 +210,7 @@
   "3175dbdc7ab414c56c539a2428f0fbe9810ba241e34a071d65a6b36d4a19ecf8": {
     "artifact": "draft-jones-crypto-rap-01.txt",
     "bytes": 12182,
-    "doi": null,
+    "doi": ["10.5281/zenodo.25062171"],
     "family": "draft-jones-crypto-rap",
     "repository": "IETF archive / Datatracker",
     "revision": "draft-jones-crypto-rap-01",
@@ -219,7 +219,7 @@
   "34d2a7d2d0e609b40bd92d317ed40b7c2dbc854d9c3ccf48e16bdbd83fe03565": {
     "artifact": "draft-jones-cryptric-00.xml",
     "bytes": 9940,
-    "doi": null,
+    "doi": ["10.5281/zenodo.25203807"],
     "family": "draft-jones-cryptric",
     "repository": "IETF archive / Datatracker",
     "revision": "draft-jones-cryptric-00",
@@ -420,7 +420,7 @@
   "5233cbd7cf27aea2b17435f5071ea5c9f5223f9c0f8b1e9d8701036f4e0d9ae4": {
     "artifact": "draft-jones-cryptric-ccuv-00.txt",
     "bytes": 13246,
-    "doi": null,
+    "doi": ["10.5281/zenodo.25203916"],
     "family": "draft-jones-cryptric-ccuv",
     "repository": "IETF archive / Datatracker",
     "revision": "draft-jones-cryptric-ccuv-00",
@@ -493,7 +493,7 @@
   "6759b883791deb7edbbe3a935e0a6c1ae1b0940dfd1642593afef205039e1bc4": {
     "artifact": "draft-jones-taylor-cose-merkle-reproduction-00.xml",
     "bytes": 5326,
-    "doi": null,
+    "doi": ["10.5281/zenodo.25205572"],
     "family": "draft-jones-taylor-cose-merkle-reproduction",
     "repository": "IETF archive / Datatracker",
     "revision": "draft-jones-taylor-cose-merkle-reproduction-00",
@@ -528,7 +528,7 @@
   "6cf25d9fb4b94155d9bb5325885e69c5602ac3a071ee7656c68c4d97d813b399": {
     "artifact": "draft-jones-cryptric-01.xml",
     "bytes": 13171,
-    "doi": null,
+    "doi": ["10.5281/zenodo.25203823"],
     "family": "draft-jones-cryptric",
     "repository": "IETF archive / Datatracker",
     "revision": "draft-jones-cryptric-01",
@@ -599,7 +599,7 @@
   "77035e59390e312fe8ee5681247ce173033c5098b0ef4e051acf5a53ccdb790e": {
     "artifact": "draft-jones-cryptric-ccuv-00.xml",
     "bytes": 11494,
-    "doi": null,
+    "doi": ["10.5281/zenodo.25203916"],
     "family": "draft-jones-cryptric-ccuv",
     "repository": "IETF archive / Datatracker",
     "revision": "draft-jones-cryptric-ccuv-00",
@@ -608,7 +608,7 @@
   "8095c54d4701832eee004499aba16ad87a5be662fc3bcff18388cbc286c145ad": {
     "artifact": "draft-jones-crypto-rap-02.txt",
     "bytes": 12830,
-    "doi": null,
+    "doi": ["10.5281/zenodo.25203733"],
     "family": "draft-jones-crypto-rap",
     "repository": "IETF archive / Datatracker",
     "revision": "draft-jones-crypto-rap-02",
@@ -662,7 +662,7 @@
   "846c6178b2c29a2ae916d0dee973bb7e6805cae5fdb80a7f433d44f3b7a27263": {
     "artifact": "draft-jones-crypto-rap-01.xml",
     "bytes": 9899,
-    "doi": null,
+    "doi": ["10.5281/zenodo.25062171"],
     "family": "draft-jones-crypto-rap",
     "repository": "IETF archive / Datatracker",
     "revision": "draft-jones-crypto-rap-01",
@@ -716,7 +716,7 @@
   "8d67be515a9597387f1c27d1d285a80961fcc5988c3c9d1cd9f9d5fc391dbaa5": {
     "artifact": "draft-jones-taylor-cose-merkle-reproduction-00.txt",
     "bytes": 7220,
-    "doi": null,
+    "doi": ["10.5281/zenodo.25205572"],
     "family": "draft-jones-taylor-cose-merkle-reproduction",
     "repository": "IETF archive / Datatracker",
     "revision": "draft-jones-taylor-cose-merkle-reproduction-00",
@@ -725,7 +725,7 @@
   "8f403785ba76b2f512403941162cf690f9c7ce871f058eadbc46654320e86bce": {
     "artifact": "draft-jones-c509-prefix-reproduction-00.txt",
     "bytes": 7175,
-    "doi": null,
+    "doi": ["10.5281/zenodo.25203530"],
     "family": "draft-jones-c509-prefix-reproduction",
     "repository": "IETF archive / Datatracker",
     "revision": "draft-jones-c509-prefix-reproduction-00",
@@ -734,7 +734,7 @@
   "91b28d79d7e7f00c67fa3f558966ac76816fd0ac0382b7e4c7177d9d4b7f41e0": {
     "artifact": "draft-jones-outerprise-public-pair-key-pqc-00.xml",
     "bytes": 15268,
-    "doi": null,
+    "doi": ["10.5281/zenodo.25205021"],
     "family": "draft-jones-outerprise-public-pair-key-pqc",
     "repository": "IETF archive / Datatracker",
     "revision": "draft-jones-outerprise-public-pair-key-pqc-00",
@@ -743,7 +743,7 @@
   "930b1f859994fb7e0cdd3ee0e5824495f708ee0f6c6a04088cc1a1e8f25c649c": {
     "artifact": "draft-jones-outerprise-public-pair-key-pqc-01.txt",
     "bytes": 19521,
-    "doi": null,
+    "doi": ["10.5281/zenodo.25205064"],
     "family": "draft-jones-outerprise-public-pair-key-pqc",
     "repository": "IETF archive / Datatracker",
     "revision": "draft-jones-outerprise-public-pair-key-pqc-01",
@@ -1119,7 +1119,7 @@
   "d3ce4402841e7bb32899329e1634015c975702079beca4dad745a013a4335b5f": {
     "artifact": "draft-jones-handoff-lifecycle-00.txt",
     "bytes": 42357,
-    "doi": null,
+    "doi": ["10.5281/zenodo.25204847"],
     "family": "draft-jones-handoff-lifecycle",
     "repository": "IETF archive / Datatracker",
     "revision": "draft-jones-handoff-lifecycle-00",
@@ -1186,7 +1186,7 @@
   "dcffe6ba36434823ac6ef14d3f656be1d9b6205fa84657323477602f9a422655": {
     "artifact": "draft-jones-c509-prefix-reproduction-00.xml",
     "bytes": 5346,
-    "doi": null,
+    "doi": ["10.5281/zenodo.25203530"],
     "family": "draft-jones-c509-prefix-reproduction",
     "repository": "IETF archive / Datatracker",
     "revision": "draft-jones-c509-prefix-reproduction-00",
@@ -1214,7 +1214,7 @@
   "e108ea9e3510f99c1d9eec003113f5a5aaa48fdda05f3f964cb86c3edab16752": {
     "artifact": "draft-jones-outerprise-public-pair-key-pqc-00.txt",
     "bytes": 16423,
-    "doi": null,
+    "doi": ["10.5281/zenodo.25205021"],
     "family": "draft-jones-outerprise-public-pair-key-pqc",
     "repository": "IETF archive / Datatracker",
     "revision": "draft-jones-outerprise-public-pair-key-pqc-00",
@@ -1270,7 +1270,7 @@
   "f3dc9a6157d633d133fb7858b1b9a852400a563ca57422c279d8c2e84d3df9e5": {
     "artifact": "draft-jones-cryptric-01.txt",
     "bytes": 15536,
-    "doi": null,
+    "doi": ["10.5281/zenodo.25203823"],
     "family": "draft-jones-cryptric",
     "repository": "IETF archive / Datatracker",
     "revision": "draft-jones-cryptric-01",
