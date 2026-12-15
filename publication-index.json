@@ -634,7 +634,7 @@
       "txt_sha256": "8d67be515a9597387f1c27d1d285a80961fcc5988c3c9d1cd9f9d5fc391dbaa5",
       "xml_bytes": 5326,
       "xml_sha256": "6759b883791deb7edbbe3a935e0a6c1ae1b0940dfd1642593afef205039e1bc4",
-      "zenodo_dois": [, {"record": 25234762, "doi": "10.5281/zenodo.25234762", "conceptdoi": "10.5281/zenodo.25203653", "key": "draft-jones-cmail-evidence-crosswalk-02.txt", "revision": "draft-jones-cmail-evidence-crosswalk-02", "ext": "txt", "url": "https://zenodo.org/api/records/25234762/files/draft-jones-cmail-evidence-crosswalk-02.txt/content", "status": 200, "bytes": 17126, "zenodo_sha256": "b641fee64ed5aac9fc01baa3146cc237de308ced9faa0ad0221687e9e615433e", "ietf_sha256": "b641fee64ed5aac9fc01baa3146cc237de308ced9faa0ad0221687e9e615433e", "cmp_equal": true, "verdict": "MATCH", "zenodo_md5_checksum_field": "md5:f6286049c655f898181abf09c940c00f"}, {"record": 25234762, "doi": "10.5281/zenodo.25234762", "conceptdoi": "10.5281/zenodo.25203653", "key": "draft-jones-cmail-evidence-crosswalk-02-archive.xml", "revision": "draft-jones-cmail-evidence-crosswalk-02", "ext": "xml", "url": "https://zenodo.org/api/records/25234762/files/draft-jones-cmail-evidence-crosswalk-02-archive.xml/content", "status": 200, "bytes": 15510, "zenodo_sha256": "70eb051d7c66e83cfc15a419a7322593becebfdf8ef569d553f92ba2623f9d49", "ietf_sha256": "70eb051d7c66e83cfc15a419a7322593becebfdf8ef569d553f92ba2623f9d49", "cmp_equal": true, "verdict": "MATCH", "zenodo_md5_checksum_field": "md5:7d0b3a6fe027039f003f2479b3279f24"} ] }
+      "zenodo_dois": [] }
   ],
   "zenodo_records": [
     {
@@ -2252,7 +2252,7 @@
       , {"record": 25234762, "doi": "10.5281/zenodo.25234762", "conceptdoi": "10.5281/zenodo.25203653", "key": "draft-jones-cmail-evidence-crosswalk-02.txt", "revision": "draft-jones-cmail-evidence-crosswalk-02", "ext": "txt", "url": "https://zenodo.org/api/records/25234762/files/draft-jones-cmail-evidence-crosswalk-02.txt/content", "status": 200, "bytes": 17126, "zenodo_sha256": "b641fee64ed5aac9fc01baa3146cc237de308ced9faa0ad0221687e9e615433e", "ietf_sha256": "b641fee64ed5aac9fc01baa3146cc237de308ced9faa0ad0221687e9e615433e", "cmp_equal": true, "verdict": "MATCH", "zenodo_md5_checksum_field": "md5:f6286049c655f898181abf09c940c00f"}, {"record": 25234762, "doi": "10.5281/zenodo.25234762", "conceptdoi": "10.5281/zenodo.25203653", "key": "draft-jones-cmail-evidence-crosswalk-02-archive.xml", "revision": "draft-jones-cmail-evidence-crosswalk-02", "ext": "xml", "url": "https://zenodo.org/api/records/25234762/files/draft-jones-cmail-evidence-crosswalk-02-archive.xml/content", "status": 200, "bytes": 15510, "zenodo_sha256": "70eb051d7c66e83cfc15a419a7322593becebfdf8ef569d553f92ba2623f9d49", "ietf_sha256": "70eb051d7c66e83cfc15a419a7322593becebfdf8ef569d553f92ba2623f9d49", "cmp_equal": true, "verdict": "MATCH", "zenodo_md5_checksum_field": "md5:7d0b3a6fe027039f003f2479b3279f24"} ] }
   ],
   "byte_verification": {
-    "instances": 64,
+    "instances": 66,
     "match": 66,
     "method": "SHA-256 of exact bytes + byte-for-byte cmp; no normalization",
     "rows": [
