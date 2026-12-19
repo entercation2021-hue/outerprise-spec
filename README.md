@@ -102,6 +102,6 @@ Complete index as verified 19 December 2026: **24 draft families, 41 exact revis
 | [draft-jones-scitt-pqc-migration](https://datatracker.ietf.org/doc/draft-jones-scitt-pqc-migration/) | [draft-jones-scitt-pqc-migration-01](https://datatracker.ietf.org/doc/draft-jones-scitt-pqc-migration/01/) | [10.5281/zenodo.24822939](https://doi.org/10.5281/zenodo.24822939) | `d9410c82419281ae98a9d0ea3ec56e5835e2bfd9a507fd02b20c8d124b898643` | `9eede18cd705d32027448d0ebcdb37c71523fb98e1af364f8152ee2b9b12c5ab` |
 | [draft-jones-taylor-cose-merkle-reproduction](https://datatracker.ietf.org/doc/draft-jones-taylor-cose-merkle-reproduction/) | [draft-jones-taylor-cose-merkle-reproduction-00](https://datatracker.ietf.org/doc/draft-jones-taylor-cose-merkle-reproduction/00/) | [10.5281/zenodo.25205572](https://zenodo.org/records/25205572) | `8d67be515a9597387f1c27d1d285a80961fcc5988c3c9d1cd9f9d5fc391dbaa5` | `6759b883791deb7edbbe3a935e0a6c1ae1b0940dfd1642593afef205039e1bc4` |
 
-All 40 listed revisions are published on Zenodo (49 Zenodo version DOIs across 30 concept DOIs, 127 deposited files); 0 listed revisions have no Zenodo deposit yet.
+All 41 listed revisions are published on Zenodo (50 Zenodo version DOIs across 31 concept DOIs, 131 deposited files); 0 listed revisions have no Zenodo deposit yet.
 
 For the worked fiscal sponsorship example, cite the OIGP version used for verification. [OIGP v1.3.4](https://doi.org/10.5281/zenodo.24197013) · [OIGP v1.3.1](https://doi.org/10.5281/zenodo.24177899)
