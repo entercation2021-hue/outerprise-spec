@@ -52,11 +52,18 @@ node scripts/verify_digests.mjs
 python3 scripts/verify_test_vectors.py
 ```
 
+## Identity, indexing, and what the evidence proves
+
+- **Denominator:** 24 draft families, 42 exact revisions in the IETF Datatracker, and 41 Zenodo-listed revisions. The table below lists the 41 Zenodo-listed revisions; it is not a 41-revision Datatracker denominator.
+- **OpenAlex:** The Vince Jones author profile [A5160989399](https://openalex.org/authors/A5160989399) is claimed and ORCID-linked, currently showing 29 works and 7 citations (29/7). Curation request `cur-QkX4rhfKk3JW` is pending the nightly update (30/11); until that update is applied, 30/11 is not the live OpenAlex count.
+- **Semantic Scholar:** A support request has been sent, and the work is not yet indexed there. Semantic Scholar indexing should not be described as live.
+- **Framing:** Identity proves that peer review occurred and connects the acknowledged record to its SHA-256. It does not prove truth, and it is not endorsement or adoption.
+
 ## Internet-Drafts and archival copies
 
 Author: Vince Jones — ORCID [0009-0008-6712-8136](https://orcid.org/0009-0008-6712-8136) · Datatracker person [168183](https://datatracker.ietf.org/person/168183/)
 
-Complete index as verified 19 December 2026: **24 draft families, 41 exact revisions**. Each row links the draft family and the frozen exact revision (`/NN/`), the Zenodo version DOI(s) whose record contains that revision's file (where a deposit exists), and the SHA-256 of the exact IETF archive TXT and XML bytes. Byte equality between Zenodo deposits and the IETF archive is checked by SHA-256 and byte-for-byte comparison, with no normalization (68/68 byte-verified deposited TXT/XML instances match at verification). Machine-readable index: [publication-index.json](./publication-index.json); reverse lookup from any SHA-256 to artifact, revision, DOI and repository: [sha256-reverse-lookup.json](./sha256-reverse-lookup.json). Internet-Drafts are works in progress; a DOI or hash establishes provenance and integrity, not endorsement, peer review, or acceptance.
+Complete index as verified 19 December 2026: **24 draft families, 42 exact Datatracker revisions, 41 Zenodo-listed revisions**. Each row links the draft family and the frozen exact revision (`/NN/`), the Zenodo version DOI(s) whose record contains that revision's file (where a deposit exists), and the SHA-256 of the exact IETF archive TXT and XML bytes. Byte equality between Zenodo deposits and the IETF archive is checked by SHA-256 and byte-for-byte comparison, with no normalization (68/68 byte-verified deposited TXT/XML instances match at verification). Machine-readable index: [publication-index.json](./publication-index.json); reverse lookup from any SHA-256 to artifact, revision, DOI and repository: [sha256-reverse-lookup.json](./sha256-reverse-lookup.json). Internet-Drafts are works in progress; a DOI or hash establishes provenance and integrity, not endorsement, peer review, or acceptance.
 
 | Draft family | Exact revision (frozen) | Zenodo version DOI(s) containing this revision | SHA-256 (archive TXT) | SHA-256 (archive XML) |
 | --- | --- | --- | --- | --- |
