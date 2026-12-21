@@ -4100,6 +4100,13 @@
     "doi": "10.5281/zenodo.25493058",
     "concept_doi": "10.5281/zenodo.25493057",
     "denominator": "25/43/42",
-    "orcid": "Works 39 last verified; add pending browser auto-import check; 40 not claimed"
+    "orcid": "Works 40 verified 21 Dec 2026; September 29 work added DOI 10.5281/zenodo.25493058; no duplicate"
+  },
+  "orcid": {
+    "id": "0009-0008-6712-8136",
+    "works": 40,
+    "verified": "2026-12-21",
+    "september29_doi": "10.5281/zenodo.25493058",
+    "duplicate": false
   }
 }
