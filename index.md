@@ -15,7 +15,7 @@ This index lists the current draft alignment surface and the supplied authoritat
 
 ## Identity, indexing, and what the evidence proves
 
-- **Denominator:** 25 draft families, 43 exact revisions in the IETF Datatracker, and 41 Zenodo-listed revisions. The README table lists all 43 Datatracker revisions; 41 are Zenodo-listed and 2 have no Zenodo deposit verified.
+- **Denominator:** 25 draft families, 43 exact revisions in the IETF Datatracker, and 42 Zenodo-listed revisions. The README table lists all 43 Datatracker revisions; 42 are Zenodo-listed and 1 has no Zenodo deposit verified.
 - **OpenAlex:** The Vince Jones author profile [A5160989399](https://openalex.org/authors/A5160989399) is claimed and ORCID-linked, currently showing 30 works and 11 citations (30/11), verified 21 December 2026.
 - **Semantic Scholar:** A support request has been sent to list Vince E. Jones for differentiation, and the work is not yet indexed there. Semantic Scholar indexing should not be described as live.
 - **Framing:** Identity proves that peer review occurred and connects the acknowledged record to its SHA-256. It does not prove truth, and it is not endorsement or adoption.
@@ -41,3 +41,15 @@ This index lists the current draft alignment surface and the supplied authoritat
 - Konrad's separate September 29 scope is unchanged and exact: D rebuilt byte-for-byte from the packet, ML-DSA-87 signature verified over D with the packet public key (pyca, one implementation in that reproduction), 64,752 mutations rejected; supplied verifiers read, not run; artifact and fingerprints not recomputed by him. The transport hash above does not extend that scope.
 - Tokachi Kamimura acknowledgement remains exactly and only: "Thanks to Tokachi Kamimura for comments on the reporting terminology."
 - No reply email was sent for this update.
+
+
+## 21 Dec 2026 — Zenodo September 29 deposit verified (current; supersedes 25/43/41 and Zenodo NOT_RUN/BLOCKED lines above)
+
+- **Zenodo MATCH:** draft-jones-september29-frozen-artifact-seal-00 deposited and verified signed-out. Version DOI **10.5281/zenodo.25493058**; concept DOI **10.5281/zenodo.25493057**; record https://zenodo.org/records/25493058 .
+- **Denominator now 25 families / 43 Datatracker revisions / 42 Zenodo-listed revisions (25/43/42).** 42 = crosswalk-table Zenodo-listed revisions, not a Zenodo API total. Revisions without a verified Zenodo record: **1** (draft-jones-detached-ml-dsa-87-migration-receipts-00, Datatracker-only).
+- Datatracker September 29 -00 live, expires 23 June 2027. OpenAlex A5160989399 30 works / 11 citations. Semantic Scholar BLOCKED, Vince E. Jones support pending, wrong author 40625614 never claim.
+- **ORCID pending browser:** Works 39 last verified; check Zenodo auto-import/duplicate first, add September 29 work only if absent, expected 40 only after signed-in verification. Do not claim 40 yet.
+- Konrad Gruszka transport integrity Accept / contents Not assessed (09:26:18 EST) unchanged; contents acceptance WITHHELD all six. Tokachi acknowledgement exactly: "Thanks to Tokachi Kamimura for comments on the reporting terminology."
+- **Crunchbase staged only in this pass:** staged About updated to 25/43/42 + Zenodo DOI 10.5281/zenodo.25493058 (spell digits in words if form rejects); live edit is parent browser step, no duplicate.
+- **App synopsis only — DO NOT TOUCH APP:** app is sacred; full detailed synopsis first and Vince authorization required for Konrad line + denominator/DOI together, after everything else. Proposed exact text change only: denominator 25/43/42, September 29 Zenodo DOI 10.5281/zenodo.25493058 (concept 10.5281/zenodo.25493057), Konrad transport Accept / contents Not assessed line. No design, flow, Pair Key, agreement, color, route, or component change. Least credits, draft first, publish only on Vince tap, verify live, finite exact / deterministic / mathematically sound. No app edit, credit spend, or publish in this pass.
+- Registry entry **E064** records this Zenodo deposit event. Identity linkage proves peer review occurred; not truth, endorsement, or adoption.

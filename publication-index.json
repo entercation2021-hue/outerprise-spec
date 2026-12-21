@@ -10,17 +10,17 @@
   "counts": {
     "draft_families": 25,
     "exact_revisions": 43,
-    "zenodo_concepts": 31,
-    "zenodo_version_dois": 50,
+    "zenodo_concepts": 32,
+    "zenodo_version_dois": 51,
     "zenodo_files": 131,
-    "revisions_without_zenodo": 2,
+    "revisions_without_zenodo": 1,
     "orcid_work_groups": 39,
     "datatracker_revisions": 43,
-    "zenodo_listed_revisions": 41
+    "zenodo_listed_revisions": 42,
+    "zenodo_files_status": "pending enumeration of September 29 record; prior count 131 before this deposit, not incremented without file list"
   },
   "revisions_without_zenodo": [
-    "draft-jones-detached-ml-dsa-87-migration-receipts-00",
-    "draft-jones-september29-frozen-artifact-seal-00"
+    "draft-jones-detached-ml-dsa-87-migration-receipts-00"
   ],
   "revisions": [
     {
@@ -761,12 +761,16 @@
       "family_url": "https://datatracker.ietf.org/doc/draft-jones-september29-frozen-artifact-seal/",
       "frozen_url": "https://datatracker.ietf.org/doc/draft-jones-september29-frozen-artifact-seal/00/",
       "expires": "2027-06-23",
-      "zenodo_dois": [],
-      "zenodo_status": "not verified 2026-12-21",
+      "zenodo_dois": [
+        "10.5281/zenodo.25493058"
+      ],
+      "zenodo_status": "verified signed-out 2026-12-21",
       "archive_txt_sha256": null,
       "archive_xml_sha256": null,
       "archive_hash_status": "PENDING verification from IETF archive",
-      "local_txt_sha256": "a477162b8429bfa811ad4a020a952e648ff7bc5f55cfb1979e5c6eee14d001b3"
+      "local_txt_sha256": "a477162b8429bfa811ad4a020a952e648ff7bc5f55cfb1979e5c6eee14d001b3",
+      "zenodo_concept_doi": "10.5281/zenodo.25493057",
+      "zenodo_record_url": "https://zenodo.org/records/25493058"
     }
   ],
   "zenodo_records": [
@@ -2969,6 +2973,17 @@
           "scheme": "url"
         }
       ]
+    },
+    {
+      "id": 25493058,
+      "doi": "10.5281/zenodo.25493058",
+      "conceptdoi": "10.5281/zenodo.25493057",
+      "conceptrecid": "25493057",
+      "title": "Detached ML-DSA-87 Seal of a Frozen Real Artifact: September 29 Deal-Room Package, 29 Verification Runs",
+      "version": "00",
+      "record_url": "https://zenodo.org/records/25493058",
+      "verified": "signed-out 2026-12-21",
+      "files_status": "pending enumeration in this propagation pass; do not infer file list"
     }
   ],
   "byte_verification": {
@@ -4080,5 +4095,11 @@
     "contents_acceptance": "WITHHELD all six peers",
     "transport_accept_count": "1 of 6 (Konrad Gruszka only)",
     "other_five": "WITHHELD"
+  },
+  "zenodo_september29": {
+    "doi": "10.5281/zenodo.25493058",
+    "concept_doi": "10.5281/zenodo.25493057",
+    "denominator": "25/43/42",
+    "orcid": "Works 39 last verified; add pending browser auto-import check; 40 not claimed"
   }
 }

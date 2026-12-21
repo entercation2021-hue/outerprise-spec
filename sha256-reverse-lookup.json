@@ -972,12 +972,17 @@
   },
   "a477162b8429bfa811ad4a020a952e648ff7bc5f55cfb1979e5c6eee14d001b3": {
     "artifact": "draft-jones-september29-frozen-artifact-seal-00.txt (local proofread-final, NOT asserted as IETF archive bytes)",
-    "doi": [],
+    "doi": [
+      "10.5281/zenodo.25493058"
+    ],
     "family": "draft-jones-september29-frozen-artifact-seal",
     "repository": "local staged copy; archive hash PENDING",
     "revision": "draft-jones-september29-frozen-artifact-seal-00",
     "url": "https://datatracker.ietf.org/doc/draft-jones-september29-frozen-artifact-seal/00/",
-    "zenodo_instances": []
+    "zenodo_concept_doi": "10.5281/zenodo.25493057",
+    "zenodo_instances": [],
+    "zenodo_record_url": "https://zenodo.org/records/25493058",
+    "zenodo_status": "deposit verified signed-out 2026-12-21; local txt hash not asserted as Zenodo file byte verification"
   },
   "a8036cb5b4835344d3ac50bcaa224962977cef735475aeb25735d24beb5d54e1": {
     "artifact": "draft-jones-mims-reproducible-draft-review-00.txt",
