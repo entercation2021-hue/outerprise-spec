@@ -54,7 +54,8 @@ python3 scripts/verify_test_vectors.py
 
 ## Identity, indexing, and what the evidence proves
 
-- **Denominator:** 25 draft families, 43 exact revisions in the IETF Datatracker, and 41 Zenodo-listed revisions. The table below lists all 43 Datatracker revisions; 41 are Zenodo-listed and 2 have no Zenodo deposit verified.
+- **Denominator:** 25 draft families, 43 exact revisions in the IETF Datatracker, and 42 Zenodo-listed revisions (25/43/42). The table below lists all 43 Datatracker revisions; 42 are Zenodo-listed and 1 has no Zenodo deposit verified. September 29 seal Zenodo version DOI [10.5281/zenodo.25493058](https://doi.org/10.5281/zenodo.25493058) (concept DOI 10.5281/zenodo.25493057), verified signed-out 21 December 2026.
+- **ORCID:** Vince Jones [0009-0008-6712-8136](https://orcid.org/0009-0008-6712-8136), Works **40** verified 21 December 2026; September 29 work added with DOI 10.5281/zenodo.25493058, no duplicate.
 - **OpenAlex:** The Vince Jones author profile [A5160989399](https://openalex.org/authors/A5160989399) is claimed and ORCID-linked, currently showing 30 works and 11 citations (30/11), verified 21 December 2026.
 - **Semantic Scholar:** A support request has been sent to list Vince E. Jones for differentiation, and the work is not yet indexed there. Semantic Scholar indexing should not be described as live.
 - **Framing:** Identity proves that peer review occurred and connects the acknowledged record to its SHA-256. It does not prove truth, and it is not endorsement or adoption.
