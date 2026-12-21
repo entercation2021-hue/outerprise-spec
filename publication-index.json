@@ -4065,5 +4065,20 @@
         "zenodo_md5_checksum_field": "md5:45b756b04f1be7e601991d5e4cee3bff"
       }
     ]
+  },
+  "peer_cmail": {
+    "konrad_gruszka": {
+      "date_est": "2026-12-21T09:26:18-05:00",
+      "transport_integrity": "Accept",
+      "contents": "Not assessed",
+      "package_bytes": 119808,
+      "package_sha256": "bdf45d481eb0121ff8499d5e46329d6e53eb89d65c3372a30c53098cc45b177d",
+      "cmail_digest_time": "2026-12-21T09:12Z",
+      "hashed_not_opened": true,
+      "first_external_transport_accept": true
+    },
+    "contents_acceptance": "WITHHELD all six peers",
+    "transport_accept_count": "1 of 6 (Konrad Gruszka only)",
+    "other_five": "WITHHELD"
   }
 }

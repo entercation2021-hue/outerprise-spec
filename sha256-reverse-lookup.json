@@ -1156,6 +1156,15 @@
       }
     ]
   },
+  "bdf45d481eb0121ff8499d5e46329d6e53eb89d65c3372a30c53098cc45b177d": {
+    "artifact": "September 29 complete peer verification package (C-Mail link package)",
+    "bytes": 119808,
+    "family": "draft-jones-september29-frozen-artifact-seal",
+    "repository": "Google Drive link delivered by C-Mail",
+    "revision": "draft-jones-september29-frozen-artifact-seal-00",
+    "transport_verdict": "Konrad Gruszka Accept 2026-12-21T09:26:18-05:00, hashed not opened; contents Not assessed",
+    "url": "https://drive.google.com/file/d/1lZxc9h73wcKSc5jNZNjIQa0-IJnew_lC/view?usp=drivesdk"
+  },
   "be149e46cc0c7625d9a33aa43d7ab425a67403aa5961ec2c7e0ddea880835af2": {
     "artifact": "draft-jones-outerprise-visual-manual-00.xml",
     "bytes": 61520,
