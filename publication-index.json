@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19",
+  "generated": "2026-12-21",
   "author": {
     "name": "Vince Jones",
     "orcid": "0009-0008-6712-8136",
@@ -8,23 +8,19 @@
     "github": "https://github.com/entercation2021-hue/outerprise-spec"
   },
   "counts": {
-    "draft_families": 24,
-    "exact_revisions": 41,
-    "zenodo_concepts": 31, "zenodo_version_dois": 50, "zenodo_files": 131, "revisions_without_zenodo": 0,
-    "orcid_work_groups": 39
+    "draft_families": 25,
+    "exact_revisions": 43,
+    "zenodo_concepts": 31,
+    "zenodo_version_dois": 50,
+    "zenodo_files": 131,
+    "revisions_without_zenodo": 2,
+    "orcid_work_groups": 39,
+    "datatracker_revisions": 43,
+    "zenodo_listed_revisions": 41
   },
   "revisions_without_zenodo": [
-    
-
-    
-    
-    
-    
-    
-    
-    
-    
-    
+    "draft-jones-detached-ml-dsa-87-migration-receipts-00",
+    "draft-jones-september29-frozen-artifact-seal-00"
   ],
   "revisions": [
     {
@@ -40,11 +36,64 @@
       "txt_sha256": "8f403785ba76b2f512403941162cf690f9c7ce871f058eadbc46654320e86bce",
       "xml_bytes": 5346,
       "xml_sha256": "dcffe6ba36434823ac6ef14d3f656be1d9b6205fa84657323477602f9a422655",
-      "zenodo_dois": ["10.5281/zenodo.25203530"]
+      "zenodo_dois": [
+        "10.5281/zenodo.25203530"
+      ]
     },
-    { "family": "draft-jones-cmail-evidence-crosswalk", "revision": "draft-jones-cmail-evidence-crosswalk-00", "rev": "00", "title": "C-mail: A Bidirectional Evidence Crosswalk for ML-DSA-87 over COSE and Email", "family_url": "https://datatracker.ietf.org/doc/draft-jones-cmail-evidence-crosswalk/", "frozen_url": "https://datatracker.ietf.org/doc/draft-jones-cmail-evidence-crosswalk/00/", "archive_txt_url": "https://www.ietf.org/archive/id/draft-jones-cmail-evidence-crosswalk-00.txt", "archive_xml_url": "https://www.ietf.org/archive/id/draft-jones-cmail-evidence-crosswalk-00.xml", "txt_bytes": 22959, "txt_sha256": "f0215f371f436183fbcd349cfdb8e750d8e317d631f1a1f4fe4a034179ac1d2b", "xml_bytes": 26882, "xml_sha256": "36fb5335711cb8db48c3268711a97e61841a5ddeaaa62e0516988d9d25882bae", "zenodo_dois": ["10.5281/zenodo.25203654"], "zenodo_concept_doi": "10.5281/zenodo.25203653" },
-    { "family": "draft-jones-cmail-evidence-crosswalk", "revision": "draft-jones-cmail-evidence-crosswalk-01", "rev": "01", "title": "C-mail: A Revision-Anchored Evidence Crosswalk for ML-DSA-87 over COSE and Email", "family_url": "https://datatracker.ietf.org/doc/draft-jones-cmail-evidence-crosswalk/", "frozen_url": "https://datatracker.ietf.org/doc/draft-jones-cmail-evidence-crosswalk/01/", "archive_txt_url": "https://www.ietf.org/archive/id/draft-jones-cmail-evidence-crosswalk-01.txt", "archive_xml_url": "https://www.ietf.org/archive/id/draft-jones-cmail-evidence-crosswalk-01.xml", "txt_bytes": 30611, "txt_sha256": "9be60b85b960050e05af7cc11411175fcdbea26aa85a88b8c792a809bf6c1166", "xml_bytes": 34247, "xml_sha256": "e89619123c859d000f607b0e082f1d201072f9c114d62c14c16e10752723f462", "zenodo_dois": ["10.5281/zenodo.25206140"], "zenodo_concept_doi": "10.5281/zenodo.25203653" },
-    { "family": "draft-jones-cmail-evidence-crosswalk", "revision": "draft-jones-cmail-evidence-crosswalk-02",       "rev": "02",       "title": "C-mail: Integrity-Preserving Transport and Intake of Signed Evidence Envelopes over Email",       "family_url": "https://datatracker.ietf.org/doc/draft-jones-cmail-evidence-crosswalk/",       "frozen_url": "https://datatracker.ietf.org/doc/draft-jones-cmail-evidence-crosswalk/02/",       "archive_txt_url": "https://www.ietf.org/archive/id/draft-jones-cmail-evidence-crosswalk-02.txt",       "archive_xml_url": "https://www.ietf.org/archive/id/draft-jones-cmail-evidence-crosswalk-02.xml",       "txt_bytes": 17126,       "txt_sha256": "b641fee64ed5aac9fc01baa3146cc237de308ced9faa0ad0221687e9e615433e",       "xml_bytes": 15510,       "xml_sha256": "70eb051d7c66e83cfc15a419a7322593becebfdf8ef569d553f92ba2623f9d49",       "zenodo_dois": ["10.5281/zenodo.25234762"],       "zenodo_concept_doi": "10.5281/zenodo.25203653"     },
+    {
+      "family": "draft-jones-cmail-evidence-crosswalk",
+      "revision": "draft-jones-cmail-evidence-crosswalk-00",
+      "rev": "00",
+      "title": "C-mail: A Bidirectional Evidence Crosswalk for ML-DSA-87 over COSE and Email",
+      "family_url": "https://datatracker.ietf.org/doc/draft-jones-cmail-evidence-crosswalk/",
+      "frozen_url": "https://datatracker.ietf.org/doc/draft-jones-cmail-evidence-crosswalk/00/",
+      "archive_txt_url": "https://www.ietf.org/archive/id/draft-jones-cmail-evidence-crosswalk-00.txt",
+      "archive_xml_url": "https://www.ietf.org/archive/id/draft-jones-cmail-evidence-crosswalk-00.xml",
+      "txt_bytes": 22959,
+      "txt_sha256": "f0215f371f436183fbcd349cfdb8e750d8e317d631f1a1f4fe4a034179ac1d2b",
+      "xml_bytes": 26882,
+      "xml_sha256": "36fb5335711cb8db48c3268711a97e61841a5ddeaaa62e0516988d9d25882bae",
+      "zenodo_dois": [
+        "10.5281/zenodo.25203654"
+      ],
+      "zenodo_concept_doi": "10.5281/zenodo.25203653"
+    },
+    {
+      "family": "draft-jones-cmail-evidence-crosswalk",
+      "revision": "draft-jones-cmail-evidence-crosswalk-01",
+      "rev": "01",
+      "title": "C-mail: A Revision-Anchored Evidence Crosswalk for ML-DSA-87 over COSE and Email",
+      "family_url": "https://datatracker.ietf.org/doc/draft-jones-cmail-evidence-crosswalk/",
+      "frozen_url": "https://datatracker.ietf.org/doc/draft-jones-cmail-evidence-crosswalk/01/",
+      "archive_txt_url": "https://www.ietf.org/archive/id/draft-jones-cmail-evidence-crosswalk-01.txt",
+      "archive_xml_url": "https://www.ietf.org/archive/id/draft-jones-cmail-evidence-crosswalk-01.xml",
+      "txt_bytes": 30611,
+      "txt_sha256": "9be60b85b960050e05af7cc11411175fcdbea26aa85a88b8c792a809bf6c1166",
+      "xml_bytes": 34247,
+      "xml_sha256": "e89619123c859d000f607b0e082f1d201072f9c114d62c14c16e10752723f462",
+      "zenodo_dois": [
+        "10.5281/zenodo.25206140"
+      ],
+      "zenodo_concept_doi": "10.5281/zenodo.25203653"
+    },
+    {
+      "family": "draft-jones-cmail-evidence-crosswalk",
+      "revision": "draft-jones-cmail-evidence-crosswalk-02",
+      "rev": "02",
+      "title": "C-mail: Integrity-Preserving Transport and Intake of Signed Evidence Envelopes over Email",
+      "family_url": "https://datatracker.ietf.org/doc/draft-jones-cmail-evidence-crosswalk/",
+      "frozen_url": "https://datatracker.ietf.org/doc/draft-jones-cmail-evidence-crosswalk/02/",
+      "archive_txt_url": "https://www.ietf.org/archive/id/draft-jones-cmail-evidence-crosswalk-02.txt",
+      "archive_xml_url": "https://www.ietf.org/archive/id/draft-jones-cmail-evidence-crosswalk-02.xml",
+      "txt_bytes": 17126,
+      "txt_sha256": "b641fee64ed5aac9fc01baa3146cc237de308ced9faa0ad0221687e9e615433e",
+      "xml_bytes": 15510,
+      "xml_sha256": "70eb051d7c66e83cfc15a419a7322593becebfdf8ef569d553f92ba2623f9d49",
+      "zenodo_dois": [
+        "10.5281/zenodo.25234762"
+      ],
+      "zenodo_concept_doi": "10.5281/zenodo.25203653"
+    },
     {
       "family": "draft-jones-crypto-rap",
       "revision": "draft-jones-crypto-rap-00",
@@ -75,7 +124,9 @@
       "txt_sha256": "3175dbdc7ab414c56c539a2428f0fbe9810ba241e34a071d65a6b36d4a19ecf8",
       "xml_bytes": 9899,
       "xml_sha256": "846c6178b2c29a2ae916d0dee973bb7e6805cae5fdb80a7f433d44f3b7a27263",
-      "zenodo_dois": ["10.5281/zenodo.25062171"]
+      "zenodo_dois": [
+        "10.5281/zenodo.25062171"
+      ]
     },
     {
       "family": "draft-jones-crypto-rap",
@@ -90,7 +141,9 @@
       "txt_sha256": "8095c54d4701832eee004499aba16ad87a5be662fc3bcff18388cbc286c145ad",
       "xml_bytes": 10558,
       "xml_sha256": "1c8a72a6d28f112af3e4280d740fc271d5df160bf23a4d295fc962d0c5423db3",
-      "zenodo_dois": ["10.5281/zenodo.25203733"]
+      "zenodo_dois": [
+        "10.5281/zenodo.25203733"
+      ]
     },
     {
       "family": "draft-jones-cryptric",
@@ -105,7 +158,9 @@
       "txt_sha256": "18896e5bf0dbb73f9e8a07d664d7d3540d9885847689e227ed4363ed9798e456",
       "xml_bytes": 9940,
       "xml_sha256": "34d2a7d2d0e609b40bd92d317ed40b7c2dbc854d9c3ccf48e16bdbd83fe03565",
-      "zenodo_dois": ["10.5281/zenodo.25203807"]
+      "zenodo_dois": [
+        "10.5281/zenodo.25203807"
+      ]
     },
     {
       "family": "draft-jones-cryptric",
@@ -120,7 +175,9 @@
       "txt_sha256": "f3dc9a6157d633d133fb7858b1b9a852400a563ca57422c279d8c2e84d3df9e5",
       "xml_bytes": 13171,
       "xml_sha256": "6cf25d9fb4b94155d9bb5325885e69c5602ac3a071ee7656c68c4d97d813b399",
-      "zenodo_dois": ["10.5281/zenodo.25203823"]
+      "zenodo_dois": [
+        "10.5281/zenodo.25203823"
+      ]
     },
     {
       "family": "draft-jones-cryptric-ccuv",
@@ -135,7 +192,9 @@
       "txt_sha256": "5233cbd7cf27aea2b17435f5071ea5c9f5223f9c0f8b1e9d8701036f4e0d9ae4",
       "xml_bytes": 11494,
       "xml_sha256": "77035e59390e312fe8ee5681247ce173033c5098b0ef4e051acf5a53ccdb790e",
-      "zenodo_dois": ["10.5281/zenodo.25203916"]
+      "zenodo_dois": [
+        "10.5281/zenodo.25203916"
+      ]
     },
     {
       "family": "draft-jones-detached-evidence-comparison",
@@ -248,7 +307,56 @@
         "10.5281/zenodo.24840638"
       ]
     },
-    {"family": "draft-jones-detached-handoff-receipts", "revision": "draft-jones-detached-handoff-receipts-00", "rev": "00", "title": "Detached Signed Handoff Receipts for Supply-Chain Custody Edges", "family_url": "https://datatracker.ietf.org/doc/draft-jones-detached-handoff-receipts/", "frozen_url": "https://datatracker.ietf.org/doc/draft-jones-detached-handoff-receipts/00/", "archive_txt_url": "https://www.ietf.org/archive/id/draft-jones-detached-handoff-receipts-00.txt", "archive_xml_url": "https://www.ietf.org/archive/id/draft-jones-detached-handoff-receipts-00.xml", "txt_bytes": 15286, "txt_sha256": "af3ff694a49e1ada40945ea22acd1746d69fe911c048b61f0774dbe433116f89", "xml_bytes": 13605, "xml_sha256": "996a1d6f8d7b35e58a29a3cb54db647fb99f46340160de6f6a829926b1c6d016", "zenodo_dois": ["10.5281/zenodo.25326520"], "zenodo_concept_doi": "10.5281/zenodo.25326519" }, { "family": "draft-jones-detached-ml-dsa-87-migration-receipts", "revision": "draft-jones-detached-ml-dsa-87-migration-receipts-01", "rev": "01", "title": "Detached ML-DSA-87 Sealing Receipts for Frozen Artifacts", "family_url": "https://datatracker.ietf.org/doc/draft-jones-detached-ml-dsa-87-migration-receipts/", "frozen_url": "https://datatracker.ietf.org/doc/draft-jones-detached-ml-dsa-87-migration-receipts/01/", "archive_txt_url": "https://www.ietf.org/archive/id/draft-jones-detached-ml-dsa-87-migration-receipts-01.txt", "archive_xml_url": "https://www.ietf.org/archive/id/draft-jones-detached-ml-dsa-87-migration-receipts-01.xml", "txt_bytes": 30119, "txt_sha256": "6bce9d4347cc35ffb4454e3c9cdb67af093b0d5c142311545ad7c60432e3811e", "xml_bytes": 27730, "xml_sha256": "9b4c222074575637b8cad77777820888d0e55fd466a8d5c25a808c9726993f5b", "zenodo_dois": ["10.5281/zenodo.25421520"] }, { "family": "draft-jones-fiscal-sponsorship-evidence",
+    {
+      "family": "draft-jones-detached-handoff-receipts",
+      "revision": "draft-jones-detached-handoff-receipts-00",
+      "rev": "00",
+      "title": "Detached Signed Handoff Receipts for Supply-Chain Custody Edges",
+      "family_url": "https://datatracker.ietf.org/doc/draft-jones-detached-handoff-receipts/",
+      "frozen_url": "https://datatracker.ietf.org/doc/draft-jones-detached-handoff-receipts/00/",
+      "archive_txt_url": "https://www.ietf.org/archive/id/draft-jones-detached-handoff-receipts-00.txt",
+      "archive_xml_url": "https://www.ietf.org/archive/id/draft-jones-detached-handoff-receipts-00.xml",
+      "txt_bytes": 15286,
+      "txt_sha256": "af3ff694a49e1ada40945ea22acd1746d69fe911c048b61f0774dbe433116f89",
+      "xml_bytes": 13605,
+      "xml_sha256": "996a1d6f8d7b35e58a29a3cb54db647fb99f46340160de6f6a829926b1c6d016",
+      "zenodo_dois": [
+        "10.5281/zenodo.25326520"
+      ],
+      "zenodo_concept_doi": "10.5281/zenodo.25326519"
+    },
+    {
+      "family": "draft-jones-detached-ml-dsa-87-migration-receipts",
+      "revision": "draft-jones-detached-ml-dsa-87-migration-receipts-00",
+      "rev": "00",
+      "title": "Detached ML-DSA-87 Sealing Receipts for Frozen Artifacts",
+      "family_url": "https://datatracker.ietf.org/doc/draft-jones-detached-ml-dsa-87-migration-receipts/",
+      "frozen_url": "https://datatracker.ietf.org/doc/draft-jones-detached-ml-dsa-87-migration-receipts/00/",
+      "zenodo_dois": [],
+      "zenodo_status": "none - Datatracker-only, verified 2026-12-21",
+      "archive_txt_sha256": null,
+      "archive_xml_sha256": null,
+      "archive_hash_status": "PENDING verification from IETF archive"
+    },
+    {
+      "family": "draft-jones-detached-ml-dsa-87-migration-receipts",
+      "revision": "draft-jones-detached-ml-dsa-87-migration-receipts-01",
+      "rev": "01",
+      "title": "Detached ML-DSA-87 Sealing Receipts for Frozen Artifacts",
+      "family_url": "https://datatracker.ietf.org/doc/draft-jones-detached-ml-dsa-87-migration-receipts/",
+      "frozen_url": "https://datatracker.ietf.org/doc/draft-jones-detached-ml-dsa-87-migration-receipts/01/",
+      "archive_txt_url": "https://www.ietf.org/archive/id/draft-jones-detached-ml-dsa-87-migration-receipts-01.txt",
+      "archive_xml_url": "https://www.ietf.org/archive/id/draft-jones-detached-ml-dsa-87-migration-receipts-01.xml",
+      "txt_bytes": 30119,
+      "txt_sha256": "6bce9d4347cc35ffb4454e3c9cdb67af093b0d5c142311545ad7c60432e3811e",
+      "xml_bytes": 27730,
+      "xml_sha256": "9b4c222074575637b8cad77777820888d0e55fd466a8d5c25a808c9726993f5b",
+      "zenodo_dois": [
+        "10.5281/zenodo.25421520"
+      ]
+    },
+    {
+      "family": "draft-jones-fiscal-sponsorship-evidence",
       "revision": "draft-jones-fiscal-sponsorship-evidence-00",
       "rev": "00",
       "title": "Real-World Fiscal Sponsorship Evidence: An Offline Verification Implementation",
@@ -265,7 +373,8 @@
         "10.5281/zenodo.24840916"
       ]
     },
-    { "family": "draft-jones-fiscal-sponsorship-evidence",
+    {
+      "family": "draft-jones-fiscal-sponsorship-evidence",
       "revision": "draft-jones-fiscal-sponsorship-evidence-01",
       "rev": "01",
       "title": "Real-World Fiscal Sponsorship Evidence: An Offline Verification Implementation",
@@ -295,7 +404,9 @@
       "txt_sha256": "d3ce4402841e7bb32899329e1634015c975702079beca4dad745a013a4335b5f",
       "xml_bytes": 29884,
       "xml_sha256": "1ed0331c1bfb50c4503c0e6066a5261242f8ac19dd1aa936f2219242c90341e2",
-      "zenodo_dois": ["10.5281/zenodo.25204847"]
+      "zenodo_dois": [
+        "10.5281/zenodo.25204847"
+      ]
     },
     {
       "family": "draft-jones-live-publication-crosswalk",
@@ -481,7 +592,9 @@
       "txt_sha256": "e108ea9e3510f99c1d9eec003113f5a5aaa48fdda05f3f964cb86c3edab16752",
       "xml_bytes": 15268,
       "xml_sha256": "91b28d79d7e7f00c67fa3f558966ac76816fd0ac0382b7e4c7177d9d4b7f41e0",
-      "zenodo_dois": ["10.5281/zenodo.25205021"]
+      "zenodo_dois": [
+        "10.5281/zenodo.25205021"
+      ]
     },
     {
       "family": "draft-jones-outerprise-public-pair-key-pqc",
@@ -496,7 +609,9 @@
       "txt_sha256": "930b1f859994fb7e0cdd3ee0e5824495f708ee0f6c6a04088cc1a1e8f25c649c",
       "xml_bytes": 18110,
       "xml_sha256": "1df6fb173e15a00c86f4e63b5c5253fa16a06da3feedb36f052a975aab3b6f45",
-      "zenodo_dois": ["10.5281/zenodo.25205064"]
+      "zenodo_dois": [
+        "10.5281/zenodo.25205064"
+      ]
     },
     {
       "family": "draft-jones-outerprise-visual-manual",
@@ -634,7 +749,25 @@
       "txt_sha256": "8d67be515a9597387f1c27d1d285a80961fcc5988c3c9d1cd9f9d5fc391dbaa5",
       "xml_bytes": 5326,
       "xml_sha256": "6759b883791deb7edbbe3a935e0a6c1ae1b0940dfd1642593afef205039e1bc4",
-      "zenodo_dois": ["10.5281/zenodo.25205572"] }
+      "zenodo_dois": [
+        "10.5281/zenodo.25205572"
+      ]
+    },
+    {
+      "family": "draft-jones-september29-frozen-artifact-seal",
+      "revision": "draft-jones-september29-frozen-artifact-seal-00",
+      "rev": "00",
+      "title": "Detached ML-DSA-87 Seal of a Frozen Real Artifact: September 29 Deal-Room Package, 29 Verification Runs",
+      "family_url": "https://datatracker.ietf.org/doc/draft-jones-september29-frozen-artifact-seal/",
+      "frozen_url": "https://datatracker.ietf.org/doc/draft-jones-september29-frozen-artifact-seal/00/",
+      "expires": "2027-06-23",
+      "zenodo_dois": [],
+      "zenodo_status": "not verified 2026-12-21",
+      "archive_txt_sha256": null,
+      "archive_xml_sha256": null,
+      "archive_hash_status": "PENDING verification from IETF archive",
+      "local_txt_sha256": "a477162b8429bfa811ad4a020a952e648ff7bc5f55cfb1979e5c6eee14d001b3"
+    }
   ],
   "zenodo_records": [
     {
@@ -2249,7 +2382,596 @@
           "relation": "isIdenticalTo",
           "scheme": "url"
         }
-      ] }, {"id": 25234762, "doi": "10.5281/zenodo.25234762", "conceptdoi": "10.5281/zenodo.25203653", "conceptrecid": "25203653", "title": "C-mail: Integrity-Preserving Transport and Intake of Signed Evidence Envelopes over Email", "publication_date": "2026-12-15", "version": "draft-jones-cmail-evidence-crosswalk-02", "resource_type": {"title": "Preprint", "type": "publication", "subtype": "preprint"}, "creators": [{"name": "Jones, Vince", "affiliation": null, "orcid": "0009-0008-6712-8136"}], "files": [{"key": "draft-jones-cmail-evidence-crosswalk-02.txt", "size": 17126, "checksum": "md5:f6286049c655f898181abf09c940c00f"}, {"key": "draft-jones-cmail-evidence-crosswalk-02-archive.xml", "size": 15510, "checksum": "md5:7d0b3a6fe027039f003f2479b3279f24"}], "related_identifiers": [{"identifier": "https://datatracker.ietf.org/doc/draft-jones-cmail-evidence-crosswalk/02/", "relation": "isIdenticalTo", "scheme": "url"}]}, {"id": 25203530, "doi": "10.5281/zenodo.25203530", "conceptdoi": "10.5281/zenodo.25203529", "conceptrecid": "25203529", "title": "Offline Reproduction of a C509 Certificate Prefix", "publication_date": "2026-12-02", "version": "00", "resource_type": {"title": "Preprint", "type": "publication", "subtype": "preprint"}, "creators": [{"name": "Jones, Vince", "affiliation": null, "orcid": "0009-0008-6712-8136"}], "files": [{"key": "draft-jones-c509-prefix-reproduction-00.txt", "size": 7175}, {"key": "draft-jones-c509-prefix-reproduction-00.xml", "size": 5346}], "related_identifiers": [{"identifier": "https://datatracker.ietf.org/doc/draft-jones-c509-prefix-reproduction/00/", "relation": "isIdenticalTo", "scheme": "url"}]}, {"id": 25203654, "doi": "10.5281/zenodo.25203654", "conceptdoi": "10.5281/zenodo.25203653", "conceptrecid": "25203653", "title": "C-mail: A Bidirectional Evidence Crosswalk for ML-DSA-87 over COSE and Email", "publication_date": "2026-12-14", "version": "00", "resource_type": {"title": "Preprint", "type": "publication", "subtype": "preprint"}, "creators": [{"name": "Jones, Vince", "affiliation": null, "orcid": "0009-0008-6712-8136"}], "files": [{"key": "draft-jones-cmail-evidence-crosswalk-00.txt", "size": 22959}, {"key": "draft-jones-cmail-evidence-crosswalk-00-archive.xml", "size": 26882}], "related_identifiers": [{"identifier": "https://datatracker.ietf.org/doc/draft-jones-cmail-evidence-crosswalk/00/", "relation": "isIdenticalTo", "scheme": "url"}]}, {"id": 25206140, "doi": "10.5281/zenodo.25206140", "conceptdoi": "10.5281/zenodo.25203653", "conceptrecid": "25203653", "title": "C-mail: A Revision-Anchored Evidence Crosswalk for ML-DSA-87 over COSE and Email", "publication_date": "2026-12-14", "version": "01", "resource_type": {"title": "Preprint", "type": "publication", "subtype": "preprint"}, "creators": [{"name": "Jones, Vince", "affiliation": null, "orcid": "0009-0008-6712-8136"}], "files": [{"key": "draft-jones-cmail-evidence-crosswalk-01.txt", "size": 30611}, {"key": "draft-jones-cmail-evidence-crosswalk-01-archive.xml", "size": 34247}], "related_identifiers": [{"identifier": "https://datatracker.ietf.org/doc/draft-jones-cmail-evidence-crosswalk/01/", "relation": "isIdenticalTo", "scheme": "url"}]}, {"id": 25062171, "doi": "10.5281/zenodo.25062171", "conceptdoi": "10.5281/zenodo.24883076", "conceptrecid": "24883076", "title": "Crypto Rap: Detached Document Sealing with ML-DSA-87", "publication_date": "2026-12-06", "version": "01", "resource_type": {"title": "Preprint", "type": "publication", "subtype": "preprint"}, "creators": [{"name": "Jones, Vince", "affiliation": null, "orcid": "0009-0008-6712-8136"}], "files": [{"key": "draft-jones-crypto-rap-01.txt", "size": 12182}, {"key": "draft-jones-crypto-rap-01.xml", "size": 9899}], "related_identifiers": [{"identifier": "https://datatracker.ietf.org/doc/draft-jones-crypto-rap/01/", "relation": "isIdenticalTo", "scheme": "url"}]}, {"id": 25203733, "doi": "10.5281/zenodo.25203733", "conceptdoi": "10.5281/zenodo.24883076", "conceptrecid": "24883076", "title": "Crypto Rap: Detached Document Sealing with ML-DSA-87", "publication_date": "2026-12-06", "version": "02", "resource_type": {"title": "Preprint", "type": "publication", "subtype": "preprint"}, "creators": [{"name": "Jones, Vince", "affiliation": null, "orcid": "0009-0008-6712-8136"}], "files": [{"key": "draft-jones-crypto-rap-02.txt", "size": 12830}, {"key": "draft-jones-crypto-rap-02.xml", "size": 10558}], "related_identifiers": [{"identifier": "https://datatracker.ietf.org/doc/draft-jones-crypto-rap/02/", "relation": "isIdenticalTo", "scheme": "url"}]}, {"id": 25203807, "doi": "10.5281/zenodo.25203807", "conceptdoi": "10.5281/zenodo.25203806", "conceptrecid": "25203806", "title": "Cryptric: A Post-Quantum Cryptographic Metric for Detached Evidence Handoffs", "publication_date": "2026-12-10", "version": "00", "resource_type": {"title": "Preprint", "type": "publication", "subtype": "preprint"}, "creators": [{"name": "Jones, Vince", "affiliation": null, "orcid": "0009-0008-6712-8136"}], "files": [{"key": "draft-jones-cryptric-00.txt", "size": 12618}, {"key": "draft-jones-cryptric-00.xml", "size": 9940}], "related_identifiers": [{"identifier": "https://datatracker.ietf.org/doc/draft-jones-cryptric/00/", "relation": "isIdenticalTo", "scheme": "url"}]}, {"id": 25203823, "doi": "10.5281/zenodo.25203823", "conceptdoi": "10.5281/zenodo.25203806", "conceptrecid": "25203806", "title": "Cryptric: A Post-Quantum Cryptographic Metric for Detached Evidence Handoffs", "publication_date": "2026-12-10", "version": "01", "resource_type": {"title": "Preprint", "type": "publication", "subtype": "preprint"}, "creators": [{"name": "Jones, Vince", "affiliation": null, "orcid": "0009-0008-6712-8136"}], "files": [{"key": "draft-jones-cryptric-01.txt", "size": 15536}, {"key": "draft-jones-cryptric-01.xml", "size": 13171}], "related_identifiers": [{"identifier": "https://datatracker.ietf.org/doc/draft-jones-cryptric/01/", "relation": "isIdenticalTo", "scheme": "url"}]}, {"id": 25203916, "doi": "10.5281/zenodo.25203916", "conceptdoi": "10.5281/zenodo.25203915", "conceptrecid": "25203915", "title": "Cryptric Compute Unit Velocity for Detached Evidence Handoffs", "publication_date": "2026-12-13", "version": "00", "resource_type": {"title": "Preprint", "type": "publication", "subtype": "preprint"}, "creators": [{"name": "Jones, Vince", "affiliation": null, "orcid": "0009-0008-6712-8136"}], "files": [{"key": "draft-jones-cryptric-ccuv-00.txt", "size": 13246}, {"key": "draft-jones-cryptric-ccuv-00.xml", "size": 11494}], "related_identifiers": [{"identifier": "https://datatracker.ietf.org/doc/draft-jones-cryptric-ccuv/00/", "relation": "isIdenticalTo", "scheme": "url"}]}, {"id": 25204847, "doi": "10.5281/zenodo.25204847", "conceptdoi": "10.5281/zenodo.25204846", "conceptrecid": "25204846", "title": "Detached Evidence Across the Startup Survival Lifecycle", "publication_date": "2026-12-02", "version": "00", "resource_type": {"title": "Preprint", "type": "publication", "subtype": "preprint"}, "creators": [{"name": "Jones, Vince", "affiliation": null, "orcid": "0009-0008-6712-8136"}], "files": [{"key": "draft-jones-handoff-lifecycle-00.txt", "size": 42357}, {"key": "draft-jones-handoff-lifecycle-00.xml", "size": 29884}], "related_identifiers": [{"identifier": "https://datatracker.ietf.org/doc/draft-jones-handoff-lifecycle/00/", "relation": "isIdenticalTo", "scheme": "url"}]}, {"id": 25205021, "doi": "10.5281/zenodo.25205021", "conceptdoi": "10.5281/zenodo.25205019", "conceptrecid": "25205019", "title": "Outerprise Public Pair Keys: QR Merkle Lineage and Migration to ML-DSA-87", "publication_date": "2026-12-13", "version": "00", "resource_type": {"title": "Preprint", "type": "publication", "subtype": "preprint"}, "creators": [{"name": "Jones, Vince", "affiliation": null, "orcid": "0009-0008-6712-8136"}], "files": [{"key": "draft-jones-outerprise-public-pair-key-pqc-00.txt", "size": 16423}, {"key": "draft-jones-outerprise-public-pair-key-pqc-00.xml", "size": 15268}], "related_identifiers": [{"identifier": "https://datatracker.ietf.org/doc/draft-jones-outerprise-public-pair-key-pqc/00/", "relation": "isIdenticalTo", "scheme": "url"}]}, {"id": 25205064, "doi": "10.5281/zenodo.25205064", "conceptdoi": "10.5281/zenodo.25205019", "conceptrecid": "25205019", "title": "Outerprise Public Pair Keys: QR Merkle Lineage and Migration to ML-DSA-87", "publication_date": "2026-12-13", "version": "01", "resource_type": {"title": "Preprint", "type": "publication", "subtype": "preprint"}, "creators": [{"name": "Jones, Vince", "affiliation": null, "orcid": "0009-0008-6712-8136"}], "files": [{"key": "draft-jones-outerprise-public-pair-key-pqc-01.txt", "size": 19521}, {"key": "draft-jones-outerprise-public-pair-key-pqc-01.xml", "size": 18110}], "related_identifiers": [{"identifier": "https://datatracker.ietf.org/doc/draft-jones-outerprise-public-pair-key-pqc/01/", "relation": "isIdenticalTo", "scheme": "url"}]}, {"id": 25205572, "doi": "10.5281/zenodo.25205572", "conceptdoi": "10.5281/zenodo.25205571", "conceptrecid": "25205571", "title": "Reproduction of SHA-384 and SHA-512 Merkle Tree Vectors for COSE Receipts", "publication_date": "2026-12-01", "version": "00", "resource_type": {"title": "Preprint", "type": "publication", "subtype": "preprint"}, "creators": [{"name": "Jones, Vince", "affiliation": null, "orcid": "0009-0008-6712-8136"}], "files": [{"key": "draft-jones-taylor-cose-merkle-reproduction-00.txt", "size": 7220}, {"key": "draft-jones-taylor-cose-merkle-reproduction-00.xml", "size": 5326}], "related_identifiers": [{"identifier": "https://datatracker.ietf.org/doc/draft-jones-taylor-cose-merkle-reproduction/00/", "relation": "isIdenticalTo", "scheme": "url"}]}, {"id": 25326520, "doi": "10.5281/zenodo.25326520", "conceptdoi": "10.5281/zenodo.25326519", "conceptrecid": "25326519", "title": "Detached Signed Handoff Receipts for Supply-Chain Custody Edges", "publication_date": "2026-12-17", "version": "00", "resource_type": {"title": "Preprint", "type": "publication", "subtype": "preprint"}, "creators": [{"name": "Jones, Vince", "affiliation": null, "orcid": "0009-0008-6712-8136"}], "files": [{"key": "draft-jones-detached-handoff-receipts-00.txt", "size": 15286, "checksum": "md5:9a76e9730e335cb8c81e762c29fff61d"}, {"key": "draft-jones-detached-handoff-receipts-00.xml", "size": 13605, "checksum": "md5:45b756b04f1be7e601991d5e4cee3bff"}], "related_identifiers": [{"identifier": "https://datatracker.ietf.org/doc/draft-jones-detached-handoff-receipts/00/", "relation": "isDerivedFrom", "scheme": "url"}]} , {"id": 25421520, "doi": "10.5281/zenodo.25421520", "conceptdoi": "10.5281/zenodo.25421519", "conceptrecid": "25421519", "title": "Detached ML-DSA-87 Sealing Receipts for Frozen Artifacts", "publication_date": "2026-12-19", "version": "01", "resource_type": {"title": "Preprint", "type": "publication", "subtype": "preprint"}, "creators": [{"name": "Jones, Vince", "affiliation": "Entercation Info Inc", "orcid": "0009-0008-6712-8136"}], "files": [{"key": "draft-jones-detached-ml-dsa-87-migration-receipts-01.txt", "size": 30119, "checksum": "md5:07d9191a97f76ed228826308a00b2924"}, {"key": "draft-jones-detached-ml-dsa-87-migration-receipts-01.xml", "size": 27730, "checksum": "md5:dec8b7a645d9b268184befe2bbe86d53"}, {"key": "draft-jones-detached-ml-dsa-87-migration-receipts-01.pdf", "size": 26802, "checksum": "md5:d02fbe71c75b36ebc8a422bc6e55f1eb"}, {"key": "draft-jones-detached-ml-dsa-87-migration-receipts-01-WHOLE-PACKET-2026-12-19.zip", "size": 708684, "checksum": "md5:e473b62e91e1ee4628203b480eecce2c"}], "related_identifiers": [{"identifier": "https://datatracker.ietf.org/doc/draft-jones-detached-ml-dsa-87-migration-receipts/01/", "relation": "isIdenticalTo", "scheme": "url"}]} ], "byte_verification": {
+      ]
+    },
+    {
+      "id": 25234762,
+      "doi": "10.5281/zenodo.25234762",
+      "conceptdoi": "10.5281/zenodo.25203653",
+      "conceptrecid": "25203653",
+      "title": "C-mail: Integrity-Preserving Transport and Intake of Signed Evidence Envelopes over Email",
+      "publication_date": "2026-12-15",
+      "version": "draft-jones-cmail-evidence-crosswalk-02",
+      "resource_type": {
+        "title": "Preprint",
+        "type": "publication",
+        "subtype": "preprint"
+      },
+      "creators": [
+        {
+          "name": "Jones, Vince",
+          "affiliation": null,
+          "orcid": "0009-0008-6712-8136"
+        }
+      ],
+      "files": [
+        {
+          "key": "draft-jones-cmail-evidence-crosswalk-02.txt",
+          "size": 17126,
+          "checksum": "md5:f6286049c655f898181abf09c940c00f"
+        },
+        {
+          "key": "draft-jones-cmail-evidence-crosswalk-02-archive.xml",
+          "size": 15510,
+          "checksum": "md5:7d0b3a6fe027039f003f2479b3279f24"
+        }
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://datatracker.ietf.org/doc/draft-jones-cmail-evidence-crosswalk/02/",
+          "relation": "isIdenticalTo",
+          "scheme": "url"
+        }
+      ]
+    },
+    {
+      "id": 25203530,
+      "doi": "10.5281/zenodo.25203530",
+      "conceptdoi": "10.5281/zenodo.25203529",
+      "conceptrecid": "25203529",
+      "title": "Offline Reproduction of a C509 Certificate Prefix",
+      "publication_date": "2026-12-02",
+      "version": "00",
+      "resource_type": {
+        "title": "Preprint",
+        "type": "publication",
+        "subtype": "preprint"
+      },
+      "creators": [
+        {
+          "name": "Jones, Vince",
+          "affiliation": null,
+          "orcid": "0009-0008-6712-8136"
+        }
+      ],
+      "files": [
+        {
+          "key": "draft-jones-c509-prefix-reproduction-00.txt",
+          "size": 7175
+        },
+        {
+          "key": "draft-jones-c509-prefix-reproduction-00.xml",
+          "size": 5346
+        }
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://datatracker.ietf.org/doc/draft-jones-c509-prefix-reproduction/00/",
+          "relation": "isIdenticalTo",
+          "scheme": "url"
+        }
+      ]
+    },
+    {
+      "id": 25203654,
+      "doi": "10.5281/zenodo.25203654",
+      "conceptdoi": "10.5281/zenodo.25203653",
+      "conceptrecid": "25203653",
+      "title": "C-mail: A Bidirectional Evidence Crosswalk for ML-DSA-87 over COSE and Email",
+      "publication_date": "2026-12-14",
+      "version": "00",
+      "resource_type": {
+        "title": "Preprint",
+        "type": "publication",
+        "subtype": "preprint"
+      },
+      "creators": [
+        {
+          "name": "Jones, Vince",
+          "affiliation": null,
+          "orcid": "0009-0008-6712-8136"
+        }
+      ],
+      "files": [
+        {
+          "key": "draft-jones-cmail-evidence-crosswalk-00.txt",
+          "size": 22959
+        },
+        {
+          "key": "draft-jones-cmail-evidence-crosswalk-00-archive.xml",
+          "size": 26882
+        }
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://datatracker.ietf.org/doc/draft-jones-cmail-evidence-crosswalk/00/",
+          "relation": "isIdenticalTo",
+          "scheme": "url"
+        }
+      ]
+    },
+    {
+      "id": 25206140,
+      "doi": "10.5281/zenodo.25206140",
+      "conceptdoi": "10.5281/zenodo.25203653",
+      "conceptrecid": "25203653",
+      "title": "C-mail: A Revision-Anchored Evidence Crosswalk for ML-DSA-87 over COSE and Email",
+      "publication_date": "2026-12-14",
+      "version": "01",
+      "resource_type": {
+        "title": "Preprint",
+        "type": "publication",
+        "subtype": "preprint"
+      },
+      "creators": [
+        {
+          "name": "Jones, Vince",
+          "affiliation": null,
+          "orcid": "0009-0008-6712-8136"
+        }
+      ],
+      "files": [
+        {
+          "key": "draft-jones-cmail-evidence-crosswalk-01.txt",
+          "size": 30611
+        },
+        {
+          "key": "draft-jones-cmail-evidence-crosswalk-01-archive.xml",
+          "size": 34247
+        }
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://datatracker.ietf.org/doc/draft-jones-cmail-evidence-crosswalk/01/",
+          "relation": "isIdenticalTo",
+          "scheme": "url"
+        }
+      ]
+    },
+    {
+      "id": 25062171,
+      "doi": "10.5281/zenodo.25062171",
+      "conceptdoi": "10.5281/zenodo.24883076",
+      "conceptrecid": "24883076",
+      "title": "Crypto Rap: Detached Document Sealing with ML-DSA-87",
+      "publication_date": "2026-12-06",
+      "version": "01",
+      "resource_type": {
+        "title": "Preprint",
+        "type": "publication",
+        "subtype": "preprint"
+      },
+      "creators": [
+        {
+          "name": "Jones, Vince",
+          "affiliation": null,
+          "orcid": "0009-0008-6712-8136"
+        }
+      ],
+      "files": [
+        {
+          "key": "draft-jones-crypto-rap-01.txt",
+          "size": 12182
+        },
+        {
+          "key": "draft-jones-crypto-rap-01.xml",
+          "size": 9899
+        }
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://datatracker.ietf.org/doc/draft-jones-crypto-rap/01/",
+          "relation": "isIdenticalTo",
+          "scheme": "url"
+        }
+      ]
+    },
+    {
+      "id": 25203733,
+      "doi": "10.5281/zenodo.25203733",
+      "conceptdoi": "10.5281/zenodo.24883076",
+      "conceptrecid": "24883076",
+      "title": "Crypto Rap: Detached Document Sealing with ML-DSA-87",
+      "publication_date": "2026-12-06",
+      "version": "02",
+      "resource_type": {
+        "title": "Preprint",
+        "type": "publication",
+        "subtype": "preprint"
+      },
+      "creators": [
+        {
+          "name": "Jones, Vince",
+          "affiliation": null,
+          "orcid": "0009-0008-6712-8136"
+        }
+      ],
+      "files": [
+        {
+          "key": "draft-jones-crypto-rap-02.txt",
+          "size": 12830
+        },
+        {
+          "key": "draft-jones-crypto-rap-02.xml",
+          "size": 10558
+        }
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://datatracker.ietf.org/doc/draft-jones-crypto-rap/02/",
+          "relation": "isIdenticalTo",
+          "scheme": "url"
+        }
+      ]
+    },
+    {
+      "id": 25203807,
+      "doi": "10.5281/zenodo.25203807",
+      "conceptdoi": "10.5281/zenodo.25203806",
+      "conceptrecid": "25203806",
+      "title": "Cryptric: A Post-Quantum Cryptographic Metric for Detached Evidence Handoffs",
+      "publication_date": "2026-12-10",
+      "version": "00",
+      "resource_type": {
+        "title": "Preprint",
+        "type": "publication",
+        "subtype": "preprint"
+      },
+      "creators": [
+        {
+          "name": "Jones, Vince",
+          "affiliation": null,
+          "orcid": "0009-0008-6712-8136"
+        }
+      ],
+      "files": [
+        {
+          "key": "draft-jones-cryptric-00.txt",
+          "size": 12618
+        },
+        {
+          "key": "draft-jones-cryptric-00.xml",
+          "size": 9940
+        }
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://datatracker.ietf.org/doc/draft-jones-cryptric/00/",
+          "relation": "isIdenticalTo",
+          "scheme": "url"
+        }
+      ]
+    },
+    {
+      "id": 25203823,
+      "doi": "10.5281/zenodo.25203823",
+      "conceptdoi": "10.5281/zenodo.25203806",
+      "conceptrecid": "25203806",
+      "title": "Cryptric: A Post-Quantum Cryptographic Metric for Detached Evidence Handoffs",
+      "publication_date": "2026-12-10",
+      "version": "01",
+      "resource_type": {
+        "title": "Preprint",
+        "type": "publication",
+        "subtype": "preprint"
+      },
+      "creators": [
+        {
+          "name": "Jones, Vince",
+          "affiliation": null,
+          "orcid": "0009-0008-6712-8136"
+        }
+      ],
+      "files": [
+        {
+          "key": "draft-jones-cryptric-01.txt",
+          "size": 15536
+        },
+        {
+          "key": "draft-jones-cryptric-01.xml",
+          "size": 13171
+        }
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://datatracker.ietf.org/doc/draft-jones-cryptric/01/",
+          "relation": "isIdenticalTo",
+          "scheme": "url"
+        }
+      ]
+    },
+    {
+      "id": 25203916,
+      "doi": "10.5281/zenodo.25203916",
+      "conceptdoi": "10.5281/zenodo.25203915",
+      "conceptrecid": "25203915",
+      "title": "Cryptric Compute Unit Velocity for Detached Evidence Handoffs",
+      "publication_date": "2026-12-13",
+      "version": "00",
+      "resource_type": {
+        "title": "Preprint",
+        "type": "publication",
+        "subtype": "preprint"
+      },
+      "creators": [
+        {
+          "name": "Jones, Vince",
+          "affiliation": null,
+          "orcid": "0009-0008-6712-8136"
+        }
+      ],
+      "files": [
+        {
+          "key": "draft-jones-cryptric-ccuv-00.txt",
+          "size": 13246
+        },
+        {
+          "key": "draft-jones-cryptric-ccuv-00.xml",
+          "size": 11494
+        }
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://datatracker.ietf.org/doc/draft-jones-cryptric-ccuv/00/",
+          "relation": "isIdenticalTo",
+          "scheme": "url"
+        }
+      ]
+    },
+    {
+      "id": 25204847,
+      "doi": "10.5281/zenodo.25204847",
+      "conceptdoi": "10.5281/zenodo.25204846",
+      "conceptrecid": "25204846",
+      "title": "Detached Evidence Across the Startup Survival Lifecycle",
+      "publication_date": "2026-12-02",
+      "version": "00",
+      "resource_type": {
+        "title": "Preprint",
+        "type": "publication",
+        "subtype": "preprint"
+      },
+      "creators": [
+        {
+          "name": "Jones, Vince",
+          "affiliation": null,
+          "orcid": "0009-0008-6712-8136"
+        }
+      ],
+      "files": [
+        {
+          "key": "draft-jones-handoff-lifecycle-00.txt",
+          "size": 42357
+        },
+        {
+          "key": "draft-jones-handoff-lifecycle-00.xml",
+          "size": 29884
+        }
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://datatracker.ietf.org/doc/draft-jones-handoff-lifecycle/00/",
+          "relation": "isIdenticalTo",
+          "scheme": "url"
+        }
+      ]
+    },
+    {
+      "id": 25205021,
+      "doi": "10.5281/zenodo.25205021",
+      "conceptdoi": "10.5281/zenodo.25205019",
+      "conceptrecid": "25205019",
+      "title": "Outerprise Public Pair Keys: QR Merkle Lineage and Migration to ML-DSA-87",
+      "publication_date": "2026-12-13",
+      "version": "00",
+      "resource_type": {
+        "title": "Preprint",
+        "type": "publication",
+        "subtype": "preprint"
+      },
+      "creators": [
+        {
+          "name": "Jones, Vince",
+          "affiliation": null,
+          "orcid": "0009-0008-6712-8136"
+        }
+      ],
+      "files": [
+        {
+          "key": "draft-jones-outerprise-public-pair-key-pqc-00.txt",
+          "size": 16423
+        },
+        {
+          "key": "draft-jones-outerprise-public-pair-key-pqc-00.xml",
+          "size": 15268
+        }
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://datatracker.ietf.org/doc/draft-jones-outerprise-public-pair-key-pqc/00/",
+          "relation": "isIdenticalTo",
+          "scheme": "url"
+        }
+      ]
+    },
+    {
+      "id": 25205064,
+      "doi": "10.5281/zenodo.25205064",
+      "conceptdoi": "10.5281/zenodo.25205019",
+      "conceptrecid": "25205019",
+      "title": "Outerprise Public Pair Keys: QR Merkle Lineage and Migration to ML-DSA-87",
+      "publication_date": "2026-12-13",
+      "version": "01",
+      "resource_type": {
+        "title": "Preprint",
+        "type": "publication",
+        "subtype": "preprint"
+      },
+      "creators": [
+        {
+          "name": "Jones, Vince",
+          "affiliation": null,
+          "orcid": "0009-0008-6712-8136"
+        }
+      ],
+      "files": [
+        {
+          "key": "draft-jones-outerprise-public-pair-key-pqc-01.txt",
+          "size": 19521
+        },
+        {
+          "key": "draft-jones-outerprise-public-pair-key-pqc-01.xml",
+          "size": 18110
+        }
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://datatracker.ietf.org/doc/draft-jones-outerprise-public-pair-key-pqc/01/",
+          "relation": "isIdenticalTo",
+          "scheme": "url"
+        }
+      ]
+    },
+    {
+      "id": 25205572,
+      "doi": "10.5281/zenodo.25205572",
+      "conceptdoi": "10.5281/zenodo.25205571",
+      "conceptrecid": "25205571",
+      "title": "Reproduction of SHA-384 and SHA-512 Merkle Tree Vectors for COSE Receipts",
+      "publication_date": "2026-12-01",
+      "version": "00",
+      "resource_type": {
+        "title": "Preprint",
+        "type": "publication",
+        "subtype": "preprint"
+      },
+      "creators": [
+        {
+          "name": "Jones, Vince",
+          "affiliation": null,
+          "orcid": "0009-0008-6712-8136"
+        }
+      ],
+      "files": [
+        {
+          "key": "draft-jones-taylor-cose-merkle-reproduction-00.txt",
+          "size": 7220
+        },
+        {
+          "key": "draft-jones-taylor-cose-merkle-reproduction-00.xml",
+          "size": 5326
+        }
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://datatracker.ietf.org/doc/draft-jones-taylor-cose-merkle-reproduction/00/",
+          "relation": "isIdenticalTo",
+          "scheme": "url"
+        }
+      ]
+    },
+    {
+      "id": 25326520,
+      "doi": "10.5281/zenodo.25326520",
+      "conceptdoi": "10.5281/zenodo.25326519",
+      "conceptrecid": "25326519",
+      "title": "Detached Signed Handoff Receipts for Supply-Chain Custody Edges",
+      "publication_date": "2026-12-17",
+      "version": "00",
+      "resource_type": {
+        "title": "Preprint",
+        "type": "publication",
+        "subtype": "preprint"
+      },
+      "creators": [
+        {
+          "name": "Jones, Vince",
+          "affiliation": null,
+          "orcid": "0009-0008-6712-8136"
+        }
+      ],
+      "files": [
+        {
+          "key": "draft-jones-detached-handoff-receipts-00.txt",
+          "size": 15286,
+          "checksum": "md5:9a76e9730e335cb8c81e762c29fff61d"
+        },
+        {
+          "key": "draft-jones-detached-handoff-receipts-00.xml",
+          "size": 13605,
+          "checksum": "md5:45b756b04f1be7e601991d5e4cee3bff"
+        }
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://datatracker.ietf.org/doc/draft-jones-detached-handoff-receipts/00/",
+          "relation": "isDerivedFrom",
+          "scheme": "url"
+        }
+      ]
+    },
+    {
+      "id": 25421520,
+      "doi": "10.5281/zenodo.25421520",
+      "conceptdoi": "10.5281/zenodo.25421519",
+      "conceptrecid": "25421519",
+      "title": "Detached ML-DSA-87 Sealing Receipts for Frozen Artifacts",
+      "publication_date": "2026-12-19",
+      "version": "01",
+      "resource_type": {
+        "title": "Preprint",
+        "type": "publication",
+        "subtype": "preprint"
+      },
+      "creators": [
+        {
+          "name": "Jones, Vince",
+          "affiliation": "Entercation Info Inc",
+          "orcid": "0009-0008-6712-8136"
+        }
+      ],
+      "files": [
+        {
+          "key": "draft-jones-detached-ml-dsa-87-migration-receipts-01.txt",
+          "size": 30119,
+          "checksum": "md5:07d9191a97f76ed228826308a00b2924"
+        },
+        {
+          "key": "draft-jones-detached-ml-dsa-87-migration-receipts-01.xml",
+          "size": 27730,
+          "checksum": "md5:dec8b7a645d9b268184befe2bbe86d53"
+        },
+        {
+          "key": "draft-jones-detached-ml-dsa-87-migration-receipts-01.pdf",
+          "size": 26802,
+          "checksum": "md5:d02fbe71c75b36ebc8a422bc6e55f1eb"
+        },
+        {
+          "key": "draft-jones-detached-ml-dsa-87-migration-receipts-01-WHOLE-PACKET-2026-12-19.zip",
+          "size": 708684,
+          "checksum": "md5:e473b62e91e1ee4628203b480eecce2c"
+        }
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://datatracker.ietf.org/doc/draft-jones-detached-ml-dsa-87-migration-receipts/01/",
+          "relation": "isIdenticalTo",
+          "scheme": "url"
+        }
+      ]
+    }
+  ],
+  "byte_verification": {
     "instances": 68,
     "match": 68,
     "method": "SHA-256 of exact bytes + byte-for-byte cmp; no normalization",
@@ -3277,6 +3999,71 @@
         "cmp_equal": true,
         "verdict": "MATCH",
         "zenodo_md5_checksum_field": "md5:a762c9647d97e6fc9e4729e021cde358"
+      },
+      {
+        "record": 25234762,
+        "doi": "10.5281/zenodo.25234762",
+        "conceptdoi": "10.5281/zenodo.25203653",
+        "key": "draft-jones-cmail-evidence-crosswalk-02.txt",
+        "revision": "draft-jones-cmail-evidence-crosswalk-02",
+        "ext": "txt",
+        "url": "https://zenodo.org/api/records/25234762/files/draft-jones-cmail-evidence-crosswalk-02.txt/content",
+        "status": 200,
+        "bytes": 17126,
+        "zenodo_sha256": "b641fee64ed5aac9fc01baa3146cc237de308ced9faa0ad0221687e9e615433e",
+        "ietf_sha256": "b641fee64ed5aac9fc01baa3146cc237de308ced9faa0ad0221687e9e615433e",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:f6286049c655f898181abf09c940c00f"
+      },
+      {
+        "record": 25234762,
+        "doi": "10.5281/zenodo.25234762",
+        "conceptdoi": "10.5281/zenodo.25203653",
+        "key": "draft-jones-cmail-evidence-crosswalk-02-archive.xml",
+        "revision": "draft-jones-cmail-evidence-crosswalk-02",
+        "ext": "xml",
+        "url": "https://zenodo.org/api/records/25234762/files/draft-jones-cmail-evidence-crosswalk-02-archive.xml/content",
+        "status": 200,
+        "bytes": 15510,
+        "zenodo_sha256": "70eb051d7c66e83cfc15a419a7322593becebfdf8ef569d553f92ba2623f9d49",
+        "ietf_sha256": "70eb051d7c66e83cfc15a419a7322593becebfdf8ef569d553f92ba2623f9d49",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:7d0b3a6fe027039f003f2479b3279f24"
+      },
+      {
+        "record": 25326520,
+        "doi": "10.5281/zenodo.25326520",
+        "conceptdoi": "10.5281/zenodo.25326519",
+        "key": "draft-jones-detached-handoff-receipts-00.txt",
+        "revision": "draft-jones-detached-handoff-receipts-00",
+        "ext": "txt",
+        "url": "https://zenodo.org/api/records/25326520/files/draft-jones-detached-handoff-receipts-00.txt/content",
+        "status": 200,
+        "bytes": 15286,
+        "zenodo_sha256": "af3ff694a49e1ada40945ea22acd1746d69fe911c048b61f0774dbe433116f89",
+        "ietf_sha256": "af3ff694a49e1ada40945ea22acd1746d69fe911c048b61f0774dbe433116f89",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:9a76e9730e335cb8c81e762c29fff61d"
+      },
+      {
+        "record": 25326520,
+        "doi": "10.5281/zenodo.25326520",
+        "conceptdoi": "10.5281/zenodo.25326519",
+        "key": "draft-jones-detached-handoff-receipts-00.xml",
+        "revision": "draft-jones-detached-handoff-receipts-00",
+        "ext": "xml",
+        "url": "https://zenodo.org/api/records/25326520/files/draft-jones-detached-handoff-receipts-00.xml/content",
+        "status": 200,
+        "bytes": 13605,
+        "zenodo_sha256": "996a1d6f8d7b35e58a29a3cb54db647fb99f46340160de6f6a829926b1c6d016",
+        "ietf_sha256": "996a1d6f8d7b35e58a29a3cb54db647fb99f46340160de6f6a829926b1c6d016",
+        "cmp_equal": true,
+        "verdict": "MATCH",
+        "zenodo_md5_checksum_field": "md5:45b756b04f1be7e601991d5e4cee3bff"
       }
-    , {"record": 25234762, "doi": "10.5281/zenodo.25234762", "conceptdoi": "10.5281/zenodo.25203653", "key": "draft-jones-cmail-evidence-crosswalk-02.txt", "revision": "draft-jones-cmail-evidence-crosswalk-02", "ext": "txt", "url": "https://zenodo.org/api/records/25234762/files/draft-jones-cmail-evidence-crosswalk-02.txt/content", "status": 200, "bytes": 17126, "zenodo_sha256": "b641fee64ed5aac9fc01baa3146cc237de308ced9faa0ad0221687e9e615433e", "ietf_sha256": "b641fee64ed5aac9fc01baa3146cc237de308ced9faa0ad0221687e9e615433e", "cmp_equal": true, "verdict": "MATCH", "zenodo_md5_checksum_field": "md5:f6286049c655f898181abf09c940c00f"}, {"record": 25234762, "doi": "10.5281/zenodo.25234762", "conceptdoi": "10.5281/zenodo.25203653", "key": "draft-jones-cmail-evidence-crosswalk-02-archive.xml", "revision": "draft-jones-cmail-evidence-crosswalk-02", "ext": "xml", "url": "https://zenodo.org/api/records/25234762/files/draft-jones-cmail-evidence-crosswalk-02-archive.xml/content", "status": 200, "bytes": 15510, "zenodo_sha256": "70eb051d7c66e83cfc15a419a7322593becebfdf8ef569d553f92ba2623f9d49", "ietf_sha256": "70eb051d7c66e83cfc15a419a7322593becebfdf8ef569d553f92ba2623f9d49", "cmp_equal": true, "verdict": "MATCH", "zenodo_md5_checksum_field": "md5:7d0b3a6fe027039f003f2479b3279f24"}, {"record": 25326520, "doi": "10.5281/zenodo.25326520", "conceptdoi": "10.5281/zenodo.25326519", "key": "draft-jones-detached-handoff-receipts-00.txt", "revision": "draft-jones-detached-handoff-receipts-00", "ext": "txt", "url": "https://zenodo.org/api/records/25326520/files/draft-jones-detached-handoff-receipts-00.txt/content", "status": 200, "bytes": 15286, "zenodo_sha256": "af3ff694a49e1ada40945ea22acd1746d69fe911c048b61f0774dbe433116f89", "ietf_sha256": "af3ff694a49e1ada40945ea22acd1746d69fe911c048b61f0774dbe433116f89", "cmp_equal": true, "verdict": "MATCH", "zenodo_md5_checksum_field": "md5:9a76e9730e335cb8c81e762c29fff61d"}, {"record": 25326520, "doi": "10.5281/zenodo.25326520", "conceptdoi": "10.5281/zenodo.25326519", "key": "draft-jones-detached-handoff-receipts-00.xml", "revision": "draft-jones-detached-handoff-receipts-00", "ext": "xml", "url": "https://zenodo.org/api/records/25326520/files/draft-jones-detached-handoff-receipts-00.xml/content", "status": 200, "bytes": 13605, "zenodo_sha256": "996a1d6f8d7b35e58a29a3cb54db647fb99f46340160de6f6a829926b1c6d016", "ietf_sha256": "996a1d6f8d7b35e58a29a3cb54db647fb99f46340160de6f6a829926b1c6d016", "cmp_equal": true, "verdict": "MATCH", "zenodo_md5_checksum_field": "md5:45b756b04f1be7e601991d5e4cee3bff"} ] }
+    ]
+  }
 }

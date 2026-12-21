@@ -15,9 +15,9 @@ This index lists the current draft alignment surface and the supplied authoritat
 
 ## Identity, indexing, and what the evidence proves
 
-- **Denominator:** 24 draft families, 42 exact revisions in the IETF Datatracker, and 41 Zenodo-listed revisions. The README table lists the 41 Zenodo-listed revisions; it is not a 41-revision Datatracker denominator.
-- **OpenAlex:** The Vince Jones author profile [A5160989399](https://openalex.org/authors/A5160989399) is claimed and ORCID-linked, currently showing 29 works and 7 citations (29/7). Curation request `cur-QkX4rhfKk3JW` is pending the nightly update (30/11); until that update is applied, 30/11 is not the live OpenAlex count.
-- **Semantic Scholar:** A support request has been sent, and the work is not yet indexed there. Semantic Scholar indexing should not be described as live.
+- **Denominator:** 25 draft families, 43 exact revisions in the IETF Datatracker, and 41 Zenodo-listed revisions. The README table lists all 43 Datatracker revisions; 41 are Zenodo-listed and 2 have no Zenodo deposit verified.
+- **OpenAlex:** The Vince Jones author profile [A5160989399](https://openalex.org/authors/A5160989399) is claimed and ORCID-linked, currently showing 30 works and 11 citations (30/11), verified 21 December 2026.
+- **Semantic Scholar:** A support request has been sent to list Vince E. Jones for differentiation, and the work is not yet indexed there. Semantic Scholar indexing should not be described as live.
 - **Framing:** Identity proves that peer review occurred and connects the acknowledged record to its SHA-256. It does not prove truth, and it is not endorsement or adoption.
 
 ## Canonical and examination materials
