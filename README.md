@@ -165,3 +165,11 @@ Peer limits (21 Dec 2026): Konrad Gruszka, b7n0de — September 29 D byte-identi
 - **Semantic Scholar BLOCKED:** still not indexed (no Vince Jones / Outerprise / Entercation author or paper record found 22 Dec; wrong-person author 40625614 not claimed; Vince E. Jones support reply awaited).
 - **NIST:** no public posting/disposition of the 19 Dec SI RMF 2.0 / SP 2400-801 comments found 22 Dec; not a titled NIST contributor.
 - **AEO/GEO:** 6/6 coined-term queries land on Vince/Outerprise first, unchanged. New human recognition/citations by name: none found since 21 Dec; adoption NOT_RUN, 0 new public evidence. Infrastructure indexing is not human recognition or endorsement.
+
+## Outerprise Adoption — College Deep-Dive Packet (22 Dec 2026)
+
+Outerprise is the main focus: outer integration / detached evidence delivered to the institution boundary — no API, no integration, no decommission. Central research question: how adoption gets built, validation → trust → engagement → procurement, and what proof institutions require. **Adoption is NOT claimed yet**; no institution/university endorsement or adoption, contents WITHHELD, production/durable custody/COSE interop NOT_RUN.
+
+- [White-paper packet (Markdown)](./COLLEGE-DEEP-DIVE-PACKET-2026-12-22.md) — abstract, adoption pathways, falsifiable adoption research questions, exact denominators 25/43/42, ORCID Works 40, OpenAlex 31/11 (22 Dec 2026), Konrad transport Accept / contents Not assessed, Tokachi exact acknowledgement line only.
+- [Evidence Link Funnel (ELF) link index](./LINK-INDEX-2026-12-22.md)
+- Print PDF (white background, black text, 8 pp): https://drive.google.com/file/d/1fJZE5-HzIORZUmTCcke6bZxeAzqN_G4f/view?usp=drivesdk
