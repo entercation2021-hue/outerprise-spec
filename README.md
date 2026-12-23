@@ -56,7 +56,7 @@ python3 scripts/verify_test_vectors.py
 
 - **Denominator:** 25 draft families, 43 exact revisions in the IETF Datatracker, and 42 Zenodo-listed revisions (25/43/42). The table below lists all 43 Datatracker revisions; 42 are Zenodo-listed and 1 has no Zenodo deposit verified. September 29 seal Zenodo version DOI [10.5281/zenodo.25493058](https://doi.org/10.5281/zenodo.25493058) (concept DOI 10.5281/zenodo.25493057), verified signed-out 21 December 2026.
 - **ORCID:** Vince Jones [0009-0008-6712-8136](https://orcid.org/0009-0008-6712-8136), Works **40** verified 21 December 2026; September 29 work added with DOI 10.5281/zenodo.25493058, no duplicate.
-- **OpenAlex:** The Vince Jones author profile [A5160989399](https://openalex.org/authors/A5160989399) is claimed and ORCID-linked, currently showing 31 works and 11 citations (31/11), verified 22 December 2026; the September 29 work is listed under concept DOI 10.5281/zenodo.25493057.
+- **OpenAlex:** The Vince Jones author profile [A5160989399](https://openalex.org/authors/A5160989399) is claimed and ORCID-linked, currently showing 32 works and 11 citations (32/11), verified 23 December 2026; the September 29 work is listed under concept DOI 10.5281/zenodo.25493057 and the college white-paper packet under concept DOI 10.5281/zenodo.25533751.
 - **Semantic Scholar:** A support request has been sent to list Vince E. Jones for differentiation, and the work is not yet indexed there. Semantic Scholar indexing should not be described as live.
 - **Framing:** Identity proves that peer review occurred and connects the acknowledged record to its SHA-256. It does not prove truth, and it is not endorsement or adoption.
 
@@ -157,7 +157,7 @@ Peer limits (21 Dec 2026): Konrad Gruszka, b7n0de — September 29 D byte-identi
 - Registry entry **E065** records this ORCID event. Identity linkage proves peer review occurred; not truth, endorsement, or adoption.
 
 
-## 22 Dec 2026 — daily indexing check (current; supersedes OpenAlex 30/11 lines above)
+## 22 Dec 2026 — daily indexing check (superseded by 23 Dec section below; supersedes OpenAlex 30/11 lines above)
 
 - **OpenAlex CHANGE:** A5160989399 now 31 works / 11 citations (was 30/11 on 21 Dec), ORCID-linked; September 29 work listed under concept DOI 10.5281/zenodo.25493057. Cited-by 11 is an OpenAlex count, not verified human citation.
 - **DataCite CHANGE:** query "Outerprise" 83 Works (was 81 on 21 Dec, +2 = September 29 version/concept pair); creator facet "Jones, Vince" 80. DOI 10.5281/zenodo.25493058 and 10.5281/zenodo.25421520 publicly listed, creator Vince Jones.
@@ -174,3 +174,13 @@ Outerprise is the main focus: outer integration / detached evidence delivered to
 - [Evidence Link Funnel (ELF) link index](./LINK-INDEX-2026-12-22.md)
 - Print PDF (white background, black text, 8 pp): https://drive.google.com/file/d/1fJZE5-HzIORZUmTCcke6bZxeAzqN_G4f/view?usp=drivesdk
 - Zenodo deposit (22 Dec 2026): DOI [10.5281/zenodo.25533752](https://doi.org/10.5281/zenodo.25533752) (concept DOI 10.5281/zenodo.25533751); record https://zenodo.org/records/25533752. This GitHub note propagates the DOI after deposit only — no circular re-deposit. **Adoption is NOT claimed**; no institution/university endorsement or adoption, contents WITHHELD, production/durable custody/COSE interop NOT_RUN. OpenAlex 31/11 and Tokachi exact acknowledgement line unchanged.
+
+## 23 Dec 2026 — daily indexing check (current; supersedes OpenAlex 31/11 lines above)
+
+- **OpenAlex CHANGE:** A5160989399 now 32 works / 11 citations (was 31/11 on 22 Dec), ORCID-linked, h-index 1, i10-index 0; the +1 is the college white-paper packet listed under concept DOI 10.5281/zenodo.25533751 (version DOI 10.5281/zenodo.25533752). Cited-by 11 is an OpenAlex count, not verified human citation.
+- **Datatracker MATCH:** Active Internet-Drafts (25), Expired (0), Replaced (0), RFCs (0); denominator unchanged 25 families / 43 Datatracker revisions / 42 Zenodo-listed revisions (25/43/42). draft-jones-september29-frozen-artifact-seal-00 live, expires 23 June 2027.
+- **ORCID BLOCKED (extraction):** live Works header not extractable 23 Dec; baseline Works 40 stands, newest dated entry visible 2026-12-20, none dated 22–23 Dec; search snippet Works (37) is crawl lag.
+- **DataCite/Zenodo BLOCKED today:** DataCite "Outerprise" total query timed out and Commons returned 429 (baseline 83 Works / creator facet 80 unverified today); Zenodo record pages returned 403 (files/views/downloads NOT_RUN today, records not claimed dead). Individual DOIs 10.5281/zenodo.25533752, 10.5281/zenodo.25493058, 10.5281/zenodo.25421520 verified findable in DataCite, creator Jones, Vince.
+- **Semantic Scholar BLOCKED:** still not indexed (0 results for Outerprise / Entercation / Vince Jones author 23 Dec; wrong-person author 40625614 not claimed; support reply awaited).
+- **NIST:** no public posting/disposition of the 19 Dec SI RMF 2.0 / SP 2400-801 comments found 23 Dec (site:nist.gov Entercation/Outerprise no results); not a titled NIST contributor.
+- **AEO/GEO:** 6/6 coined-term queries land on Vince/Outerprise first, unchanged; generic "Vince Jones" MISMATCH stands. New human recognition/citations by name: none found since 22 Dec; adoption NOT_RUN, 0 new public evidence. Infrastructure indexing is not human recognition or endorsement.
