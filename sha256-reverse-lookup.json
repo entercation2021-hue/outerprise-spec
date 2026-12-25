@@ -159,6 +159,16 @@
     "revision": "draft-jones-handoff-lifecycle-00",
     "url": "https://www.ietf.org/archive/id/draft-jones-handoff-lifecycle-00.xml"
   },
+  "1fd4f09dd7f876175d9e6a3ab3b69939e4302bde661701cdafef2227c6b2848a": {
+    "artifact": "draft-jones-detached-ml-dsa-87-migration-receipts-00.xml",
+    "bytes": 19212,
+    "doi": [],
+    "family": "draft-jones-detached-ml-dsa-87-migration-receipts",
+    "repository": "IETF archive / Datatracker",
+    "revision": "draft-jones-detached-ml-dsa-87-migration-receipts-00",
+    "url": "https://www.ietf.org/archive/id/draft-jones-detached-ml-dsa-87-migration-receipts-00.xml",
+    "zenodo_instances": []
+  },
   "2453065384353bfb2f55776e368efc55fd1a1ed174fab056ace010d004f8ec1d": {
     "artifact": "draft-jones-outerprise-handshake-00.xml",
     "bytes": 17426,
@@ -1242,6 +1252,16 @@
         "verdict": "MATCH"
       }
     ]
+  },
+  "c9b02962c11d51c540889f3475313e83be5824208ea81514e92f7345e832bb4d": {
+    "artifact": "draft-jones-detached-ml-dsa-87-migration-receipts-00.txt",
+    "bytes": 21791,
+    "doi": [],
+    "family": "draft-jones-detached-ml-dsa-87-migration-receipts",
+    "repository": "IETF archive / Datatracker",
+    "revision": "draft-jones-detached-ml-dsa-87-migration-receipts-00",
+    "url": "https://www.ietf.org/archive/id/draft-jones-detached-ml-dsa-87-migration-receipts-00.txt",
+    "zenodo_instances": []
   },
   "ce23f02d3209a6ff93d0067308db41524b37ed43850b3917a3d489301306776e": {
     "artifact": "draft-jones-detached-evidence-handoffs-02.xml",
