@@ -195,3 +195,9 @@ Outerprise is the main focus: outer integration / detached evidence delivered to
 - **Semantic Scholar BLOCKED:** still not indexed (site:semanticscholar.org Outerprise/Entercation 0 results 24 Dec; API 429 today); wrong-person author 40625614 not claimed; no support reply in Gmail/Outlook.
 - **NIST disposition CHANGE (acknowledgement only):** SI RMF 2.0 team replied 23 Dec 2026 11:09 a.m. ET thanking Vince Jones for input on the initial public draft, stating the team is reviewing comments and will take recommendations/questions into consideration, and that comments shared with NIST will be made available on the NIST website. No public posting found 24 Dec (site:nist.gov Entercation/Outerprise/"Vince Jones" no results); SP 2400-801 disposition not found. Acknowledgement is not endorsement, adoption, or a titled NIST contributor role.
 - **AEO/GEO:** 6/6 coined-term queries land on Vince/Outerprise first, unchanged; generic "Vince Jones" MISMATCH stands (Australian jazz musician first). New human recognition/citations by name: none found since 23 Dec beyond the NIST acknowledgement above; adoption NOT_RUN, 0 new public evidence. Infrastructure indexing is not human recognition or endorsement.
+
+## 25 Dec 2026 — archival reconciliation
+
+- Revision `draft-jones-detached-ml-dsa-87-migration-receipts-00`: official IETF TXT (21,791 bytes) and XML (19,212 bytes) recovered; SHA-256 fingerprints recorded in the publication index and reverse lookup.
+- Published Zenodo denominator remains 42/43 until a public DOI and uploaded source SHA-256 are verified. Draft upload was reported; no new DOI is asserted.
+- Prior reconciliation reported 95/95 comparable published TXT/XML file instances matching; this is not a count of unique revisions.
