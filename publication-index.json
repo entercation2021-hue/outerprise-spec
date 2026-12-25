@@ -333,10 +333,16 @@
       "family_url": "https://datatracker.ietf.org/doc/draft-jones-detached-ml-dsa-87-migration-receipts/",
       "frozen_url": "https://datatracker.ietf.org/doc/draft-jones-detached-ml-dsa-87-migration-receipts/00/",
       "zenodo_dois": [],
-      "zenodo_status": "none - Datatracker-only, verified 2026-12-21",
-      "archive_txt_sha256": null,
-      "archive_xml_sha256": null,
-      "archive_hash_status": "PENDING verification from IETF archive"
+      "zenodo_status": "No published DOI verified; draft upload reported 2026-12-25",
+      "archive_txt_sha256": "c9b02962c11d51c540889f3475313e83be5824208ea81514e92f7345e832bb4d",
+      "archive_xml_sha256": "1fd4f09dd7f876175d9e6a3ab3b69939e4302bde661701cdafef2227c6b2848a",
+      "archive_hash_status": "IETF source SHA-256 recorded 2026-12-25; Zenodo staged copy SHA-256 not independently verified",
+      "archive_txt_url": "https://www.ietf.org/archive/id/draft-jones-detached-ml-dsa-87-migration-receipts-00.txt",
+      "txt_bytes": 21791,
+      "txt_sha256": "c9b02962c11d51c540889f3475313e83be5824208ea81514e92f7345e832bb4d",
+      "archive_xml_url": "https://www.ietf.org/archive/id/draft-jones-detached-ml-dsa-87-migration-receipts-00.xml",
+      "xml_bytes": 19212,
+      "xml_sha256": "1fd4f09dd7f876175d9e6a3ab3b69939e4302bde661701cdafef2227c6b2848a"
     },
     {
       "family": "draft-jones-detached-ml-dsa-87-migration-receipts",
