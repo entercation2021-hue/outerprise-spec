@@ -185,7 +185,7 @@ Outerprise is the main focus: outer integration / detached evidence delivered to
 - **NIST:** no public posting/disposition of the 19 Dec SI RMF 2.0 / SP 2400-801 comments found 23 Dec (site:nist.gov Entercation/Outerprise no results); not a titled NIST contributor.
 - **AEO/GEO:** 6/6 coined-term queries land on Vince/Outerprise first, unchanged; generic "Vince Jones" MISMATCH stands. New human recognition/citations by name: none found since 22 Dec; adoption NOT_RUN, 0 new public evidence. Infrastructure indexing is not human recognition or endorsement.
 
-## 24 Dec 2026 — daily indexing check (current)
+## 24 Dec 2026 — daily indexing check (superseded by 25 Dec section below)
 
 - **OpenAlex MATCH unchanged:** A5160989399 32 works / 11 citations, ORCID-linked, h-index 1, i10-index 0, record updated 23 Dec 2026. Cited-by 11 is an OpenAlex count, not verified human citation.
 - **DataCite CHANGE explained:** query "Outerprise" 85 Works (was 83 baseline 22 Dec; total BLOCKED 23 Dec). Newest created records are the college white-paper concept/version pair 10.5281/zenodo.25533751 / 10.5281/zenodo.25533752, created 22 Dec 2026 — the +2 is that pair now indexed; no new DOI created since 22 Dec.
@@ -195,3 +195,25 @@ Outerprise is the main focus: outer integration / detached evidence delivered to
 - **Semantic Scholar BLOCKED:** still not indexed (site:semanticscholar.org Outerprise/Entercation 0 results 24 Dec; API 429 today); wrong-person author 40625614 not claimed; no support reply in Gmail/Outlook.
 - **NIST disposition CHANGE (acknowledgement only):** SI RMF 2.0 team replied 23 Dec 2026 11:09 a.m. ET thanking Vince Jones for input on the initial public draft, stating the team is reviewing comments and will take recommendations/questions into consideration, and that comments shared with NIST will be made available on the NIST website. No public posting found 24 Dec (site:nist.gov Entercation/Outerprise/"Vince Jones" no results); SP 2400-801 disposition not found. Acknowledgement is not endorsement, adoption, or a titled NIST contributor role.
 - **AEO/GEO:** 6/6 coined-term queries land on Vince/Outerprise first, unchanged; generic "Vince Jones" MISMATCH stands (Australian jazz musician first). New human recognition/citations by name: none found since 23 Dec beyond the NIST acknowledgement above; adoption NOT_RUN, 0 new public evidence. Infrastructure indexing is not human recognition or endorsement.
+
+## 25 Dec 2026 — daily indexing check (superseded by 26 Dec section below)
+
+- **OpenAlex MATCH unchanged:** A5160989399 32 works / 11 citations, ORCID-linked, h-index 1, i10-index 0, record updated 23 Dec 2026. Cited-by 11 is an OpenAlex count, not verified human citation.
+- **DataCite MATCH (API) / MISMATCH (Commons UI heading):** API query "Outerprise" meta.total 85 Works; newest pair 10.5281/zenodo.25533751 / 10.5281/zenodo.25533752 created 22 Dec 2026, no DOI created after 22 Dec in sorted results. Commons UI heading showed "81 Works" while its facets summed to 85 — UI heading not used as denominator.
+- **Zenodo MATCH unchanged:** record 25533752, 3 files, 9 views / 9 unique / 0 downloads; record 25493058, 3 files, 9 views / 8 unique / 3 downloads. Views/downloads are infrastructure counts, not human recognition, endorsement, or adoption.
+- **Datatracker MATCH:** Active Internet-Drafts (25), Expired (0), Replaced (0), RFCs (0), crawled 25 Dec 2026; denominator unchanged 25 families / 43 Datatracker revisions / 42 Zenodo-listed revisions (25/43/42).
+- **ORCID:** Works 40 baseline stands, newest dated work 2026-12-20, none dated 22–25 Dec visible; search snippet Works (37) is crawl lag (crawled 8 days before 25 Dec). Denominators not blended.
+- **Semantic Scholar BLOCKED/not indexed:** site search 0 for Outerprise/Entercation; Semantic Scholar web search returned only unrelated results (Outerprise 1 unrelated 2002 paper, Entercation 3 unrelated, ORCID 0009-0008-6712-8136 no papers); wrong-person author 40625614 not claimed; no support reply in Gmail/Outlook (last 14 Dec acknowledgement).
+- **NIST:** no public nist.gov posting found 25 Dec (NIST site search: Outerprise, Entercation, "Vince Jones" — no results each); 23 Dec SI RMF 2.0 acknowledgement stands, SP 2400-801 disposition not found. Acknowledgement is not endorsement, adoption, or a titled NIST contributor role.
+- **AEO/GEO:** 6/6 coined-term queries land on Vince/Outerprise first, unchanged; generic "Vince Jones" MISMATCH stands (Australian jazz musician first). New human recognition/citations by name: none found since 24 Dec; adoption NOT_RUN, 0 new public evidence. Infrastructure indexing is not human recognition or endorsement.
+
+## 26 Dec 2026 — daily indexing check (current)
+
+- **OpenAlex MATCH unchanged:** A5160989399 32 works / 11 citations, ORCID-linked, h-index 1, i10-index 0, record updated 23 Dec 2026. Cited-by 11 is an OpenAlex count, not verified human citation.
+- **DataCite MATCH (API):** query "Outerprise" meta.total 85 Works; newest pair 10.5281/zenodo.25533752 / 10.5281/zenodo.25533751 created 22 Dec 2026, no DOI created after 22 Dec in sorted results. Commons UI heading NOT_RUN 26 Dec (25 Dec heading 81 vs API/facets 85 not re-verified).
+- **Zenodo CHANGE (metrics only):** record 25533752, 3 files, 10 views / 6 downloads (was 9 views / 9 unique / 0 downloads 25 Dec; unique views not shown on page 26 Dec). Record 25493058, 3 files, 9 views / 7 downloads (was 9 / 8 unique / 3; unique not shown 26 Dec). Views/downloads are infrastructure counts, not human recognition, endorsement, or adoption.
+- **Datatracker MATCH:** Active Internet-Drafts (25), Expired (0), Replaced (0), RFCs (0), crawled 26 Dec 2026; denominator unchanged 25 families / 43 Datatracker revisions / 42 Zenodo-listed revisions (25/43/42).
+- **ORCID:** Works 40 baseline stands; live Works count BLOCKED in extraction 26 Dec, newest dated work 2026-12-20, none dated 22–26 Dec visible; search snippet Works (37) is crawl lag (9 days). Denominators not blended.
+- **Semantic Scholar BLOCKED/not indexed:** site:semanticscholar.org Outerprise/Entercation 0 results; no correct Vince Jones author/paper found; wrong-person author 40625614 not claimed; no support reply in Gmail/Outlook (last 14 Dec acknowledgement).
+- **NIST:** no public posting found 26 Dec (site:nist.gov Outerprise / Entercation / "Vince Jones" — 0 results each); 23 Dec SI RMF 2.0 acknowledgement stands, SP 2400-801 disposition not found. Acknowledgement is not endorsement, adoption, or a titled NIST contributor role.
+- **AEO/GEO:** 6/6 coined-term queries land on Vince/Outerprise first, unchanged; generic "Vince Jones" MISMATCH stands (Australian jazz musician first). New human recognition/citations by name: none found since 25 Dec; adoption NOT_RUN, 0 new public evidence. Infrastructure indexing is not human recognition or endorsement.
