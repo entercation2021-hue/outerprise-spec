@@ -201,3 +201,11 @@ Outerprise is the main focus: outer integration / detached evidence delivered to
 - Revision `draft-jones-detached-ml-dsa-87-migration-receipts-00`: official IETF TXT (21,791 bytes) and XML (19,212 bytes) recovered; SHA-256 fingerprints recorded in the publication index and reverse lookup.
 - Published Zenodo denominator remains 42/43 until a public DOI and uploaded source SHA-256 are verified. Draft upload was reported; no new DOI is asserted.
 - Prior reconciliation reported 95/95 comparable published TXT/XML file instances matching; this is not a count of unique revisions.
+
+## 27 Dec 2026 — archival reconciliation
+
+- [Publication index](publication-index.json): 26 Datatracker families and 48 known exact revisions across the two profile URLs; 42 revisions have published Zenodo DOI mappings. No new DOI assigned publicly in this check.
+- Exact-source links: [Figure-Eight -00](https://datatracker.ietf.org/doc/draft-jones-outerprise-figure-eight/00/), [Cryptric -02](https://datatracker.ietf.org/doc/draft-jones-cryptric/02/), [Cryptric -03](https://datatracker.ietf.org/doc/draft-jones-cryptric/03/), [CCUV -01](https://datatracker.ietf.org/doc/draft-jones-cryptric-ccuv/01/) and [CCUV -02](https://datatracker.ietf.org/doc/draft-jones-cryptric-ccuv/02/). Both official TXT and XML files were retrieved for all five revisions. See the [SHA-256 reverse lookup](sha256-reverse-lookup.json).
+- 90 published Zenodo TXT/XML copies matched fresh official source bytes. Five further Zenodo copies matched previously recorded IETF SHA-256 values, but fresh official byte retrieval was blocked for those five. Two PDF derivatives are outside the TXT/XML comparison.
+- Figure-Eight -00, Cryptric -02, and CCUV -01 are saved as unpublished Zenodo drafts. Cryptric -03 and CCUV -02 await their respective predecessor version drafts. Migration receipts -00 also has an unpublished deposit. Cite public Datatracker revisions until the version DOIs are public.
+- [Public ORCID](https://orcid.org/0009-0008-6712-8136): 43 work groups observed. DOI resolution, creator identity and byte equivalence are separate checks.
