@@ -272,6 +272,15 @@
     "revision": "draft-jones-cmail-evidence-crosswalk-00",
     "url": "https://www.ietf.org/archive/id/draft-jones-cmail-evidence-crosswalk-00.xml"
   },
+  "3725a4c1c067f50335cc523418450c138b77f10872d41562d73b6c65c3fd0b11": {
+    "artifact": "draft-jones-cryptric-ccuv-01.xml",
+    "bytes": 15038,
+    "doi": [],
+    "family": "draft-jones-cryptric-ccuv",
+    "repository": "IETF archive / Datatracker",
+    "revision": "draft-jones-cryptric-ccuv-01",
+    "url": "https://www.ietf.org/archive/id/draft-jones-cryptric-ccuv-01.xml"
+  },
   "373633d44456310ab4f6ad5852e83d91c80fddf1e4a5a48d17559abdbfa4414b": {
     "artifact": "draft-jones-detached-evidence-handoffs-00.txt",
     "bytes": 21747,
@@ -331,6 +340,15 @@
       }
     ]
   },
+  "39f0375f4a18d5851c438d7edf8febfef5b8ab5931306626fef59dcaec18ad85": {
+    "artifact": "draft-jones-outerprise-figure-eight-00.xml",
+    "bytes": 20452,
+    "doi": [],
+    "family": "draft-jones-outerprise-figure-eight",
+    "repository": "IETF archive / Datatracker",
+    "revision": "draft-jones-outerprise-figure-eight-00",
+    "url": "https://www.ietf.org/archive/id/draft-jones-outerprise-figure-eight-00.xml"
+  },
   "3c0ba84e7886a5c01321257be4f9979319fbd47448e5a4cde8b02b8f54272308": {
     "artifact": "draft-jones-scitt-dual-receipt-01.txt",
     "bytes": 66631,
@@ -357,6 +375,15 @@
       }
     ]
   },
+  "3c84218421f0cdd753884bc04f573e8ee1d5301af711bf9d1f1362a5e9eecb5a": {
+    "artifact": "draft-jones-cryptric-ccuv-02.txt",
+    "bytes": 14764,
+    "doi": [],
+    "family": "draft-jones-cryptric-ccuv",
+    "repository": "IETF archive / Datatracker",
+    "revision": "draft-jones-cryptric-ccuv-02",
+    "url": "https://www.ietf.org/archive/id/draft-jones-cryptric-ccuv-02.txt"
+  },
   "3ee7cb519bea70e2639e526cda93c2bb8bb9b581b231c118e420cf3f2d5e9497": {
     "artifact": "draft-jones-outerprise-paper-api-00.xml",
     "bytes": 20486,
@@ -375,6 +402,24 @@
         "verdict": "MATCH"
       }
     ]
+  },
+  "404a7bd0c2bace017683f159a1968559e4cc26f9c952c988a71b46611fff64ef": {
+    "artifact": "draft-jones-cryptric-ccuv-02.xml",
+    "bytes": 14569,
+    "doi": [],
+    "family": "draft-jones-cryptric-ccuv",
+    "repository": "IETF archive / Datatracker",
+    "revision": "draft-jones-cryptric-ccuv-02",
+    "url": "https://www.ietf.org/archive/id/draft-jones-cryptric-ccuv-02.xml"
+  },
+  "45db7fe19ad4aa7a8e3e6b6cc2bf98c5f49f09b6918b34cde3149212a833e2a6": {
+    "artifact": "draft-jones-cryptric-ccuv-01.txt",
+    "bytes": 15401,
+    "doi": [],
+    "family": "draft-jones-cryptric-ccuv",
+    "repository": "IETF archive / Datatracker",
+    "revision": "draft-jones-cryptric-ccuv-01",
+    "url": "https://www.ietf.org/archive/id/draft-jones-cryptric-ccuv-01.txt"
   },
   "468b70609f4ecd03e8dd463df2b1eb14ff8a43abef4a16af58e56903bcf701f8": {
     "artifact": "draft-jones-outerprise-handshake-01.txt",
@@ -479,6 +524,15 @@
       }
     ]
   },
+  "575c05a5e81c8362a8416d4df34e11ac6038d053b5b6ea1b09063bac596af10d": {
+    "artifact": "draft-jones-outerprise-figure-eight-00.txt",
+    "bytes": 22544,
+    "doi": [],
+    "family": "draft-jones-outerprise-figure-eight",
+    "repository": "IETF archive / Datatracker",
+    "revision": "draft-jones-outerprise-figure-eight-00",
+    "url": "https://www.ietf.org/archive/id/draft-jones-outerprise-figure-eight-00.txt"
+  },
   "5993b3e9737c080345a494f37941e5b5f40201c955096dc74668570645c63492": {
     "artifact": "draft-jones-outerprise-composition-00.txt",
     "bytes": 13362,
@@ -516,6 +570,15 @@
         "verdict": "MATCH"
       }
     ]
+  },
+  "6122c8d1ca82fae6f0aee74298b84036ff4649734fec45a541b02caeb8438f0e": {
+    "artifact": "draft-jones-cryptric-03.txt",
+    "bytes": 12777,
+    "doi": [],
+    "family": "draft-jones-cryptric",
+    "repository": "IETF archive / Datatracker",
+    "revision": "draft-jones-cryptric-03",
+    "url": "https://www.ietf.org/archive/id/draft-jones-cryptric-03.txt"
   },
   "6759b883791deb7edbbe3a935e0a6c1ae1b0940dfd1642593afef205039e1bc4": {
     "artifact": "draft-jones-taylor-cose-merkle-reproduction-00.xml",
@@ -1253,6 +1316,15 @@
       }
     ]
   },
+  "c5a27d4f02dafc49a491b70c45606955a5cd8476eb87a5db4728a79f6a1f3c95": {
+    "artifact": "draft-jones-cryptric-02.txt",
+    "bytes": 14966,
+    "doi": [],
+    "family": "draft-jones-cryptric",
+    "repository": "IETF archive / Datatracker",
+    "revision": "draft-jones-cryptric-02",
+    "url": "https://www.ietf.org/archive/id/draft-jones-cryptric-02.txt"
+  },
   "c9b02962c11d51c540889f3475313e83be5824208ea81514e92f7345e832bb4d": {
     "artifact": "draft-jones-detached-ml-dsa-87-migration-receipts-00.txt",
     "bytes": 21791,
@@ -1358,6 +1430,15 @@
       }
     ]
   },
+  "d8daf7a0d117b5a8a0bca778ac587a018351fd76528318c3df50307c3c63e709": {
+    "artifact": "draft-jones-cryptric-03.xml",
+    "bytes": 12671,
+    "doi": [],
+    "family": "draft-jones-cryptric",
+    "repository": "IETF archive / Datatracker",
+    "revision": "draft-jones-cryptric-03",
+    "url": "https://www.ietf.org/archive/id/draft-jones-cryptric-03.xml"
+  },
   "d9410c82419281ae98a9d0ea3ec56e5835e2bfd9a507fd02b20c8d124b898643": {
     "artifact": "draft-jones-scitt-pqc-migration-01.txt",
     "bytes": 15317,
@@ -1436,6 +1517,15 @@
         "verdict": "MATCH"
       }
     ]
+  },
+  "eace5d2721ee0179389a07af562f230848b521ead0bc4047cd7e161945a27925": {
+    "artifact": "draft-jones-cryptric-02.xml",
+    "bytes": 14829,
+    "doi": [],
+    "family": "draft-jones-cryptric",
+    "repository": "IETF archive / Datatracker",
+    "revision": "draft-jones-cryptric-02",
+    "url": "https://www.ietf.org/archive/id/draft-jones-cryptric-02.xml"
   },
   "f0215f371f436183fbcd349cfdb8e750d8e317d631f1a1f4fe4a034179ac1d2b": {
     "artifact": "draft-jones-cmail-evidence-crosswalk-00.txt",
