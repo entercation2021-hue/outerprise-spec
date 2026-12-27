@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21",
+  "generated": "2026-12-27",
   "author": {
     "name": "Vince Jones",
     "orcid": "0009-0008-6712-8136",
@@ -8,19 +8,24 @@
     "github": "https://github.com/entercation2021-hue/outerprise-spec"
   },
   "counts": {
-    "draft_families": 25,
-    "exact_revisions": 43,
+    "draft_families": 26,
+    "exact_revisions": 48,
     "zenodo_concepts": 32,
     "zenodo_version_dois": 51,
     "zenodo_files": 131,
-    "revisions_without_zenodo": 1,
-    "orcid_work_groups": 39,
-    "datatracker_revisions": 43,
+    "revisions_without_zenodo": 6,
+    "orcid_work_groups": 43,
+    "datatracker_revisions": 48,
     "zenodo_listed_revisions": 42,
     "zenodo_files_status": "pending enumeration of September 29 record; prior count 131 before this deposit, not incremented without file list"
   },
   "revisions_without_zenodo": [
-    "draft-jones-detached-ml-dsa-87-migration-receipts-00"
+    "draft-jones-cryptric-02",
+    "draft-jones-cryptric-03",
+    "draft-jones-cryptric-ccuv-01",
+    "draft-jones-cryptric-ccuv-02",
+    "draft-jones-detached-ml-dsa-87-migration-receipts-00",
+    "draft-jones-outerprise-figure-eight-00"
   ],
   "revisions": [
     {
@@ -777,6 +782,91 @@
       "local_txt_sha256": "a477162b8429bfa811ad4a020a952e648ff7bc5f55cfb1979e5c6eee14d001b3",
       "zenodo_concept_doi": "10.5281/zenodo.25493057",
       "zenodo_record_url": "https://zenodo.org/records/25493058"
+    },
+    {
+      "family": "draft-jones-cryptric",
+      "revision": "draft-jones-cryptric-02",
+      "rev": "02",
+      "title": "Cryptric: Cryptographic Work Measurement and Handoff Settlement",
+      "source_document_date": "2026-12-25",
+      "family_url": "https://datatracker.ietf.org/doc/draft-jones-cryptric/",
+      "frozen_url": "https://datatracker.ietf.org/doc/draft-jones-cryptric/02/",
+      "zenodo_dois": [],
+      "zenodo_status": "Unpublished Zenodo version draft confirmed 2026-12-27; archive TXT/XML MD5 matches Zenodo draft file checksums; public DOI pending.",
+      "archive_txt_url": "https://www.ietf.org/archive/id/draft-jones-cryptric-02.txt",
+      "txt_bytes": 14966,
+      "txt_sha256": "c5a27d4f02dafc49a491b70c45606955a5cd8476eb87a5db4728a79f6a1f3c95",
+      "archive_xml_url": "https://www.ietf.org/archive/id/draft-jones-cryptric-02.xml",
+      "xml_bytes": 14829,
+      "xml_sha256": "eace5d2721ee0179389a07af562f230848b521ead0bc4047cd7e161945a27925"
+    },
+    {
+      "family": "draft-jones-cryptric",
+      "revision": "draft-jones-cryptric-03",
+      "rev": "03",
+      "title": "Cryptric: Cryptographic Work Measurement and Handoff Events",
+      "source_document_date": "2026-12-26",
+      "family_url": "https://datatracker.ietf.org/doc/draft-jones-cryptric/",
+      "frozen_url": "https://datatracker.ietf.org/doc/draft-jones-cryptric/03/",
+      "zenodo_dois": [],
+      "zenodo_status": "Official source recovered; Zenodo successor pending existing unpublished predecessor; no public DOI verified.",
+      "archive_txt_url": "https://www.ietf.org/archive/id/draft-jones-cryptric-03.txt",
+      "txt_bytes": 12777,
+      "txt_sha256": "6122c8d1ca82fae6f0aee74298b84036ff4649734fec45a541b02caeb8438f0e",
+      "archive_xml_url": "https://www.ietf.org/archive/id/draft-jones-cryptric-03.xml",
+      "xml_bytes": 12671,
+      "xml_sha256": "d8daf7a0d117b5a8a0bca778ac587a018351fd76528318c3df50307c3c63e709"
+    },
+    {
+      "family": "draft-jones-cryptric-ccuv",
+      "revision": "draft-jones-cryptric-ccuv-01",
+      "rev": "01",
+      "title": "Cryptric Compute Unit Velocity and Lifecycle Measurement",
+      "source_document_date": "2026-12-25",
+      "family_url": "https://datatracker.ietf.org/doc/draft-jones-cryptric-ccuv/",
+      "frozen_url": "https://datatracker.ietf.org/doc/draft-jones-cryptric-ccuv/01/",
+      "zenodo_dois": [],
+      "zenodo_status": "Unpublished Zenodo version draft confirmed 2026-12-27; archive TXT/XML MD5 matches Zenodo draft file checksums; public DOI pending.",
+      "archive_txt_url": "https://www.ietf.org/archive/id/draft-jones-cryptric-ccuv-01.txt",
+      "txt_bytes": 15401,
+      "txt_sha256": "45db7fe19ad4aa7a8e3e6b6cc2bf98c5f49f09b6918b34cde3149212a833e2a6",
+      "archive_xml_url": "https://www.ietf.org/archive/id/draft-jones-cryptric-ccuv-01.xml",
+      "xml_bytes": 15038,
+      "xml_sha256": "3725a4c1c067f50335cc523418450c138b77f10872d41562d73b6c65c3fd0b11"
+    },
+    {
+      "family": "draft-jones-cryptric-ccuv",
+      "revision": "draft-jones-cryptric-ccuv-02",
+      "rev": "02",
+      "title": "Cryptric Compute Unit Velocity and Lifecycle Measurement",
+      "source_document_date": "2026-12-26",
+      "family_url": "https://datatracker.ietf.org/doc/draft-jones-cryptric-ccuv/",
+      "frozen_url": "https://datatracker.ietf.org/doc/draft-jones-cryptric-ccuv/02/",
+      "zenodo_dois": [],
+      "zenodo_status": "Official source recovered; Zenodo successor pending existing unpublished predecessor; no public DOI verified.",
+      "archive_txt_url": "https://www.ietf.org/archive/id/draft-jones-cryptric-ccuv-02.txt",
+      "txt_bytes": 14764,
+      "txt_sha256": "3c84218421f0cdd753884bc04f573e8ee1d5301af711bf9d1f1362a5e9eecb5a",
+      "archive_xml_url": "https://www.ietf.org/archive/id/draft-jones-cryptric-ccuv-02.xml",
+      "xml_bytes": 14569,
+      "xml_sha256": "404a7bd0c2bace017683f159a1968559e4cc26f9c952c988a71b46611fff64ef"
+    },
+    {
+      "family": "draft-jones-outerprise-figure-eight",
+      "revision": "draft-jones-outerprise-figure-eight-00",
+      "rev": "00",
+      "title": "Outerprise Figure-Eight: Detached Cryptographic Transportation, Identity Continuity, and Authenticated Return Handoffs",
+      "source_document_date": "2026-12-26",
+      "family_url": "https://datatracker.ietf.org/doc/draft-jones-outerprise-figure-eight/",
+      "frozen_url": "https://datatracker.ietf.org/doc/draft-jones-outerprise-figure-eight/00/",
+      "zenodo_dois": [],
+      "zenodo_status": "Unpublished Zenodo draft saved 2026-12-27; both Zenodo file MD5 checksums match official source; no public DOI.",
+      "archive_txt_url": "https://www.ietf.org/archive/id/draft-jones-outerprise-figure-eight-00.txt",
+      "txt_bytes": 22544,
+      "txt_sha256": "575c05a5e81c8362a8416d4df34e11ac6038d053b5b6ea1b09063bac596af10d",
+      "archive_xml_url": "https://www.ietf.org/archive/id/draft-jones-outerprise-figure-eight-00.xml",
+      "xml_bytes": 20452,
+      "xml_sha256": "39f0375f4a18d5851c438d7edf8febfef5b8ab5931306626fef59dcaec18ad85"
     }
   ],
   "zenodo_records": [
@@ -4114,5 +4204,21 @@
     "verified": "2026-12-21",
     "september29_doi": "10.5281/zenodo.25493058",
     "duplicate": false
+  },
+  "reconciliation_2026_12_27": {
+    "scope": "Two Datatracker profile URLs returned the same 26 families. Public ORCID work groups counted live. Zenodo aggregate corpus totals retained from prior checkpoint; scoped revision records checked separately.",
+    "public_zenodo_records_checked": 43,
+    "published_revisions_with_mapped_zenodo": 42,
+    "published_txt_xml_direct_match": 90,
+    "published_txt_xml_source_retrieval_blocked": 5,
+    "published_zenodo_file_sha256_matches_prior_index_for_blocked_source": 5,
+    "published_txt_xml_observed_mismatch": 0,
+    "metadata_review": [
+      {
+        "doi": "10.5281/zenodo.24822939",
+        "issue": "Published metadata declares MIT; check whether scope applies to code only and preserve IETF document notices. Existing relation points to exact IETF TXT.",
+        "proposed_datatracker_relation": "https://datatracker.ietf.org/doc/draft-jones-scitt-pqc-migration/01/"
+      }
+    ]
   }
 }
