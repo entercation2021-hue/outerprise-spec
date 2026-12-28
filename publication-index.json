@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27",
+  "generated": "2026-12-28",
   "author": {
     "name": "Vince Jones",
     "orcid": "0009-0008-6712-8136",
@@ -4456,5 +4456,32 @@
     "description": "Six revisions with no public Zenodo deposit found, consistent with 48-42=6; unpublished draft existence NOT_RUN."
   },
   "frozen_manifest": "frozen-input-manifest-2026-12-27.json",
-  "verification_procedure": "verify_crosswalk.py"
+  "verification_procedure": "verify_crosswalk.py",
+  "daily_check_2026_12_28": {
+    "date": "2026-12-28",
+    "denominators_never_blended": "26/48/42 corpus; ORCID 44 groups/64 summaries; OpenAlex 32/11; DataCite 85",
+    "datatracker": "MATCH Active 26 Expired 0 Replaced 0 RFCs 0; latest rev all 26 families matches index; 48 revisions; earliest expiry 2027-05-21",
+    "datacite": "MATCH total 85 descriptions 85/85 newest 10.5281/zenodo.25533752/25533751 created 2026-12-22",
+    "zenodo_metrics": {
+      "25533752": {
+        "files": 3,
+        "views": 12,
+        "downloads": 15
+      },
+      "25493058": {
+        "files": 3,
+        "views": 12,
+        "downloads": 10
+      }
+    },
+    "six_revisions_public_deposit": "0/6 found DataCite+Zenodo public; unpublished drafts NOT_RUN",
+    "orcid": "MATCH 44 groups/64 summaries; 43 DOIs 43/43 in DataCite; short-description 58/64; citation 33/64; gaps BLOCKED signed-in write",
+    "openalex": "MATCH 32/11 ORCID-linked h1 i10 0 affiliations empty; works list HTTP 429 hard stop DOI comparison NOT_RUN",
+    "crunchbase": "identity MATCH connector; long About not exposed BLOCKED/NOT_RUN via connector; signed-out NOT_RUN; 100% not confirmed",
+    "semantic_scholar": "BLOCKED HTTP 429 hard stop; site search 0; not indexed; 40625614 not claimed",
+    "github_descriptions": "48/48 revisions 52/52 zenodo records top/author/CITATION/.zenodo present",
+    "aeo_geo": "coined 6/6 MATCH; generic Vince Jones MISMATCH stands",
+    "nist_recognition": "no NIST posting found; no new human recognition; adoption NOT_RUN",
+    "app": "synopsis only untouched"
+  }
 }
