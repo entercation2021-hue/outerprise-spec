@@ -1,0 +1,146 @@
+{
+  "verifier": "node-independent-v1",
+  "synthetic": true,
+  "production_key": false,
+  "checks": [
+    {
+      "id": "V1",
+      "result": "MATCH",
+      "detail": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad"
+    },
+    {
+      "id": "V2",
+      "result": "MATCH",
+      "detail": ""
+    },
+    {
+      "id": "V3",
+      "result": "MATCH",
+      "detail": "2cf24dba5fb0a30e26e83b2ac5b9e29e1b161e5c1fa7425e73043362938b9824"
+    },
+    {
+      "id": "V4",
+      "result": "MATCH",
+      "detail": ""
+    },
+    {
+      "id": "V5",
+      "result": "MATCH",
+      "detail": ""
+    },
+    {
+      "id": "V6",
+      "result": "MATCH",
+      "detail": ""
+    },
+    {
+      "id": "V7",
+      "result": "MATCH",
+      "detail": ""
+    },
+    {
+      "id": "V8",
+      "result": "MATCH",
+      "detail": ""
+    },
+    {
+      "id": "V9",
+      "result": "MATCH",
+      "detail": ""
+    },
+    {
+      "id": "V10-digest",
+      "result": "MATCH",
+      "detail": ""
+    },
+    {
+      "id": "V10-full-binding",
+      "result": "MATCH",
+      "detail": ""
+    },
+    {
+      "id": "return-canonical-deterministic",
+      "result": "MATCH",
+      "detail": "dd16edd37c089519acc059a4f258965709048b4208e482c4d22830002f3f64ed"
+    },
+    {
+      "id": "return-field-order-sensitive",
+      "result": "MATCH",
+      "detail": ""
+    },
+    {
+      "id": "signature-valid",
+      "result": "MATCH",
+      "detail": ""
+    },
+    {
+      "id": "signer-authorized-separate",
+      "result": "MATCH",
+      "detail": ""
+    },
+    {
+      "id": "unauthorized-signer-rejected-even-if-valid",
+      "result": "MATCH",
+      "detail": ""
+    },
+    {
+      "id": "event-new",
+      "result": "MATCH",
+      "detail": ""
+    },
+    {
+      "id": "event-replay-not-new",
+      "result": "MATCH",
+      "detail": ""
+    },
+    {
+      "id": "event-conflict-detected",
+      "result": "MATCH",
+      "detail": ""
+    },
+    {
+      "id": "handoff-count-stable-under-replay",
+      "result": "MATCH",
+      "detail": "handoffs=1 replays=1 conflicts=1"
+    },
+    {
+      "id": "oct-not-delivery-ack-acceptance",
+      "result": "MATCH",
+      "detail": ""
+    },
+    {
+      "id": "tokachi-example-6ccu-3ccuv",
+      "result": "MATCH",
+      "detail": "CCU=6 CCUV=3 illustrative-not-calibrated"
+    },
+    {
+      "id": "replay-delta-zero",
+      "result": "MATCH",
+      "detail": "ΔW=0 ΔCCUV=0 on replay (no new original work)"
+    },
+    {
+      "id": "merkle-continuity-0..64",
+      "result": "MATCH",
+      "detail": ""
+    },
+    {
+      "id": "closure-J-derived",
+      "result": "MATCH",
+      "detail": ""
+    },
+    {
+      "id": "closure-F-derived-no-compensation",
+      "result": "MATCH",
+      "detail": ""
+    },
+    {
+      "id": "manifest-revision-count-48",
+      "result": "MATCH",
+      "detail": "revisions=48"
+    }
+  ],
+  "summary": "27/27 MATCH",
+  "manifestNote": "manifest revisions=48",
+  "return_canonical_sha256": "dd16edd37c089519acc059a4f258965709048b4208e482c4d22830002f3f64ed",
+  "return_canonical_bytes": 398
+}
