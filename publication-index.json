@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30",
+ "generated": "2026-12-31",
  "author": {
   "name": "Vince Jones",
   "orcid": "0009-0008-6712-8136",
@@ -29,8 +29,8 @@
   "openalex_citations": 11,
   "datacite_outerprise_works": 85,
   "datacite_descriptions_present": 85,
-  "denominators_never_blended": "26/48/42 corpus; ORCID 44 groups/64 summaries; OpenAlex 32/11; DataCite 85 — separate denominators, never combined",
-  "datacite_relationship": "85 DataCite Works = 52 Zenodo version DOIs in zenodo_records + 33 concept DOIs; 42/48 revisions linked to Zenodo (43 unique linked version DOIs, 58 revision-DOI links); 9 version records not revision-linked (8 earlier + college 25533752)"
+  "denominators_never_blended": "26/48/42 corpus; ORCID 44 groups/64 summaries; OpenAlex 32/11; DataCite direct DOI set 85 (query unstable 83 then 82 on 2026-12-31) — separate denominators, never combined",
+  "datacite_relationship": "85 direct-verified DataCite DOIs = 52 Zenodo version DOIs in zenodo_records + 33 concept DOIs; DataCite query Outerprise returned 83 then 82 on 2026-12-31 (missing concept DOIs 24415157, 24415161, 25203806 on second pull, each findable direct with description); 42/48 revisions linked to Zenodo (43 unique linked version DOIs, 58 revision-DOI links); 9 version records not revision-linked (8 earlier + college 25533752)"
  },
  "revisions_without_zenodo": [
   "draft-jones-cryptric-02",
@@ -4340,28 +4340,29 @@
   "work_summaries": 64,
   "short_description_present": "58/64 summaries (38/44 groups on every summary, 6/44 groups on none)",
   "citation_present": "33/64 summaries (32/44 groups with at least one citation, 12/44 groups with none)",
-  "doi_external_ids": "43 unique DOI values, 43/43 present in DataCite 85 set",
-  "verified": "2026-12-27 evening public API audit",
+  "doi_external_ids": "43 unique DOI values, 43/43 in direct-verified DataCite 85-DOI set (42/43 in first 31 Dec query return of 83)",
+  "verified": "2026-12-31 public API audit",
   "description": "ORCID 44 work groups / 64 work summaries for Vince Jones (0009-0008-6712-8136), verified 27 Dec 2026; short-description gaps 6/64 summaries and citation gaps 31/64 summaries remain — filling requires signed-in ORCID write access, BLOCKED in API-only pass. Separate denominator, never blended with 26/48/42."
  },
- "description": "Outerprise specification surface by Vince Jones, Entercation Info Inc.: detached cryptographic evidence, ML-DSA-87 migration receipts, C-Mail evidence crosswalk, identity continuity and authenticated return handoffs. Corpus 26 families / 48 Datatracker revisions / 42 Zenodo-listed revisions (26/48/42) as of 27 Dec 2026, denominators never blended: ORCID 0009-0008-6712-8136 has 44 work groups / 64 work summaries (short-description present 58/64 summaries, citation present 33/64 summaries); OpenAlex A5160989399 has 32 works / 11 citations (32/11), DOI-by-DOI works comparison NOT_RUN after HTTP 429 hard stop; DataCite query Outerprise has 85 Works with descriptions present 85/85. Semantic Scholar BLOCKED (HTTP 429 hard stop) and not indexed on prior verified state; absence is not verification, and wrong-person author 40625614 is not claimed. Six revisions have no public Zenodo deposit found (draft-jones-cryptric-02, draft-jones-cryptric-03, draft-jones-cryptric-ccuv-01, draft-jones-cryptric-ccuv-02, draft-jones-detached-ml-dsa-87-migration-receipts-00, draft-jones-outerprise-figure-eight-00); unpublished Zenodo draft existence is NOT_RUN / not determinable from public APIs. Official IETF archive TXT/XML SHA-256 for those 6 revisions (12 files, all HTTP 200, verified 27 Dec 2026) are recorded in publication-index.json and README.md. Crunchbase About carries 26/48/42, live verified signed-in by parent browser 27 Dec 2026; the Crunchbase connector cannot see the long About text, and signed-out verification is NOT_RUN. App denominator update is synopsis only, app untouched pending Vince authorization. Peer review occurred under SHA-256 linkage; not truth, endorsement, or adoption. Exact limits: ephemeral keys where stated, durable custody NOT_RUN, not production/FIPS/COSE-complete/authorization/acceptance.",
+ "description": "Outerprise specification surface by Vince Jones, Entercation Info Inc.: detached cryptographic evidence, ML-DSA-87 migration receipts, C-Mail evidence crosswalk, identity continuity and authenticated return handoffs. Corpus 26 families / 48 Datatracker revisions / 42 Zenodo-listed revisions (26/48/42) as of 31 Dec 2026, denominators never blended: ORCID 0009-0008-6712-8136 has 44 work groups / 64 work summaries (short-description present 58/64 summaries, citation present 33/64 summaries); OpenAlex A5160989399 has 32 works / 11 citations (32/11), DOI-by-DOI works comparison NOT_RUN after HTTP 429 hard stop; DataCite direct DOI set has 85 DOIs (52 version + 33 concept) with descriptions present 85/85 on direct verification; DataCite query Outerprise was unstable 31 Dec 2026 (83 returned, then 82), missing concept DOIs verified findable direct, so query total is not claimed as 85 that day. Semantic Scholar BLOCKED (HTTP 429 hard stop) and not indexed on prior verified state; absence is not verification, and wrong-person author 40625614 is not claimed. Six revisions have no public Zenodo deposit found (draft-jones-cryptric-02, draft-jones-cryptric-03, draft-jones-cryptric-ccuv-01, draft-jones-cryptric-ccuv-02, draft-jones-detached-ml-dsa-87-migration-receipts-00, draft-jones-outerprise-figure-eight-00); unpublished Zenodo draft existence is NOT_RUN / not determinable from public APIs. Official IETF archive TXT/XML SHA-256 for those 6 revisions (12 files, all HTTP 200, verified 27 Dec 2026) are recorded in publication-index.json and README.md. Crunchbase About carries 26/48/42, live verified signed-in by parent browser 27 Dec 2026; the Crunchbase connector cannot see the long About text, and signed-out verification is NOT_RUN. App denominator update is synopsis only, app untouched pending Vince authorization. Peer review occurred under SHA-256 linkage; not truth, endorsement, or adoption. Exact limits: ephemeral keys where stated, durable custody NOT_RUN, not production/FIPS/COSE-complete/authorization/acceptance.",
  "openalex": {
   "id": "A5160989399",
   "url": "https://openalex.org/A5160989399",
   "works": 32,
   "citations": 11,
-  "doi_by_doi_comparison": "NOT_RUN — works-list endpoint HTTP 429 hard stop 27 Dec 2026, not retried",
+  "doi_by_doi_comparison": "NOT_RUN — works-list endpoint HTTP 429 hard stop 31 Dec 2026, not retried; author record MATCH 32/11 ORCID-linked that day",
   "affiliations": "empty / last_known_institutions null — gap unchanged",
-  "description": "OpenAlex A5160989399, Vince Jones, claimed and ORCID-linked, 32 works / 11 citations (32/11) verified 27 Dec 2026; DOI-by-DOI comparison NOT_RUN after 429. Separate denominator, never blended."
+  "description": "OpenAlex A5160989399, Vince Jones, claimed and ORCID-linked, 32 works / 11 citations (32/11) verified 31 Dec 2026 (author record); DOI-by-DOI works comparison and duplicate sweep NOT_RUN after works-list 429. Separate denominator, never blended."
  },
  "datacite": {
   "query": "Outerprise",
-  "works": 85,
-  "descriptions_present": "85/85",
-  "description": "DataCite query Outerprise: 85 Works (concept + version DOIs together), descriptions present 85/85, verified 27 Dec 2026. Separate denominator, never blended."
+  "works_direct_doi_set": 85,
+  "query_total_2026_12_31": "83 then 82 (unstable)",
+  "descriptions_present": "85/85 direct-verified (83/83 on first query return)",
+  "description": "DataCite direct DOI set: 85 DOIs (52 version + 33 concept), descriptions present 85/85 direct-verified 31 Dec 2026. Query Outerprise returned 83 then 82 that day; missing concept DOIs 10.5281/zenodo.24415157, 10.5281/zenodo.24415161, 10.5281/zenodo.25203806 each findable direct with description. Separate denominator, never blended."
  },
  "semantic_scholar": {
-  "status": "BLOCKED — HTTP 429 hard stop 27 Dec 2026, not retried; not indexed on prior verified state",
+  "status": "BLOCKED — Graph API HTTP 429 hard stop 31 Dec 2026, not retried; site search 0, not indexed",
   "wrong_author_not_claimed": "40625614",
   "description": "Semantic Scholar BLOCKED (429) and not indexed; absence is not verification or recognition."
  },
@@ -4533,6 +4534,33 @@
   "openalex": "NOT_RUN 2026-12-30 (first audit run crashed before save after provider calls; not retried per 429 hard-stop rule); last verified 2026-12-29 MATCH 32/11 ORCID-linked h1 i10 0 affiliations empty; DOI comparison + duplicate sweep NOT_RUN",
   "crunchbase": "identity MATCH connector; long About not exposed BLOCKED/NOT_RUN via connector; signed-out 2026-12-28 About 26/48/42 ORCID 43 stale; edit BLOCKED not signed in; 100% not confirmed",
   "semantic_scholar": "NOT_RUN API 2026-12-30 (same crash/no-retry); site search 0; not indexed; 40625614 not claimed; absence is not verification",
+  "github_descriptions": "48/48 revisions 52/52 zenodo records top/author/CITATION/.zenodo present",
+  "aeo_geo": "coined 6/6 MATCH; generic Vince Jones MISMATCH stands",
+  "nist_recognition": "no NIST posting found; no new human recognition; adoption NOT_RUN",
+  "app": "synopsis only untouched"
+ },
+ "daily_check_2026_12_31": {
+  "date": "2026-12-31",
+  "denominators_never_blended": "26/48/42 corpus; ORCID 44 groups/64 summaries; OpenAlex 32/11; DataCite direct DOI set 85, query unstable 83 then 82",
+  "datatracker": "MATCH Active 26 Expired 0 Replaced 0 RFCs 0; latest rev all 26 families matches index identifier-by-identifier; 48 revisions; earliest expiry 2027-05-21; no new family/revision since 2026-12-30",
+  "datacite": "MISMATCH query only: query Outerprise total 83 (descriptions 83/83 returned, Preprint 70 Report 7 Software 4 Text 2) then 82 minutes later; missing vs 85-DOI index set exactly concept DOIs 10.5281/zenodo.24415157, 10.5281/zenodo.24415161, 10.5281/zenodo.25203806, each DataCite findable + description present + Zenodo 200 direct; direct set 85 descriptions 85/85; newest 10.5281/zenodo.25533752/25533751 created 2026-12-22",
+  "zenodo_metrics": {
+   "25533752": {
+    "files": 3,
+    "views": 12,
+    "downloads": 17
+   },
+   "25493058": {
+    "files": 3,
+    "views": 13,
+    "downloads": 13
+   }
+  },
+  "six_revisions_public_deposit": "0/6 found DataCite+Zenodo public; unpublished drafts NOT_RUN",
+  "orcid": "MATCH 44 groups/64 summaries; 43 DOIs, 42/43 in first query return, 43/43 in direct 85 set; short-description 58/64; citation 33/64; researcher URLs 7; gaps BLOCKED signed-in write",
+  "openalex": "author MATCH 32/11 ORCID-linked h1 i10 0 affiliations empty; works-list HTTP 429 hard stop, DOI comparison + duplicate sweep NOT_RUN, not retried",
+  "crunchbase": "identity MATCH connector; long About not exposed BLOCKED/NOT_RUN via connector; signed-out 2026-12-28 About 26/48/42 ORCID 43 stale; edit BLOCKED not signed in; 100% not confirmed",
+  "semantic_scholar": "BLOCKED API HTTP 429 hard stop not retried; site search 0; not indexed; 40625614 not claimed; absence is not verification",
   "github_descriptions": "48/48 revisions 52/52 zenodo records top/author/CITATION/.zenodo present",
   "aeo_geo": "coined 6/6 MATCH; generic Vince Jones MISMATCH stands",
   "nist_recognition": "no NIST posting found; no new human recognition; adoption NOT_RUN",
