@@ -30,7 +30,7 @@
     "datacite_outerprise_works": 85,
     "datacite_descriptions_present": 85,
     "denominators_never_blended": "27/49/42 known crosswalk (26/48 historical baseline plus newly confirmed draft; latest complete two-profile inventory not freshly recomputed). ORCID, OpenAlex, DataCite and Zenodo counts retain prior verification dates; separate denominators.",
-    "datacite_relationship": "85 direct-verified DataCite DOIs = 52 Zenodo version DOIs in zenodo_records + 33 concept DOIs; DataCite query Outerprise returned 83 then 82 on 2026-12-31 (missing concept DOIs 24415157, 24415161, 25203806 on second pull, each findable direct with description); 42/49 indexed revisions linked to Zenodo (43 unique linked version DOIs, 58 revision-DOI links); 9 version records not revision-linked (8 earlier + college 25533752)",
+    "datacite_relationship": "85 direct-verified DataCite DOIs = 52 Zenodo version DOIs in zenodo_records + 33 concept DOIs, descriptions 85/85 direct 2027-01-01; DataCite query Outerprise unstable: 83 then 82 on 2026-12-31, 74 on 2027-01-01 (missing 11 vs index set, all findable direct); 42/49 indexed revisions linked to Zenodo; 9 version records not revision-linked (8 earlier + college 25533752)",
     "current_inventory_scope": "Known prior reconciled 26 families / 48 revisions plus the new distinct IETF -00; seven crosswalk rows lack verified Zenodo links (six historical no-deposit findings plus one new status unverified). Not a fresh all-profile or DOI inventory."
   },
   "revisions_without_zenodo": [
@@ -4642,5 +4642,31 @@
     "crunchbase": "No new public update verified",
     "openalex": "Indexing pending",
     "semantic_scholar": "Indexing pending"
+  },
+  "daily_check_2027_01_01_indexing": {
+    "date": "2027-01-01",
+    "denominators_never_blended": "27/49/42 corpus; ORCID 44 groups/64 summaries; OpenAlex 32/11; DataCite direct DOI set 85, query unstable 74",
+    "datatracker": "MATCH Active 27 Expired 0 Replaced 0 RFCs 0; new family draft-jones-outerprise-pqc-evidence-demonstration-00 published 2026-12-31 expires 2027-07-04 already indexed 27/49/42 before this run; latest rev all 27 families matches index identifier-by-identifier; 49 revisions; earliest expiry 2027-05-21; 7 revisions no verified public Zenodo link (prior 6 + new -00, public totals 0)",
+    "datacite": "MISMATCH query only: first pull timed out, retry total 74 (Preprint 62 Report 6 Software 4 Text 2, descriptions 74/74, findable); missing vs 85 index set exactly 11 concept/version DOIs 24305667,24415134,24536644,24803444,24807439,24822939,24840686,25002972,25203654,25205021,25493057; all 85 direct DataCite findable+description, Zenodo 200; direct 85 descriptions 85/85; newest 25533752/25533751 created 2026-12-22",
+    "zenodo_metrics": {
+      "25533752": {
+        "files": 3,
+        "views": 12,
+        "downloads": 17
+      },
+      "25493058": {
+        "files": 3,
+        "views": 13,
+        "downloads": 29
+      }
+    },
+    "orcid": "MATCH 44 groups/64 summaries; 43 DOIs 43/43 in direct 85 set; short-description 58/64; citation 33/64; researcher URLs 7; new draft not yet ORCID work; gaps BLOCKED signed-in write",
+    "openalex": "author MATCH 32/11 ORCID-linked h1 i10 0 affiliations empty; works-list HTTP 429 hard stop, DOI comparison + duplicate sweep NOT_RUN, not retried",
+    "crunchbase": "identity MATCH connector; long About not exposed BLOCKED/NOT_RUN via connector; signed-out 2026-12-28 About 26/48/42 ORCID 43 stale, now also stale vs 27/49/42; edit BLOCKED not signed in; 100% not confirmed",
+    "semantic_scholar": "BLOCKED API HTTP 429 hard stop not retried; site search 0; not indexed; 40625614 not claimed; absence is not verification",
+    "github_descriptions": "49/49 revisions 52/52 zenodo records top/author/CITATION/.zenodo present; CITATION/.zenodo already 27/49/42",
+    "aeo_geo": "coined 6/6 MATCH; generic Vince Jones MISMATCH stands",
+    "nist_recognition": "no NIST posting found; no new human recognition; adoption NOT_RUN",
+    "app": "synopsis only untouched; HTTP 200"
   }
 }
