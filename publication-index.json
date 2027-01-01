@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-31",
+ "generated": "2027-01-01",
  "author": {
   "name": "Vince Jones",
   "orcid": "0009-0008-6712-8136",
   "orcid_url": "https://orcid.org/0009-0008-6712-8136",
   "datatracker_person": "https://datatracker.ietf.org/person/168183/",
   "github": "https://github.com/entercation2021-hue/outerprise-spec",
-  "description": "Outerprise specification surface by Vince Jones, Entercation Info Inc.: detached cryptographic evidence, ML-DSA-87 migration receipts, C-Mail evidence crosswalk, identity continuity and authenticated return handoffs. Corpus 26 families / 48 Datatracker revisions / 42 Zenodo-listed revisions (26/48/42) as of 27 Dec 2026, denominators never blended: ORCID 0009-0008-6712-8136 has 44 work groups / 64 work summaries (short-description present 58/64 summaries, citation present 33/64 summaries); OpenAlex A5160989399 has 32 works / 11 citations (32/11), DOI-by-DOI works comparison NOT_RUN after HTTP 429 hard stop; DataCite query Outerprise has 85 Works with descriptions present 85/85. Semantic Scholar BLOCKED (HTTP 429 hard stop) and not indexed on prior verified state; absence is not verification, and wrong-person author 40625614 is not claimed. Six revisions have no public Zenodo deposit found (draft-jones-cryptric-02, draft-jones-cryptric-03, draft-jones-cryptric-ccuv-01, draft-jones-cryptric-ccuv-02, draft-jones-detached-ml-dsa-87-migration-receipts-00, draft-jones-outerprise-figure-eight-00); unpublished Zenodo draft existence is NOT_RUN / not determinable from public APIs. Official IETF archive TXT/XML SHA-256 for those 6 revisions (12 files, all HTTP 200, verified 27 Dec 2026) are recorded in publication-index.json and README.md. Crunchbase About carries 26/48/42, live verified signed-in by parent browser 27 Dec 2026; the Crunchbase connector cannot see the long About text, and signed-out verification is NOT_RUN. App denominator update is synopsis only, app untouched pending Vince authorization. Peer review occurred under SHA-256 linkage; not truth, endorsement, or adoption. Exact limits: ephemeral keys where stated, durable custody NOT_RUN, not production/FIPS/COSE-complete/authorization/acceptance.",
+  "description": "Outerprise specification surface by Vince Jones, Entercation Info Inc.: detached cryptographic evidence, post-quantum signature migration, transport and reproducible examination. The known crosswalk contains 27 draft families / 49 exact Datatracker revisions / 42 revisions with archived Zenodo links (27/49/42), based on the 26/48/42 reconciled baseline plus draft-jones-outerprise-pqc-evidence-demonstration-00, published 2026-12-31. Seven indexed revisions lack a verified Zenodo link; the new draft's DOI and exact archive-byte checks are pending. Historical ORCID, OpenAlex and DataCite counts are preserved in dated records; no indexing, institutional endorsement or NIST validation is implied.",
   "openalex": "https://openalex.org/A5160989399",
   "crunchbase": "https://www.crunchbase.com/organization/entercation-info-inc",
   "semantic_scholar": "BLOCKED (HTTP 429 hard stop 27 Dec 2026); not indexed on prior verified state; wrong-person author 40625614 not claimed"
  },
  "counts": {
-  "draft_families": 26,
-  "exact_revisions": 48,
+  "draft_families": 27,
+  "exact_revisions": 49,
   "zenodo_concepts": 33,
   "zenodo_version_dois": 52,
   "zenodo_files": 131,
-  "revisions_without_zenodo": 6,
+  "revisions_without_zenodo": 7,
   "orcid_work_groups": 44,
-  "datatracker_revisions": 48,
+  "datatracker_revisions": 49,
   "zenodo_listed_revisions": 42,
   "zenodo_files_status": "pending enumeration of September 29 record; prior count 131 before this deposit, not incremented without file list",
   "orcid_work_summaries": 64,
@@ -29,8 +29,9 @@
   "openalex_citations": 11,
   "datacite_outerprise_works": 85,
   "datacite_descriptions_present": 85,
-  "denominators_never_blended": "26/48/42 corpus; ORCID 44 groups/64 summaries; OpenAlex 32/11; DataCite direct DOI set 85 (query unstable 83 then 82 on 2026-12-31) — separate denominators, never combined",
-  "datacite_relationship": "85 direct-verified DataCite DOIs = 52 Zenodo version DOIs in zenodo_records + 33 concept DOIs; DataCite query Outerprise returned 83 then 82 on 2026-12-31 (missing concept DOIs 24415157, 24415161, 25203806 on second pull, each findable direct with description); 42/48 revisions linked to Zenodo (43 unique linked version DOIs, 58 revision-DOI links); 9 version records not revision-linked (8 earlier + college 25533752)"
+  "denominators_never_blended": "27/49/42 known crosswalk (26/48 historical baseline plus newly confirmed draft; latest complete two-profile inventory not freshly recomputed). ORCID, OpenAlex, DataCite and Zenodo counts retain prior verification dates; separate denominators.",
+  "datacite_relationship": "85 direct-verified DataCite DOIs = 52 Zenodo version DOIs in zenodo_records + 33 concept DOIs; DataCite query Outerprise returned 83 then 82 on 2026-12-31 (missing concept DOIs 24415157, 24415161, 25203806 on second pull, each findable direct with description); 42/49 indexed revisions linked to Zenodo (43 unique linked version DOIs, 58 revision-DOI links); 9 version records not revision-linked (8 earlier + college 25533752)",
+  "current_inventory_scope": "Known prior reconciled 26 families / 48 revisions plus the new distinct IETF -00; seven crosswalk rows lack verified Zenodo links (six historical no-deposit findings plus one new status unverified). Not a fresh all-profile or DOI inventory."
  },
  "revisions_without_zenodo": [
   "draft-jones-cryptric-02",
@@ -38,7 +39,8 @@
   "draft-jones-cryptric-ccuv-01",
   "draft-jones-cryptric-ccuv-02",
   "draft-jones-detached-ml-dsa-87-migration-receipts-00",
-  "draft-jones-outerprise-figure-eight-00"
+  "draft-jones-outerprise-figure-eight-00",
+  "draft-jones-outerprise-pqc-evidence-demonstration-00"
  ],
  "revisions": [
   {
@@ -734,6 +736,26 @@
     "10.5281/zenodo.24688379"
    ],
    "description": "Paper API: Detached Binding of Printed Evidence to a Digital Source (draft-jones-outerprise-paper-api-01). Outerprise detached cryptographic evidence publication by Vince Jones, Entercation Info Inc.; Datatracker/Zenodo crosswalk entry. Peer review occurred, not truth, endorsement, or adoption."
+  },
+  {
+   "family": "draft-jones-outerprise-pqc-evidence-demonstration",
+   "revision": "draft-jones-outerprise-pqc-evidence-demonstration-00",
+   "rev": "00",
+   "title": "Outerprise: An Evidence Demonstration Profile for Detached Post-Quantum Signature Migration and Reproducible Examination",
+   "family_url": "https://datatracker.ietf.org/doc/draft-jones-outerprise-pqc-evidence-demonstration/",
+   "frozen_url": "https://datatracker.ietf.org/doc/draft-jones-outerprise-pqc-evidence-demonstration/00/",
+   "archive_txt_url": "https://www.ietf.org/archive/id/draft-jones-outerprise-pqc-evidence-demonstration-00.txt",
+   "archive_xml_url": "https://www.ietf.org/archive/id/draft-jones-outerprise-pqc-evidence-demonstration-00.xml",
+   "txt_bytes": null,
+   "txt_sha256": null,
+   "xml_bytes": null,
+   "xml_sha256": null,
+   "zenodo_dois": [],
+   "description": "Individual Internet-Draft by Vince Jones, Entercation Info Inc., published 2026-12-31. Detached post-quantum signature migration, preserved evidence, transport and reproducible examination. Work in progress; not IETF endorsement, NIST validation or institutional acceptance.",
+   "published": "2026-12-31",
+   "expires": "2027-07-04",
+   "archive_verification": "TXT public archive text retrieved; exact archive bytes not independently hashed in this check; XML link listed, content not re-fetched. Local submission hashes are deliberately not represented as archival hashes.",
+   "zenodo_status": "NO_VERIFIED_LINK; public search yielded no exact record; unpublished drafts and DOI availability not established"
   },
   {
    "family": "draft-jones-outerprise-public-pair-key-pqc",
@@ -4344,7 +4366,7 @@
   "verified": "2026-12-31 public API audit",
   "description": "ORCID 44 work groups / 64 work summaries for Vince Jones (0009-0008-6712-8136), verified 27 Dec 2026; short-description gaps 6/64 summaries and citation gaps 31/64 summaries remain — filling requires signed-in ORCID write access, BLOCKED in API-only pass. Separate denominator, never blended with 26/48/42."
  },
- "description": "Outerprise specification surface by Vince Jones, Entercation Info Inc.: detached cryptographic evidence, ML-DSA-87 migration receipts, C-Mail evidence crosswalk, identity continuity and authenticated return handoffs. Corpus 26 families / 48 Datatracker revisions / 42 Zenodo-listed revisions (26/48/42) as of 31 Dec 2026, denominators never blended: ORCID 0009-0008-6712-8136 has 44 work groups / 64 work summaries (short-description present 58/64 summaries, citation present 33/64 summaries); OpenAlex A5160989399 has 32 works / 11 citations (32/11), DOI-by-DOI works comparison NOT_RUN after HTTP 429 hard stop; DataCite direct DOI set has 85 DOIs (52 version + 33 concept) with descriptions present 85/85 on direct verification; DataCite query Outerprise was unstable 31 Dec 2026 (83 returned, then 82), missing concept DOIs verified findable direct, so query total is not claimed as 85 that day. Semantic Scholar BLOCKED (HTTP 429 hard stop) and not indexed on prior verified state; absence is not verification, and wrong-person author 40625614 is not claimed. Six revisions have no public Zenodo deposit found (draft-jones-cryptric-02, draft-jones-cryptric-03, draft-jones-cryptric-ccuv-01, draft-jones-cryptric-ccuv-02, draft-jones-detached-ml-dsa-87-migration-receipts-00, draft-jones-outerprise-figure-eight-00); unpublished Zenodo draft existence is NOT_RUN / not determinable from public APIs. Official IETF archive TXT/XML SHA-256 for those 6 revisions (12 files, all HTTP 200, verified 27 Dec 2026) are recorded in publication-index.json and README.md. Crunchbase About carries 26/48/42, live verified signed-in by parent browser 27 Dec 2026; the Crunchbase connector cannot see the long About text, and signed-out verification is NOT_RUN. App denominator update is synopsis only, app untouched pending Vince authorization. Peer review occurred under SHA-256 linkage; not truth, endorsement, or adoption. Exact limits: ephemeral keys where stated, durable custody NOT_RUN, not production/FIPS/COSE-complete/authorization/acceptance.",
+ "description": "Outerprise specification surface by Vince Jones, Entercation Info Inc.: detached cryptographic evidence, post-quantum signature migration, transport and reproducible examination. The known crosswalk contains 27 draft families / 49 exact Datatracker revisions / 42 revisions with archived Zenodo links (27/49/42), based on the 26/48/42 reconciled baseline plus draft-jones-outerprise-pqc-evidence-demonstration-00, published 2026-12-31. Seven indexed revisions lack a verified Zenodo link; the new draft's DOI and exact archive-byte checks are pending. Historical ORCID, OpenAlex and DataCite counts are preserved in dated records; no indexing, institutional endorsement or NIST validation is implied.",
  "openalex": {
   "id": "A5160989399",
   "url": "https://openalex.org/A5160989399",
@@ -4464,15 +4486,15 @@
   "datatracker": "MATCH Active 26 Expired 0 Replaced 0 RFCs 0; latest rev all 26 families matches index; 48 revisions; earliest expiry 2027-05-21",
   "datacite": "MATCH total 85 descriptions 85/85 newest 10.5281/zenodo.25533752/25533751 created 2026-12-22",
   "zenodo_metrics": {
-   "25533752": {
-    "files": 3,
-    "views": 12,
-    "downloads": 15
-   },
    "25493058": {
     "files": 3,
     "views": 12,
     "downloads": 10
+   },
+   "25533752": {
+    "files": 3,
+    "views": 12,
+    "downloads": 15
    }
   },
   "six_revisions_public_deposit": "0/6 found DataCite+Zenodo public; unpublished drafts NOT_RUN",
@@ -4491,15 +4513,15 @@
   "datatracker": "MATCH Active 26 Expired 0 Replaced 0 RFCs 0; latest rev all 26 families matches index identifier-by-identifier; 48 revisions; earliest expiry 2027-05-21; no new family/revision since 2026-12-28",
   "datacite": "MATCH total 85 returned 85 descriptions 85/85 newest 10.5281/zenodo.25533752/25533751 created 2026-12-22",
   "zenodo_metrics": {
-   "25533752": {
-    "files": 3,
-    "views": 12,
-    "downloads": 17
-   },
    "25493058": {
     "files": 3,
     "views": 12,
     "downloads": 11
+   },
+   "25533752": {
+    "files": 3,
+    "views": 12,
+    "downloads": 17
    }
   },
   "six_revisions_public_deposit": "0/6 found DataCite+Zenodo public; unpublished drafts NOT_RUN",
@@ -4518,15 +4540,15 @@
   "datatracker": "MATCH Active 26 Expired 0 Replaced 0 RFCs 0; latest rev all 26 families matches index identifier-by-identifier; 48 revisions; earliest expiry 2027-05-21; no new family/revision since 2026-12-29",
   "datacite": "MATCH total 85 returned 85 descriptions 85/85 findable 85/85 newest 10.5281/zenodo.25533752/25533751 created 2026-12-22",
   "zenodo_metrics": {
-   "25533752": {
-    "files": 3,
-    "views": 12,
-    "downloads": 17
-   },
    "25493058": {
     "files": 3,
     "views": 12,
     "downloads": 11
+   },
+   "25533752": {
+    "files": 3,
+    "views": 12,
+    "downloads": 17
    }
   },
   "six_revisions_public_deposit": "0/6 found DataCite+Zenodo public; unpublished drafts NOT_RUN",
@@ -4545,15 +4567,15 @@
   "datatracker": "MATCH Active 26 Expired 0 Replaced 0 RFCs 0; latest rev all 26 families matches index identifier-by-identifier; 48 revisions; earliest expiry 2027-05-21; no new family/revision since 2026-12-30",
   "datacite": "MISMATCH query only: query Outerprise total 83 (descriptions 83/83 returned, Preprint 70 Report 7 Software 4 Text 2) then 82 minutes later; missing vs 85-DOI index set exactly concept DOIs 10.5281/zenodo.24415157, 10.5281/zenodo.24415161, 10.5281/zenodo.25203806, each DataCite findable + description present + Zenodo 200 direct; direct set 85 descriptions 85/85; newest 10.5281/zenodo.25533752/25533751 created 2026-12-22",
   "zenodo_metrics": {
-   "25533752": {
-    "files": 3,
-    "views": 12,
-    "downloads": 17
-   },
    "25493058": {
     "files": 3,
     "views": 13,
     "downloads": 13
+   },
+   "25533752": {
+    "files": 3,
+    "views": 12,
+    "downloads": 17
    }
   },
   "six_revisions_public_deposit": "0/6 found DataCite+Zenodo public; unpublished drafts NOT_RUN",
@@ -4565,5 +4587,30 @@
   "aeo_geo": "coined 6/6 MATCH; generic Vince Jones MISMATCH stands",
   "nist_recognition": "no NIST posting found; no new human recognition; adoption NOT_RUN",
   "app": "synopsis only untouched"
+ },
+ "daily_check_2027_01_01": {
+  "date": "2027-01-01",
+  "datatracker": {
+   "status": "MATCH_NEW_REVISION",
+   "revision": "draft-jones-outerprise-pqc-evidence-demonstration-00",
+   "source": "https://datatracker.ietf.org/doc/draft-jones-outerprise-pqc-evidence-demonstration/00/",
+   "publication": "2026-12-31",
+   "expires": "2027-07-04",
+   "scope": "known baseline +1; complete fresh author-profile reconciliation not performed"
+  },
+  "counts": {
+   "draft_families": 27,
+   "exact_revisions": 49,
+   "zenodo_listed_revisions": 42,
+   "without_verified_zenodo_links": 7
+  },
+  "zenodo": "UNVERIFIED for new -00; no DOI asserted",
+  "orcid": "new work link pending",
+  "openalex": "new work indexing pending",
+  "datacite": "new DOI registration pending",
+  "crunchbase": "new update not verified",
+  "semantic_scholar": "new work indexing pending",
+  "archive_exact_bytes": "NOT_RUN; historic 68/68 archived comparison results unchanged",
+  "frozen_evidence": "unchanged"
  }
 }
